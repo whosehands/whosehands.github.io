@@ -1,0 +1,13 @@
+name: Probe Internet Archive audio
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/probe-ia-audio.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "https://archive.org/download/78_you-remind-me-of-my-mother_herbert-payne-g-m-cohan_gbia3038214a/YOU%20REMIND%20ME%20OF%20MY%20MOTHER%20-%20HERBERT%20PAYNE.mp3" "https://archive.org/download/78_il-trovatore-tacea-la-notte-placida_lillian-nordica-verdi_gbia0551930a/Il%20Trovatore%20-%20Tacea%20la%20notte%20placida%20-%20LILLIAN%20NORDICA.mp3" "https://archive.org/download/78_mignon-fantasia_american-symphony-orchestra-thomas_gbia0173000a/Mignon%20Fantasia%20-%20AMERICAN%20SYMPHONY%20ORCHESTRA.mp3" "https://archive.org/download/78_stille-nacht-heilige-nacht_marie-rappold-franz-gruber_gbia0298836a/STILLE%20NACHT%21%20HEILIGE%20NACHT%21%20-%20MARIE%20RAPPOLD.mp3" "https://archive.org/download/78_ahsibenmio_055_06/Ah%21si%2Cbenmio%20-%20Fritz%20Schrodter%20-%20Giuseppe%20Verdi.mp3" "https://archive.org/download/78_qui-la-voce_anna-case-bellini_gbia0178418a/Qui%20la%20voce%20-%20ANNA%20CASE%20-%20Bellini.mp3"; do
+            echo "== $u"; curl -s -o /dev/null -r 0-2047 -L -m 60 -H "Origin: https://whosehands.github.io" -D - -w "code=%{http_code}\n" "$u" | grep -iE "^(HTTP|content-type|content-range|access-control-allow-origin)|code="
+          done
