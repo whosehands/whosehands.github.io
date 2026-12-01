@@ -130,11 +130,11 @@ def find_media(minutes):
     print(sum(1 for v in media.values() if v.get("file")), "with an MP3;", len([t for t in todo if t not in media]), "left for the next run", flush=True)
 
 def find_people():
-    """the first-named performer of each side: Wikidata's search (which knows spellings without accents and other
+    """every performer named on a side: Wikidata's search (which knows spellings without accents and other
     languages' names), keeping the first hit described as a musician, then its birth and death years"""
     items = load("sources/ia-78s.json", [])
     people = load("sources/ia-people.json", {})
-    names = sorted({it["performers"][0].strip() for it in items if it["performers"] and it["performers"][0].strip()} - set(people))
+    names = sorted({p.strip() for it in items for p in it["performers"] if p.strip()} - set(people))   # everyone named, for their dates and what they did
     names = [n for n in names if 3 < len(n) < 60]
     print(len(names), "performers to look up on Wikidata", flush=True)
     MUSIC = re.compile(r"(?i)sing|soprano|tenor|baritone|bass|contralto|mezzo|castrato|opera|violin|cell|pian|conduct|music|organ|flaut|flute|harp|compos|kapellmeister|orchestra")
