@@ -10413,6 +10413,40 @@
 "t": "{It} is in French",
 "lvl": 3
 }
+],
+"strauss|t|fruhlingsstimmen": [
+{
+"t": "{It} is dedicated to Alfred Grünfeld",
+"lvl": 1
+}
+],
+"strauss|t|die fledermau": [
+{
+"t": "Its characters include Gabriel von Eisenstein and Rosalinde",
+"lvl": 1
+},
+{
+"t": "{It} has words by Karl Haffner and Richard Genée",
+"lvl": 1
+},
+{
+"t": "{It} is based on Ludovic Halévy",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1874, at Theater an der Wien",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"chopin|t|keycsharpmin mazurka": [
+{
+"t": "{It} was written in 1846",
+"lvl": 2
+}
 ]
 },
 "years": {

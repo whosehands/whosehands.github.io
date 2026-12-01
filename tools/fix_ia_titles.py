@@ -71,6 +71,9 @@ def split_title(t, langs=("it", "fr", "de", "en")):
     s = re.sub(r"\s+", " ", "".join(best[2])).replace(" ,", ",").strip()
     return s[:1].upper() + s[1:], best[1]
 
+SHORT = set("""e o a i il la le lo li gli di da de du del in un mi ti si ma ah oh se ne et en au je tu ce ci al ed io am an zu im er es
+the of my to me we he no do so on at by is it be as or up us mon ta sa ô d l t m s j qu c n v un dell all sull nell quell bell com ch cos dov
+anch tutt quest è à ò ù né sì là te ai ou ge if wo ab um ob ja ei ha nu già può più ciò su tu va vo fa sa re ho hai""".split())
 if __name__ == "__main__":
     def load(p, d):
         try: return json.load(open(p, encoding="utf-8"))
@@ -84,7 +87,8 @@ if __name__ == "__main__":
         k = re.sub(r"[^a-z]", "", fold(t))
         if len(k) >= 6: known.setdefault(k, t)
     for r in load("data/catalog.json", {"recordings": []})["recordings"]:
-        add(r.get("title")); add(r.get("movement"))
+        if not r["id"].startswith("ia-"):   # not the Archive's own titles, or a bad split would confirm itself
+            add(r.get("title")); add(r.get("movement"))
     for f in ["sources/loc-selected.json", "sources/commons-selected.json", "sources/europeana-selected.json"]:
         for r in load(f, []): add(r.get("title"))
     for comp, v in load("sources/wikidata-works.json", {}).items():
@@ -105,6 +109,11 @@ if __name__ == "__main__":
             part = re.search(r"Pt\.?\s*(\d)", t)
             fixed[a["id"]] = known[k] + (f" (part {part.group(1)})" if part else ""); n_known += 1
         else:
-            fixed[a["id"]] = split_title(t)[0]; n_split += 1
+            v = split_title(t)[0]
+            # a split with leftover fragments ("wo eil st du hin", "Air de Ry so or") is worse than no record: "" leaves it out
+            toks = [x.lower().rstrip("'") for x in re.findall(r"[^\W\d_]+'?", v)]
+            odd = [x for x in toks if len(x) <= 2 and x not in SHORT]
+            unknown = [x for x in toks if len(x) > 2 and not any(fold(x) in dic(l) for l in ("it", "fr", "de", "en"))]
+            fixed[a["id"]] = "" if odd or len(unknown) >= 2 or any(len(x) <= 4 for x in unknown) else v; n_split += 1
     json.dump(fixed, open("data/ia-titles.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(n_known, "titles matched a known title,", n_split, "split into words;", len(fixed), "in data/ia-titles.json")

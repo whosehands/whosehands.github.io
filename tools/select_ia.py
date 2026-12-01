@@ -13,7 +13,7 @@ Roles come from the label text the Archive copied ("Tenor with piano", "Violin S
 Writes sources/ia-selected.json in the same shape as sources/loc-selected.json.
 """
 import json, re, hashlib, urllib.parse, collections
-from music_names import load, fold, words, composer_of, opera_of, OPERA_COMPOSERS, earlier, cat
+from music_names import load, fold, words, composer_of, opera_of, OPERA_COMPOSERS, earlier, cat, wd
 
 items = load("sources/ia-78s.json", [])
 media = load("sources/ia-media.json", {})
@@ -34,7 +34,7 @@ def nice(s):
     """'MATTIA BATTISTINI' -> 'Mattia Battistini'; 'ERNANI O DEI VERD'ANNI MIEI' -> "Ernani o dei verd'anni miei" (names stay as written otherwise)"""
     s = re.sub(r"\s+", " ", s).strip()
     if s.upper() != s or not re.search(r"[A-Z]", s): return s
-    return re.sub(r"[A-Za-zÀ-ÿ]+(?:'[a-zà-ÿ]+)?", lambda m: m.group(0).capitalize(), s.lower())
+    return re.sub(r"[^\W\d_]+(?:'[^\W\d_]+)?", lambda m: m.group(0).capitalize(), s.lower())
 def nice_title(s):
     s = re.sub(r"\s+", " ", s).strip()
     if s.upper() != s: return s
@@ -47,14 +47,46 @@ def nice_title(s):
 NAME_FIX = load("data/ia-names.json", {})
 KNOWN = {}
 for r in cat:
+    if r["id"].startswith("ia-"): continue    # not the Archive's own spellings from the last build
     for n in r.get("performers", []): KNOWN.setdefault(re.sub(r"[^a-z]", "", fold(n)), n)
 for r in earlier:
     for n, _ in r["performers"]: KNOWN.setdefault(re.sub(r"[^a-z]", "", fold(n)), n)
 FIRST = sorted("""Leonid Kyprian Nikolai Dmitri Vladimir Natalia Maria Evgeniya Evgenia Evgeni Lydia Vasili Vassili Oskar Nina Antonia Antonina Lev Ivan
 Polikarp Kapiton Andrei Ioakhim Ioakim Maximilian Medea Sergei Vera Renee Alexander Aleksandr Mikhail Pavel Pyotr Gavriil Georgi Platon Konstantin
 Anna Olga Elena Eugenia Ekaterina Fyodor Feodor Grigori Yakov Ilya Boris Alexei Anastasia Ekaterina Tatiana Xenia Zoya Valentina""".split(), key=len, reverse=True)
+def near(a, b):
+    if a == b: return True
+    if len(a) < 8 or abs(len(a) - len(b)) > 1: return False
+    if len(a) == len(b): return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b): a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+lifespan = load("sources/ia-people.json", {})
+SURNAME = collections.defaultdict(list)
+for _n in set(KNOWN.values()) | {v["label"] for v in lifespan.values() if v and v.get("label")}:
+    if len(_n.split()) >= 2 and not re.search(r"(?i)orch|band|quartet|chorus|company", _n):
+        k = re.sub(r"[^a-z]", "", fold(_n.split()[-1]))
+        if _n not in SURNAME[k]: SURNAME[k].append(_n)
+TITLES = {"kammersanger", "kammersangerin", "hofopernsanger", "hofopernsangerin", "tenor", "bariton", "sopran", "orchestra", "orchester", "orch", "piano"}
 def fix_name(n):
-    n = re.sub(r"^(?:Kapellm(?:eister)?\.?|Dir\.|Mo\.?|Maestro|Kgl\.?\s*Operasang(?:er|erinde)|(?:K\.\s*K\.\s*)?Hof(?:opern)?s[äa]nger(?:in)?|Kammers[äa]nger(?:in)?|Signor(?:a|ina)?|Mme\.?|Mlle\.?|Mr\.?|Mrs\.?|Miss)\s+", "", nice(n)).strip().rstrip(".")
+    out = fix_name_(n)
+    if re.sub(r"[^a-z]", "", fold(out)) in TITLES: return ""
+    # "Caruso" / "E. Caruso": the one performer the game knows by that surname
+    w = out.split()
+    if out and (len(w) == 1 or len(w) == 2 and re.match(r"^[A-Z][a-z]{0,3}\.$", w[0])):
+        full = SURNAME.get(re.sub(r"[^a-z]", "", fold(w[-1])), [])
+        full = [f for f in full if len(w) == 1 or fold(f)[0] == fold(w[0])[0]]
+        if len(full) == 1: return full[0]
+    # one person, one spelling: Wikidata's name for them ("Fedor Chaliapin" -> "Feodor Chaliapin"), or the game's own
+    # spelling of that name; only when the surname still matches, so a wrong Wikidata match can't rename anyone
+    info = lifespan.get(n) or lifespan.get(out)
+    lab = (info or {}).get("label") or ""
+    if lab and out and len(lab.split()) >= len(w) and near(re.sub(r"[^a-z]", "", fold(lab.split()[-1])), re.sub(r"[^a-z]", "", fold(out.split()[-1]))):
+        return KNOWN.get(re.sub(r"[^a-z]", "", fold(lab)), lab)
+    return out
+def fix_name_(n):
+    if n.strip() in NAME_FIX: return NAME_FIX[n.strip()]
+    n = re.sub(r"(?<=[A-Za-z])\.(?=[A-Z])", ". ", re.sub(r"\.?cond\.?$|^\W+|\W+$", "", n.strip()))   # "C.Sabajno" -> "C. Sabajno"
+    n = re.sub(r"(?i)^(?:Kapellm(?:eister)?\.?|Dir\.|Mo\.?|Maestro|Kgl\.?\s*(?:Operasang(?:er|erinde)|Kammers[äa]ng(?:er|erinde))?|(?:K\.\s*K\.\s*)?Hof(?:opern)?s[äa]nger(?:in)?|Kammers[äa]nger(?:in)?|Signor(?:a|ina)?|Mme\.?|Mlle\.?|Mr\.?|Mrs\.?|Miss)(?:\s+|(?<=\.))", "", nice(n)).strip().rstrip(".")
     if re.match(r"(?i)ork\.|orch\.? ledsag|orchestra accomp|piano accomp", n): return ""
     if re.match(r"(?i)solo |par |by ", n): return ""
     if n in NAME_FIX: return NAME_FIX[n]
@@ -86,13 +118,17 @@ def roles_for(performers, role_text, genre):
 
 # composers whose sung records are almost all opera arias (with OPERA_COMPOSERS)
 STAGE_TOO = set("Paladilhe Giordano Cilea Catalani Boito Ponchielli Mascagni Leoncavallo Halévy Reyer Lalo Thomas Massé Nicolai Lortzing Kienzl Goldmark Smetana Glinka Borodin Mussorgsky Rimsky-Korsakov Dargomyzhsky Serov Rubinstein Tchaikovsky Moniuszko Erkel Gomes Wolf-Ferrari Montemezzi Zandonai Charpentier Bruneau Leroux Saint-Saëns Humperdinck d'Albert Strauss Lehár Fall Kálmán Straus Messager Audran Planquette Lecocq Hervé Sullivan".split())
-LIGHT = set("Herbert Lincke Sousa Friml Romberg Kern Berlin Ketèlbey Ketelbey Waldteufel Translateur Fucik Fučík Joplin".split())   # their orchestra records are dance and light music
+LIGHT = set("Herbert Lincke Sousa Friml Romberg Kern Berlin Ketèlbey Ketelbey Waldteufel Translateur Fucik Fučík Joplin Rosas Ivanovici Ziehrer".split())
+POP = set("Cohan Gruber".split())    # popular songs and a Christmas carol: not what the game is about   # their orchestra records are dance and light music
 def one_piece(title):
     return not re.search(r"(?i)^\s*\(?1[\.\)\-]|\b[12]\s*[\.\)-]\s*\w.*\b2\s*[\.\)-]|\s/\s|;\s*\(?2\)?\b", title)
 
 firsts = collections.Counter(fold(fix_name(a["performers"][0])) for a in items if a["performers"])
 later = collections.Counter(fold(fix_name(p)) for a in items for p in a["performers"][1:])
-ACCOMP = {n for n, c in later.items() if c >= 3 and firsts[n] == 0}
+lifespan = load("sources/ia-people.json", {})
+def plays(n):   # Wikidata calls them a conductor or a pianist
+    return any(re.search(r"(?i)conductor|pianist|kapellmeister", ((v or {}).get("description") or "")) for k, v in lifespan.items() if fold(k) == n)
+ACCOMP = {n for n, c in later.items() if firsts[n] == 0 and (c >= 8 or c >= 2 and plays(n))}
 # dates: the Archive's year is right for most discs, but some are the year of a later pressing. A side is kept when its
 # year fits the performer's life (Wikidata, sources/ia-people.json) and the years of their other records with a known
 # date (the Library of Congress, Commons, Europeana, and the Archive's own sides dated to the day). An old opera upload
@@ -133,28 +169,50 @@ for it in items:
     comps = it["composers"]
     if not comps: why["no classical composer"] += 1; continue
     blob = " ".join([it["genre"], it["roleText"], it["title"]] + it["performers"])
-    if NOT_CLASSICAL.search(blob) and not CLASSICAL.search(it["genre"]): why["popular, dance, sacred or band"] += 1; continue
+    if NOT_CLASSICAL.search(blob) and not CLASSICAL.search(it["genre"]) or re.search(r"(?i)selection|medley|pot-?pourri|fantasia on|gems from", it["title"]):
+        why["popular, dance, sacred or band"] += 1; continue
+    if fixed.get(it["id"]) == "": why["title couldn't be split into words"] += 1; continue
     title = fixed.get(it["id"]) or nice_title(it["title"])
     title = re.sub(r"\s*-?\s*\(?\bPt\.?\s*(\d)\s*(?:only)?\)?", r" (part \1)", title).strip()
+    if title.count("(") > title.count(")"): title += ")"
     if re.search(r"[A-Za-z]{18,}", title): why["title needs fixing by hand (data/ia-titles.json)"] += 1; continue
-    if re.search(r"[®Õ�]", title): why["garbled title"] += 1; continue
+    if re.search(r"[®Õ�]", title) or re.match(r"(?i)unspecified|untitled|unknown", title) or title == "": why["garbled or missing title"] += 1; continue
     if not one_piece(title): why["two pieces on one side"] += 1; continue
     # "Enrico Caruso and Metropolitan Opera Chorus" is two performers
-    raw = [x for p in it["performers"] if p for x in re.split(r"\s+(?:and|&|with|und|et)\s+", p) if x.strip()]
+    raw = [x for p in it["performers"] if p for x in re.split(r"(?i)\s+(?:and|&|with|und|et)\s+", p) if x.strip()]
+    if any(p.count("-") >= 2 and " " not in p.strip() or p.count("-") >= 3 for p in raw): why["no performer named"] += 1; continue   # "Galli-Curci-Egener-Caruso-de Luca-Journet"
     performers = [fix_name(p) for p in raw]   # a composer playing or conducting his own music stays a performer
     performers = [p for p in performers if p and fold(p) not in ("none listed", "orchestra", "unknown")]
-    if any(re.search(r"(?i)dance orch|jazz|marimba|novelty|\bband\b", p) for p in performers): why["popular, dance, sacred or band"] += 1; continue
-    if comps[0].split()[-1] in LIGHT and all(ENSEMBLE.search(p) for p in performers): why["popular, dance, sacred or band"] += 1; continue
+    if any(re.search(r"(?i)dance orch|jazz|marimba|novelty|\bband\b|light orch|salon|\bhis\b.*orch|'s\b.*orch|walzer$|waltz$", p) for p in performers): why["popular, dance, sacred or band"] += 1; continue
+    if comps[0].split()[-1] in LIGHT and all(ENSEMBLE.search(p) for p in performers) or comps[0].split()[-1] in POP \
+       or all(ENSEMBLE.search(p) for p in performers) and re.search(r"(?i)fantas|fantais", title):
+        why["popular, dance, sacred or band"] += 1; continue
     if not performers: why["no performer named"] += 1; continue
     if not date_ok(it, performers[0], y): why["date doesn't fit the performer"] += 1; continue
     roles = roles_for(performers, it["roleText"], it["genre"] + " " + title)
     if roles[0] == "performer" and comp.split()[-1] in OPERA_COMPOSERS | STAGE_TOO and not re.search(r"(?i)violin|cello|piano|flute|cornet|orchestra|band|organ|harp", it["roleText"] + it["genre"]):
         roles[0] = "vocalist"     # a record of an opera composer with no instrument named is a singer's
     if "78-opera" in it.get("collections", []) and len(performers) > 1:
-        # "Tenor Piano" / "Soprano Orchestra": the singer(s), then the pianist or the conductor (who never sings first anywhere)
+        # "Tenor Piano" / "Soprano Orchestra": the singer(s), then the pianist or the conductor. The last name is the
+        # accompanist when the label says piano and there are two names, or when they never sing first anywhere
+        piano = re.search(r"(?i)piano", it["roleText"])
         for i in range(1, len(performers)):
-            if fold(performers[i]) in ACCOMP: roles[i] = "piano" if re.search(r"(?i)piano", it["roleText"]) else "conductor"
+            last_one = i == len(performers) - 1
+            if last_one and (fold(performers[i]) in ACCOMP or (piano and len(performers) == 2)): roles[i] = "piano" if piano else "conductor"
             else: roles[i] = "vocalist"
+    # an orchestra record: the person named with the orchestra is its conductor (Toscanini with the La Scala Orchestra)
+    if "orchestra" in roles and not re.search(r"(?i)soprano|tenor|baritone|bass|contralto|vocal|sung|song|duet|chorus|aria", it["roleText"]):
+        roles = [r if r == "orchestra" else "conductor" for r in roles] if not any(r in VOICE.values() for r in roles) else roles
+    # what Wikidata says they were, when the label doesn't say ("Jascha Heifetz" on a record with no description)
+    for i, p in enumerate(performers):
+        if roles[i] in ("performer", "vocalist", "conductor", "piano"):
+            info = lifespan.get(p) or (lifespan.get(it["performers"][i]) if i < len(it["performers"]) else None)
+            d = ((info or {}).get("description") or "").lower()
+            r = next((v for k, v in [("violinist", "violin"), ("cellist", "cello"), ("pianist", "piano"), ("soprano", "soprano"), ("tenor", "tenor"),
+                                     ("baritone", "baritone"), ("contralto", "contralto"), ("mezzo", "mezzo-soprano"), ("bass", "bass"), ("conductor", "conductor")] if k in d), None)
+            if not r: continue
+            if roles[i] in ("conductor", "piano") and r not in VOICE.values(): continue   # only a singer named as accompanist is corrected
+            if not (roles[i] == "vocalist" and r in ("violin", "cello", "piano", "conductor") and i == 0): roles[i] = r
     comp = comps[0]
     # the opera, when the title names it ("Don Giovanni-Serenata", "Werther–Ah! non mi ridestar!", "Faust: Salut! demeure")
     opera, part = None, ""
@@ -201,5 +259,38 @@ for it in items:
     if opera: rec["opera"] = opera
     seen[key] = rec; seen[key2] = rec
     out.append(rec)
+# one spelling per title: a title that matches, letter for letter (or with one letter different, for 8 letters or more),
+# a title the game already has for that composer takes that title ("Omio Fernando" -> "O mio Fernando", "Card Nome" ->
+# "Caro nome"); the Archive's own spellings of one title are made the same (the most common one wins)
+def letters(t): return re.sub(r"[^a-z]", "", fold(core(t)))
+known = collections.defaultdict(dict)
+for r in earlier:
+    if r.get("composers"): known[r["composers"][0]].setdefault(letters(r["title"]), r["title"])
+for comp, v in wd.items():
+    for w in (v or {}).get("works", []):
+        kids = [c.get("label") if isinstance(c, dict) else c for c in (w.get("children") or [])]
+        for nm in [w.get("label")] + w.get("alt", []) + kids:
+            if nm: known[comp].setdefault(letters(nm), nm)
+spell = collections.defaultdict(collections.Counter)
+for r in out: spell[(r["composers"][0], letters(r["title"]))][r["title"]] += 1
+# the Archive's spellings that differ by one letter ("Roide Ciel" and "Roi du ciel") are one title: the commoner one wins
+by_comp = collections.defaultdict(list)
+for (comp, k), v in spell.items(): by_comp[comp].append((sum(v.values()), k))
+for comp, keys in by_comp.items():
+    keys.sort(reverse=True)
+    for i, (_, k) in enumerate(keys):
+        tgt = next((k2 for _, k2 in keys[:i] if near(k, k2)), None)
+        if tgt and tgt != k and (comp, k) in spell:
+            spell[(comp, tgt)].update(spell.pop((comp, k)))
+            for r in out:
+                if r["composers"][0] == comp and letters(r["title"]) == k: r["_key"] = tgt
+for r in out:
+    k = r.pop("_key", None) or letters(r["title"])
+    if len(k) < 5: continue
+    kn = known.get(r["composers"][0], {})
+    hit = kn.get(k) or next((t for kk, t in kn.items() if near(k, kk)), None)
+    if hit: r["title"] = re.sub(r"\s*\([^)]*\)\s*$", "", hit).strip(); continue
+    variants = spell[(r["composers"][0], k)]
+    r["title"] = max(variants, key=lambda t: (variants[t], t.count(" "), sum(ord(c) > 127 for c in t)))
 json.dump(out, open("sources/ia-selected.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(out), "Internet Archive recordings;", ", ".join(f"{v} {k}" for k, v in why.most_common()))

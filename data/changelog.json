@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-01",
+  "title": "2,250 records from the Internet Archive",
+  "items": [
+   "About 2,250 new records from 1901–1925, from the Internet Archive's Great 78 Project and its older opera transfers: only discs the Archive digitized itself from the original 78s.",
+   "Singers the game was missing: Feodor Chaliapin (23 records), Leo Slezak, Francesco Tamagno, Adelina Patti, Victor Maurel, Lilli Lehmann, Hermann Winkelmann, Pol Plançon, Fernando De Lucia, the Russian singers Smirnov, Sobinov and Nezhdanova, and many more. Also Elena Gerhardt with Arthur Nikisch at the piano, and Félia Litvinne with Alfred Cortot.",
+   "Dates are checked: a record whose year doesn't fit the performer's life or their other dated records is left out, so a reissue's date can't be mistaken for the recording's.",
+   "The Library has them all, with a link to each item on the Internet Archive."
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "600 more records, fewer double answers",
   "items": [
    "The same piece no longer shows up twice in the answer list under two names. Examples: Gipsy Love and Gypsy Love, Amoureuse valse and Amoureuse waltz, Brahms's Lullaby, Cradle Song and Wiegenlied, and Rubinstein's Melody in F.",
