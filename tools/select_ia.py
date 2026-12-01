@@ -116,7 +116,12 @@ def date_ok(it, name, y):
     return True
 
 out, why, seen = [], collections.Counter(), {}
-loc_cat = {(fold(r["performers"][0][0]).split()[-1:][0] if r["performers"] else "", re.sub(r"\D", "", r.get("catalog", ""))) for r in earlier if r.get("catalog")}
+def catno(c):
+    m = re.search(r"\d{3,}", c or ""); return m.group() if m else ""
+def core(t):
+    """the title without translations, act numbers or quotes: 'Un di all azzurro spazio (Once O'er the Azure Fields)' -> 'Un di all azzurro spazio'"""
+    return re.sub(r"\s*[\(\[][^)\]]*[\)\]]", " ", t).replace('"', " ")
+loc_cat = {(fold(r["performers"][0][0]).split()[-1:][0] if r["performers"] else "", catno(r.get("catalog", ""))) for r in earlier if r.get("catalog")}
 for it in items:
     m = media.get(it["id"])
     if m is None: why["MP3 not looked up yet"] += 1; continue
@@ -134,7 +139,9 @@ for it in items:
     if re.search(r"[A-Za-z]{18,}", title): why["title needs fixing by hand (data/ia-titles.json)"] += 1; continue
     if re.search(r"[®Õ�]", title): why["garbled title"] += 1; continue
     if not one_piece(title): why["two pieces on one side"] += 1; continue
-    performers = [fix_name(p) for p in it["performers"] if p]   # a composer playing or conducting his own music stays a performer
+    # "Enrico Caruso and Metropolitan Opera Chorus" is two performers
+    raw = [x for p in it["performers"] if p for x in re.split(r"\s+(?:and|&|with|und|et)\s+", p) if x.strip()]
+    performers = [fix_name(p) for p in raw]   # a composer playing or conducting his own music stays a performer
     performers = [p for p in performers if p and fold(p) not in ("none listed", "orchestra", "unknown")]
     if any(re.search(r"(?i)dance orch|jazz|marimba|novelty|\bband\b", p) for p in performers): why["popular, dance, sacred or band"] += 1; continue
     if comps[0].split()[-1] in LIGHT and all(ENSEMBLE.search(p) for p in performers): why["popular, dance, sacred or band"] += 1; continue
@@ -164,16 +171,18 @@ for it in items:
     if label.isupper() and len(label) > 4: label = nice(label)
     lead = performers[0]
     # another copy of the same disc: same performer and matrix (or catalog number, or title) and year
-    key = (fold(lead), re.sub(r"\W", "", fold(it.get("matrix") or "")) or re.sub(r"\W", "", fold(it.get("catalog") or "")) or " ".join(sorted(words(title))))
+    key = (fold(lead), re.sub(r"\W", "", fold(it.get("matrix") or "")) or catno(it.get("catalog")) or " ".join(sorted(words(core(title)))))
+    key2 = (fold(lead), " ".join(sorted(words(core(part or title)))), y)     # the same take on a single- and a double-faced pressing
+    if key not in seen and key2 in seen: key = key2
     if key in seen:
         if "restored" in m["file"].lower() and "restored" not in seen[key]["audio"].lower():   # keep the restored copy
             out.remove(seen[key])
         else: why["another copy of the same disc"] += 1; continue
-    tw = words(part or title)
+    tw = words(core(part or title))
     last = fold(lead).split()[-1:]
-    if (last[0] if last else "", re.sub(r"\D", "", it.get("catalog", ""))) in loc_cat and re.sub(r"\D", "", it.get("catalog", "")):
+    if (last[0] if last else "", catno(it.get("catalog"))) in loc_cat and catno(it.get("catalog")):
         why["already in the game"] += 1; continue
-    if tw and any(any(last == fold(n).split()[-1:] for n, _ in r["performers"]) and len(tw & words(r["title"])) * 3 >= 2 * len(tw)
+    if tw and any(any(last == fold(n).split()[-1:] for n, _ in r["performers"]) and (lambda lw: lw and len(tw & lw) * 3 >= 2 * min(len(tw), len(lw)))(words(core(r["title"])))
                   and abs(r["year"] - y) <= 2 for r in earlier):
         why["already in the game"] += 1; continue
     rec = {
@@ -190,7 +199,7 @@ for it in items:
     }
     if m.get("seconds"): rec["seconds"] = m["seconds"]
     if opera: rec["opera"] = opera
-    seen[key] = rec
+    seen[key] = rec; seen[key2] = rec
     out.append(rec)
 json.dump(out, open("sources/ia-selected.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(out), "Internet Archive recordings;", ", ".join(f"{v} {k}" for k, v in why.most_common()))
