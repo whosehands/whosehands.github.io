@@ -1,0 +1,5740 @@
+{
+"\"Eclat de Rire\"": null,
+"\"Mr. X\"": null,
+"(Mischa Elman)": null,
+"? Bru": null,
+"A. Georgievski": null,
+"A. Guagni": null,
+"A. PALET GALLARINI": null,
+"A. Palet Gallarini": null,
+"A.E. Sharkovsky": null,
+"ACME MALE QUARTET": null,
+"ADDY BRITT": null,
+"ADELINA PATTI": {
+"qid": "Q234166",
+"label": "Adelina Patti",
+"description": "Spanish opera singer (1843–1919)",
+"born": 1843,
+"died": 1919,
+"links": 32
+},
+"AGNES KIMBALL and CHARLES W. HARRISON": null,
+"ALAN TURNER": {
+"qid": "Q63120148",
+"label": "Alan Turner",
+"description": "British baritone singer",
+"born": null,
+"died": null,
+"links": 0
+},
+"ALBERT LINDQUEST": {
+"qid": "Q96628571",
+"label": "Albert Lindquest",
+"description": "American concert tenor, voice teacher, vaudeville, and operetta performer",
+"born": 1891,
+"died": 1984,
+"links": 1
+},
+"ALBERT SPALDING": {
+"qid": "Q2638863",
+"label": "Albert Spalding",
+"description": "American violinist (1888-1953)",
+"born": 1888,
+"died": 1953,
+"links": 8
+},
+"ALESSANDRO BONCI": {
+"qid": "Q1246383",
+"label": "Alessandro Bonci",
+"description": "Italian opera singer (1870–1940)",
+"born": 1870,
+"died": 1940,
+"links": 15
+},
+"ALESSIOS MANDOLIN QUARTETTE": null,
+"ALEXANDER PRINCE": null,
+"ALFRED CORTOT": {
+"qid": "Q116057",
+"label": "Alfred Cortot",
+"description": "Franco-Swiss pianist and conductor",
+"born": 1877,
+"died": 1962,
+"links": 40
+},
+"ALICE VERLET": {
+"qid": "Q4726137",
+"label": "Alice Verlet",
+"description": "Belgian singer (1873–1934)",
+"born": 1873,
+"died": 1934,
+"links": 5
+},
+"ALICE VERLET and MARGARETE MATZENAUER": null,
+"ALICK VERLET": null,
+"ALL STAR TRIO": {
+"qid": "Q19667835",
+"label": "All-Star Trio",
+"description": "musical group",
+"born": null,
+"died": null,
+"links": 2
+},
+"AMELITA GALLI-CURCI": {
+"qid": "Q240989",
+"label": "Amelita Galli-Curci",
+"description": "Italian American opera singer",
+"born": 1882,
+"died": 1963,
+"links": 20
+},
+"AMERICAN REGIMENTAL BAND": null,
+"AMERICAN SYMPHONY ORCHESTRA": {
+"qid": "Q2916269",
+"label": "American Symphony Orchestra",
+"description": "non-profit organization in the USA",
+"born": null,
+"died": null,
+"links": 11
+},
+"AMY ELLERMAN": {
+"qid": "Q135922106",
+"label": "Amy Ellerman",
+"description": "American contralto and voice teacher",
+"born": 1887,
+"died": 1960,
+"links": 1
+},
+"AMY ELLERMAN and VERA BARSTOW": null,
+"ANDERSON NICOL": null,
+"ANDRE BENOIST": {
+"qid": "Q55650782",
+"label": "André Benoist",
+"description": "French pianist (1879-1953)",
+"born": 1879,
+"died": 1953,
+"links": 2
+},
+"ANITA RIO": null,
+"ANNA CASE": {
+"qid": "Q4766901",
+"label": "Anna Case",
+"description": "American opera singer",
+"born": 1888,
+"died": 1984,
+"links": 8
+},
+"ANTHONY GIAMMATTEO and FRED J. BRISSETT": null,
+"APOLLO MALE CHORUS": null,
+"ARGENTINE MARIMBA BAND": null,
+"ARMAND VECSEY AND HIS HUNGARIAN ORCHESTRA": null,
+"ARMAND VECSEY and HIS HUNGARIAN ORCHESTRA": null,
+"ARMAŃD VECSEY AND HIS HUNGARIAN ORCHESTRA": null,
+"ARTHUR BURNS": null,
+"ARTHUR FIELDS": {
+"qid": "Q709354",
+"label": "Arthur Fields",
+"description": "American musician (1888–1953)",
+"born": 1888,
+"died": 1953,
+"links": 5
+},
+"ARTHUR HOLT": {
+"qid": "Q709948",
+"label": "Arthur Höltge",
+"description": "German diplomat and ambassador",
+"born": 1932,
+"died": null,
+"links": 1
+},
+"ARTHUR LANGE'S ORCHESTRA": null,
+"ARTHUR MIDDLETON": null,
+"ATLANTIC DANCE ORCHESTRA": null,
+"Aage Wang Holm, Kgl. Operasanger København": null,
+"Acme Male Quartet": null,
+"Ada Adini": {
+"qid": "Q4678222",
+"label": "Ada Adini",
+"description": "American soprano",
+"born": 1855,
+"died": 1924,
+"links": 11
+},
+"Ada Adiny": {
+"qid": "Q4678222",
+"label": "Ada Adini",
+"description": "American soprano",
+"born": 1855,
+"died": 1924,
+"links": 11
+},
+"Ada Jones": {
+"qid": "Q1568359",
+"label": "Ada Jones",
+"description": "English-American singer (1873-1922)",
+"born": 1873,
+"died": 1922,
+"links": 9
+},
+"Adamo Didur": {
+"qid": "Q349160",
+"label": "Adamo Didur",
+"description": "Polish singer (1874–1946)",
+"born": 1874,
+"died": 1946,
+"links": 13
+},
+"Adamo Halpern": null,
+"Adelaidevonskilond Andrejewa": null,
+"Adelina Patti": {
+"qid": "Q234166",
+"label": "Adelina Patti",
+"description": "Spanish opera singer (1843–1919)",
+"born": 1843,
+"died": 1919,
+"links": 32
+},
+"Adolf Grobke": null,
+"Adolf Wallnofer": {
+"qid": "Q364481",
+"label": "Adolf Wallnöfer",
+"description": "Austrian composer and singer (1854-1946)",
+"born": 1854,
+"died": 1946,
+"links": 5
+},
+"Adolphe Marechal": {
+"qid": "Q4684431",
+"label": "Adolphe Maréchal",
+"description": "French opera singer (1867-1935)",
+"born": 1867,
+"died": 1935,
+"links": 2
+},
+"Aeolian Light Orchestra": null,
+"Agnes Kimball and Charles W. Harrison": null,
+"Agnes Nicholls": {
+"qid": "Q4693096",
+"label": "Agnes Nicholls",
+"description": "English soprano (1876–1959)",
+"born": 1876,
+"died": 1959,
+"links": 6
+},
+"Agustarello Affre": {
+"qid": "Q4694618",
+"label": "Agustarello Affre",
+"description": "French operatic tenor (1858–1931)",
+"born": 1858,
+"died": 1931,
+"links": 6
+},
+"Aino Ackte": {
+"qid": "Q259161",
+"label": "Aino Ackté",
+"description": "Finnish soprano (1876-1944)",
+"born": 1876,
+"died": 1944,
+"links": 27
+},
+"Alan Turner": {
+"qid": "Q63120148",
+"label": "Alan Turner",
+"description": "British baritone singer",
+"born": null,
+"died": null,
+"links": 0
+},
+"Alba Chretien-Vaguet": {
+"qid": "Q2830740",
+"label": "Alba Chrétien-Vaguet",
+"description": "singer (1872-1963)",
+"born": 1872,
+"died": 1963,
+"links": 4
+},
+"Albert Alvarez": {
+"qid": "Q19430061",
+"label": "Albert Raymond Alvarez",
+"description": "French operatic tenor",
+"born": 1861,
+"died": 1933,
+"links": 4
+},
+"Albert Lindquest": {
+"qid": "Q96628571",
+"label": "Albert Lindquest",
+"description": "American concert tenor, voice teacher, vaudeville, and operetta performer",
+"born": 1891,
+"died": 1984,
+"links": 1
+},
+"Albert Piccalugaa.": null,
+"Albert Spalding": {
+"qid": "Q2638863",
+"label": "Albert Spalding",
+"description": "American violinist (1888-1953)",
+"born": 1888,
+"died": 1953,
+"links": 8
+},
+"Albert Vaguet": {
+"qid": "Q2831602",
+"label": "Albert Vaguet",
+"description": "French singer (1865-1943)",
+"born": 1865,
+"died": 1943,
+"links": 3
+},
+"Alberto Caffo": null,
+"Alda": null,
+"Alda-Jacoby-Caruso-Journet": null,
+"Alder's Quintette": null,
+"Alessandro Bonci": {
+"qid": "Q1246383",
+"label": "Alessandro Bonci",
+"description": "Italian opera singer (1870–1940)",
+"born": 1870,
+"died": 1940,
+"links": 15
+},
+"Alessandro Moreschi": {
+"qid": "Q504969",
+"label": "Alessandro Moreschi",
+"description": "Italian castrato singer (1858–1922)",
+"born": 1858,
+"died": 1922,
+"links": 23
+},
+"Alexander Brothers Xylophone Band": null,
+"Alexander Debruille": null,
+"Alexander Mosjouhin": null,
+"Alexander Pirogova.": null,
+"Alexander Prince": null,
+"Alexander Rosanoff": null,
+"Alexanderm. Davidov": null,
+"Alexanderm. Karenzin": null,
+"Alexandermatveyevic Matveev": null,
+"Alexis Ghasne": null,
+"Alezander Keinemann, Kammersanger": null,
+"Alfonso Garulli": null,
+"Alfred Cortot": {
+"qid": "Q116057",
+"label": "Alfred Cortot",
+"description": "Franco-Swiss pianist and conductor",
+"born": 1877,
+"died": 1962,
+"links": 40
+},
+"Alfred Piccaver": {
+"qid": "Q876454",
+"label": "Alfred Piccaver",
+"description": "British opera singer (1884–1958)",
+"born": 1884,
+"died": 1958,
+"links": 8
+},
+"Alfred Piccaver - K.K. Hofoper Wien": null,
+"Alfred Vonbary": null,
+"Alice Cucini": {
+"qid": "Q4725801",
+"label": "Alice Cucini",
+"description": "Italian opera singer",
+"born": 1870,
+"died": 1949,
+"links": 4
+},
+"Alice Nielsen": {
+"qid": "Q4726032",
+"label": "Alice Nielsen",
+"description": "American opera singer (1872–1943)",
+"born": 1872,
+"died": 1943,
+"links": 10
+},
+"All Star Trio": {
+"qid": "Q19667835",
+"label": "All-Star Trio",
+"description": "musical group",
+"born": null,
+"died": null,
+"links": 2
+},
+"Allen Hinkley": null,
+"Allenc. Hinkley": null,
+"Alma Gluck": {
+"qid": "Q269815",
+"label": "Alma Gluck",
+"description": "American singer (1884–1938)",
+"born": 1884,
+"died": 1938,
+"links": 20
+},
+"Alma Gluck and Efrem Zimbalist": null,
+"Alma Gluck and Neapolitan Trio": null,
+"Alma Gluck and Orpheus Quartet": null,
+"Alois Grienauer": null,
+"Alois Pennarini": {
+"qid": "Q4734680",
+"label": "Aloys Pennarini",
+"description": "Austrian opera singer and singer",
+"born": 1870,
+"died": 1927,
+"links": 3
+},
+"Amedeo Bassi": {
+"qid": "Q3613879",
+"label": "Amedeo Bassi",
+"description": "Italian tenor (1874–1949)",
+"born": 1872,
+"died": 1949,
+"links": 8
+},
+"Amelia Billi": null,
+"Amelia Pinto": {
+"qid": "Q3613952",
+"label": "Amelia Pinto",
+"description": "Italian operatic soprano (1876-1946)",
+"born": 1876,
+"died": 1946,
+"links": 4
+},
+"Amelia Pollini": null,
+"Amelita Galli": {
+"qid": "Q240989",
+"label": "Amelita Galli-Curci",
+"description": "Italian American opera singer",
+"born": 1882,
+"died": 1963,
+"links": 20
+},
+"Amelita Galli Curci": {
+"qid": "Q240989",
+"label": "Amelita Galli-Curci",
+"description": "Italian American opera singer",
+"born": 1882,
+"died": 1963,
+"links": 20
+},
+"Amelita Galli-Curci": {
+"qid": "Q240989",
+"label": "Amelita Galli-Curci",
+"description": "Italian American opera singer",
+"born": 1882,
+"died": 1963,
+"links": 20
+},
+"Amelita Galli-Curci-Giuseppe de Luca": null,
+"American Republic Band": null,
+"American Symphony Orchestra": {
+"qid": "Q2916269",
+"label": "American Symphony Orchestra",
+"description": "non-profit organization in the USA",
+"born": null,
+"died": null,
+"links": 11
+},
+"American Symphony orch": {
+"qid": "Q2916269",
+"label": "American Symphony Orchestra",
+"description": "non-profit organization in the USA",
+"born": null,
+"died": null,
+"links": 11
+},
+"Amy Ellerman": {
+"qid": "Q135922106",
+"label": "Amy Ellerman",
+"description": "American contralto and voice teacher",
+"born": 1887,
+"died": 1960,
+"links": 1
+},
+"Andre Benoist": {
+"qid": "Q55650782",
+"label": "André Benoist",
+"description": "French pianist (1879-1953)",
+"born": 1879,
+"died": 1953,
+"links": 2
+},
+"Andrei Markovich Labinski": null,
+"Andreimarkovich Labinski": null,
+"Andresperello Desegurola": null,
+"Angelica Pandolfini": {
+"qid": "Q3616824",
+"label": "Angelica Pandolfini",
+"description": "Italian singer (1871–1959)",
+"born": 1871,
+"died": 1959,
+"links": 4
+},
+"Anita Rio": null,
+"Anka Horvat": null,
+"Anna Adamec-Oliva": null,
+"Anna Case": {
+"qid": "Q4766901",
+"label": "Anna Case",
+"description": "American opera singer",
+"born": 1888,
+"died": 1984,
+"links": 8
+},
+"Anna Hellstrom": {
+"qid": "Q4971398",
+"label": "Anna Oscàr",
+"description": "Swedish opera singer",
+"born": 1875,
+"died": 1915,
+"links": 4
+},
+"Anna Meitschik": null,
+"Anna Meyers and Original Memphis Five": null,
+"Annav. Kravetz": null,
+"Annavonbahr- Bahr-Mildenburg": null,
+"Anne Roselle": {
+"qid": "Q1029285",
+"label": "Anne Roselle",
+"description": "Hungarian actress and opera singer (1893–1989)",
+"born": 1894,
+"died": 1989,
+"links": 5
+},
+"Annie Dirkens": {
+"qid": "Q566929",
+"label": "Annie von Hammerstein",
+"description": "German singer (1869-1942)",
+"born": 1869,
+"died": 1942,
+"links": 5
+},
+"Anton Van Rooy": {
+"qid": "Q4776079",
+"label": "Anton van Rooy",
+"description": "Dutch opera singer (1870-1932)",
+"born": 1870,
+"died": 1932,
+"links": 6
+},
+"Anton Vanrooy": null,
+"Antonia Neshdanova": null,
+"Antoniavasilyevna Neshdanova": null,
+"Antonina Neshdanova": null,
+"Antonio Cortis": {
+"qid": "Q601713",
+"label": "Antonio Cortis",
+"description": "Spanish singer (1891-1952)",
+"born": 1891,
+"died": 1952,
+"links": 7
+},
+"Antonio Magini-Coletti": {
+"qid": "Q4776767",
+"label": "Antonio Magini-Coletti",
+"description": "Italian opera singer",
+"born": 1855,
+"died": 1912,
+"links": 2
+},
+"Antonio Paoli": {
+"qid": "Q4776855",
+"label": "Antonio Paoli",
+"description": "Puerto Rican opera singer (1871–1946)",
+"born": 1871,
+"died": 1946,
+"links": 9
+},
+"Antonio Pini-Corsi": {
+"qid": "Q4776871",
+"label": "Antonio Pini-Corsi",
+"description": "Italian opera singer",
+"born": 1858,
+"died": 1918,
+"links": 5
+},
+"Antonio Scotti": {
+"qid": "Q3620210",
+"label": "Antonio Scotti",
+"description": "Italian opera singer (1866–1936)",
+"born": 1866,
+"died": 1936,
+"links": 9
+},
+"Apollo Male Trio": null,
+"Argentine Marimba Band": null,
+"Aristodemo Giorgini": {
+"qid": "Q22368230",
+"label": "Aristodemo Giorgini",
+"description": "Italian tenor",
+"born": 1879,
+"died": 1937,
+"links": 5
+},
+"Armand Vecsey and His Hungarian Orchestra": null,
+"Armida Parsi-Pettinella": {
+"qid": "Q11906579",
+"label": "Armida Parsi-Pettinella",
+"description": "Italian mezzo-soprano died 1949",
+"born": 1868,
+"died": 1949,
+"links": 4
+},
+"Arnelita Galli-Curci": null,
+"Arthur Burns": null,
+"Arthur Fields": {
+"qid": "Q709354",
+"label": "Arthur Fields",
+"description": "American musician (1888–1953)",
+"born": 1888,
+"died": 1953,
+"links": 5
+},
+"Arthur Hall": null,
+"Arthur Lange's Orchestra": null,
+"Arthur Middleton": null,
+"Arthur Pryor's Band": null,
+"Arthur Wilson": {
+"qid": "Q908998",
+"label": "Dooley Wilson",
+"description": "American actor and musician (1886-1953)",
+"born": 1886,
+"died": 1953,
+"links": 25
+},
+"Arvid Odmann": null,
+"Atlantic Dance Orchestra": null,
+"Attilio Salvaneschi": null,
+"Attilo Salvaneschi": null,
+"Augustin Nuibo": {
+"qid": "Q110745936",
+"label": "Augustin Nuibo",
+"description": "[Francisco] (b Marseilles, May 1, 1874; d Nice, April 1948). French tenor. He studied with Victor Capoul in Paris and made his début there in Guillaume Tell (1904). He sang Turiddu at the Metropolitan the same year; he was known as Francisco Nuibo i",
+"born": 1874,
+"died": 1948,
+"links": 0
+},
+"Augusto Scampini": {
+"qid": "Q3629701",
+"label": "Augusto Scampini",
+"description": "Italian opera singer",
+"born": 1880,
+"died": 1939,
+"links": 1
+},
+"Aureliano Pertile": {
+"qid": "Q775431",
+"label": "Aureliano Pertile",
+"description": "Italian opera singer (1885-1952)",
+"born": 1885,
+"died": 1952,
+"links": 10
+},
+"Aurelio Mauri": null,
+"B. Lavin de Casas": null,
+"B. Lavin de Casas e Coro": null,
+"BAND OF THE 1ST LIFE GUARDS": null,
+"BANNER MALE QUARTETTE": null,
+"BAR HARBOR SOCIETY ORCHESTRA": null,
+"BARBARA KEMP (1886- )": null,
+"BENIAMINO GIGLI": {
+"qid": "Q159473",
+"label": "Beniamino Gigli",
+"description": "Italian opera singer (1890–1957)",
+"born": 1890,
+"died": 1957,
+"links": 41
+},
+"BESSIE JONES": {
+"qid": "Q255222",
+"label": "Bessie Jones",
+"description": "American folk musician and gospel singer",
+"born": 1902,
+"died": 1984,
+"links": 10
+},
+"BETSY LANE SHEPHERD": null,
+"BILLY DESMOND": null,
+"BILTMORE HOTEL ORCHESTRA": null,
+"BOB CANNON": null,
+"BOB HARING'S VELVETONE ORCHESTRA": null,
+"BOHEMIAN ORCHESTRA": null,
+"BOUDINI BROTHERS": null,
+"BROADWAY TRIO": null,
+"Bailey's Lucky Seven": null,
+"Band": {
+"qid": "Q215380",
+"label": "musical group",
+"description": "musical ensemble which performs music",
+"born": null,
+"died": null,
+"links": 58
+},
+"Band of H.M. 1st Life Guards": null,
+"Band of H.M. COLDSTREAM GUARDS": null,
+"Band of H.M. Scots Guards": null,
+"Banner Dance Orchestra": null,
+"Banner Male Quartet": null,
+"Baptist Hoffmann": {
+"qid": "Q807092",
+"label": "Baptist Hoffmann",
+"description": "German singer and opera singer (1863-1937)",
+"born": 1863,
+"died": 1937,
+"links": 4
+},
+"Beka London Orchestra": null,
+"Bella Paalen": {
+"qid": "Q28104274",
+"label": "Bella Paalen",
+"description": "Austrian opera singer",
+"born": 1881,
+"died": 1964,
+"links": 4
+},
+"Belvidere Trio": null,
+"Ben Scherzer": null,
+"Beniamino Gigli": {
+"qid": "Q159473",
+"label": "Beniamino Gigli",
+"description": "Italian opera singer (1890–1957)",
+"born": 1890,
+"died": 1957,
+"links": 41
+},
+"Bernardo De Muro": {
+"qid": "Q3638775",
+"label": "Bernardo de Muro",
+"description": "opera singer (1881–1955)",
+"born": 1881,
+"died": 1955,
+"links": 5
+},
+"Bernie Cummins & His Orch.": null,
+"Berta Morena": {
+"qid": "Q24737087",
+"label": "Berta Morena",
+"description": "German operatic soprano",
+"born": 1877,
+"died": 1952,
+"links": 5
+},
+"Bertha Morena": null,
+"Besses o' th' Barn Band": {
+"qid": "Q4896440",
+"label": "Besses o' th' Barn Band",
+"description": "UK musical group",
+"born": null,
+"died": null,
+"links": 2
+},
+"Bessie Abott": {
+"qid": "Q4896455",
+"label": "Bessie Abott",
+"description": "opera singer",
+"born": 1878,
+"died": 1919,
+"links": 6
+},
+"Bianca Lenzi": null,
+"Bice Adami": {
+"qid": "Q102075805",
+"label": "Bice Adami Corradetti",
+"description": "soprano (1875-1969)",
+"born": 1875,
+"died": 1969,
+"links": 0
+},
+"Bice Silvestri": null,
+"Billy Burton": {
+"qid": "Q862994",
+"label": "Billy Barton",
+"description": "American musician (1929–2011)",
+"born": 1929,
+"died": 2011,
+"links": 1
+},
+"Billy De Rex": null,
+"Billy Murray": {
+"qid": "Q440215",
+"label": "Billy Murray",
+"description": "American singer (1877–1954)",
+"born": 1877,
+"died": 1954,
+"links": 15
+},
+"Black Diamonds Band": null,
+"Blanche Marchesi": null,
+"Blondell Saxophone Quartette": null,
+"Bob Haring and His Orchestra": null,
+"Bob Haring and his Orchestra": null,
+"Bob Haring's Velvetone Orchestra": null,
+"Bohame-åÇTanz-Orchester": null,
+"Bohumil Benoni": {
+"qid": "Q18061416",
+"label": "Bohumil Benoni",
+"description": "Bohumil Benoni (1862-1942), Czech opera singer",
+"born": 1862,
+"died": 1942,
+"links": 2
+},
+"Borghild Bryhn": {
+"qid": "Q4960793",
+"label": "Borghild Langaard",
+"description": "Norwegian singer (1883-1939)",
+"born": 1883,
+"died": 1939,
+"links": 7
+},
+"Borghild Bryhn-Langaard": {
+"qid": "Q4960793",
+"label": "Borghild Langaard",
+"description": "Norwegian singer (1883-1939)",
+"born": 1883,
+"died": 1939,
+"links": 7
+},
+"Boston Symphony Orchestra": {
+"qid": "Q864369",
+"label": "Boston Symphony Orchestra",
+"description": "American symphony orchestra in Boston, MA",
+"born": null,
+"died": null,
+"links": 25
+},
+"Boudini Brothers": null,
+"Bourgeois": {
+"qid": "Q1021106",
+"label": "bourgeois house",
+"description": "representative residence building, a large and imposing dwelling",
+"born": null,
+"died": null,
+"links": 1
+},
+"Bozena Petanova-Setunska": null,
+"Brass Orchestra": {
+"qid": "Q12790111",
+"label": "Goriški pihalni orkester",
+"description": "Slovenian musical group; wind orchestra from Nova Gorica",
+"born": null,
+"died": null,
+"links": 1
+},
+"Broadway Dance Orchestra": null,
+"C. P. Morrison": null,
+"C. Warwick-Evans": null,
+"CARL FLESCH": {
+"qid": "Q215739",
+"label": "Carl Flesch",
+"description": "Hungarian violinist and teacher, 1873-1944",
+"born": 1873,
+"died": 1944,
+"links": 20
+},
+"CARLO PAMPINI": null,
+"CAROLINA LAZZARI": {
+"qid": "Q100587767",
+"label": "Carolina Lazzari",
+"description": "American opera singer",
+"born": 1891,
+"died": 1946,
+"links": 1
+},
+"CAROLINA LAZZARI and MARIO LAURENTI": null,
+"CARSTEN WOLL": {
+"qid": "Q5047014",
+"label": "Carsten Woll",
+"description": "American singer",
+"born": 1885,
+"died": 1962,
+"links": 1
+},
+"CECIL ELLIOTT": null,
+"CELESTINA BONINSEGNA": {
+"qid": "Q3664237",
+"label": "Celestina Boninsegna",
+"description": "singer (1877–1947)",
+"born": 1877,
+"died": 1947,
+"links": 8
+},
+"CESIRA FERRANI": {
+"qid": "Q404373",
+"label": "Cesira Ferrani",
+"description": "singer (1863–1943)",
+"born": 1863,
+"died": 1943,
+"links": 10
+},
+"CHARLES DAAB": null,
+"CHARLES HARRISON": null,
+"CHARLES HART": {
+"qid": "Q4496084",
+"label": "Charles Hart",
+"description": "British lyricist, songwriter and musician",
+"born": 1961,
+"died": null,
+"links": 10
+},
+"CHARLES HILTON": null,
+"CHARLES HILTON AND HARMONY QUARTET": null,
+"CHAS. F. ROBINSON": null,
+"CHAS. HARRISON": null,
+"CHERNIAVSKY TRIO": {
+"qid": "Q1070264",
+"label": "Cherniavsky Trio",
+"description": "Ukrainian-Canadian musical trio",
+"born": null,
+"died": null,
+"links": 3
+},
+"CHRISTINE MILLER": null,
+"CHURCH CHOIR": {
+"qid": "Q30906402",
+"label": "cantor",
+"description": "person who leads people in singing or sometimes in prayer",
+"born": null,
+"died": null,
+"links": 6
+},
+"CLAIRE LILLIAN PETKLER": null,
+"CLAUDIA MUZIO": {
+"qid": "Q271405",
+"label": "Claudia Muzio",
+"description": "Italian opera soprano (1889–1936)",
+"born": 1889,
+"died": 1936,
+"links": 18
+},
+"CLAUDIA MUZIO and MARIO LAURENTI": null,
+"CLIMAX BAND": null,
+"COLIN O'MORE": {
+"qid": "Q43301496",
+"label": "Colin O'More",
+"description": "American opera singer",
+"born": 1890,
+"died": 1956,
+"links": 2
+},
+"COMM. ENRICO CARUSO": null,
+"CONRAD'S ORCHESTRA": null,
+"CONSTANCE WENRWORTH": null,
+"CONSTANCE WENTWORTH": null,
+"CONSUELO ESCOBAR de CASTRO": null,
+"CONTINENTAL DANCE ORCHESTRA": null,
+"CRITERION QUARTET": {
+"qid": "Q101093845",
+"label": "The Criterion Quartet",
+"description": "musical group",
+"born": null,
+"died": null,
+"links": 1
+},
+"CYRENA VAN GORDON": {
+"qid": "Q5200584",
+"label": "Cyrena van Gordon",
+"description": "American opera singer (1893–1964)",
+"born": 1893,
+"died": 1964,
+"links": 3
+},
+"Cameo Concert Orchestra": null,
+"Cameo Dance Orchestra": null,
+"Carl Burrian": {
+"qid": "Q325279",
+"label": "Karel Burian",
+"description": "tenorista",
+"born": 1870,
+"died": 1924,
+"links": 10
+},
+"Carl Flesch": {
+"qid": "Q215739",
+"label": "Carl Flesch",
+"description": "Hungarian violinist and teacher, 1873-1944",
+"born": 1873,
+"died": 1944,
+"links": 20
+},
+"Carl Meister": null,
+"Carlo Albani": {
+"qid": "Q28611548",
+"label": "Carlo Albani",
+"description": "tenor vocal",
+"born": 1873,
+"died": 1924,
+"links": 0
+},
+"Carlo Caffetto": null,
+"Carlo Galeffi": {
+"qid": "Q1154378",
+"label": "Carlo Galeffi",
+"description": "Italian opera singer (1884–1961)",
+"born": 1884,
+"died": 1961,
+"links": 7
+},
+"Carlo Ottolini": {
+"qid": "Q134445376",
+"label": "Carlo Porto",
+"description": "(b c1800; d 1836 or later).Italian bass",
+"born": null,
+"died": null,
+"links": 0
+},
+"Carmen Melis": {
+"qid": "Q2750627",
+"label": "Carmen Melis",
+"description": "singer (1885–1967)",
+"born": 1885,
+"died": 1967,
+"links": 7
+},
+"Caro Roma": {
+"qid": "Q5044190",
+"label": "Caro Roma",
+"description": "American opera singer and composer",
+"born": 1866,
+"died": 1937,
+"links": 6
+},
+"Carolina Lazzari": {
+"qid": "Q100587767",
+"label": "Carolina Lazzari",
+"description": "American opera singer",
+"born": 1891,
+"died": 1946,
+"links": 1
+},
+"Carolina Pietracewska": null,
+"Caroliona Lazzari": null,
+"Caruso": {
+"qid": "Q2564506",
+"label": "Caruso",
+"description": "original song written, composed, and performed by Lucio Dalla",
+"born": null,
+"died": null,
+"links": 16
+},
+"Casino Dance Orchestra": null,
+"Casino Orchestra": null,
+"Catherine Mastio": {
+"qid": "Q55233759",
+"label": "Catherine Mastio",
+"description": "French soprano",
+"born": 1877,
+"died": 1940,
+"links": 1
+},
+"Cecilia Hansen": {
+"qid": "Q1052393",
+"label": "Cecilia Hansen",
+"description": "Russian violinist (1897-1989)",
+"born": 1897,
+"died": 1989,
+"links": 6
+},
+"Celestina Boninsegna": {
+"qid": "Q3664237",
+"label": "Celestina Boninsegna",
+"description": "singer (1877–1947)",
+"born": 1877,
+"died": 1947,
+"links": 8
+},
+"Cesar Vezzani": {
+"qid": "Q3010509",
+"label": "César Vezzani",
+"description": "French opera singer",
+"born": 1888,
+"died": 1951,
+"links": 3
+},
+"Cesira Ferrani": {
+"qid": "Q404373",
+"label": "Cesira Ferrani",
+"description": "singer (1863–1943)",
+"born": 1863,
+"died": 1943,
+"links": 10
+},
+"Charles Bennett": null,
+"Charles Cinway": null,
+"Charles D'Almaine": {
+"qid": "Q18716128",
+"label": "Charles D'Almaine",
+"description": "violinist, recording pioneer",
+"born": 1871,
+"died": 1943,
+"links": 2
+},
+"Charles Daab": null,
+"Charles Dalmores": {
+"qid": "Q5076690",
+"label": "Charles Dalmorès",
+"description": "French opera singer (1871–1939)",
+"born": 1871,
+"died": 1939,
+"links": 6
+},
+"Charles Gilbert": null,
+"Charles Gilibert": {
+"qid": "Q29073418",
+"label": "Charles Gilibert",
+"description": "French opera singer",
+"born": 1866,
+"died": 1910,
+"links": 1
+},
+"Charles Harrison": null,
+"Charles Hart": {
+"qid": "Q4496084",
+"label": "Charles Hart",
+"description": "British lyricist, songwriter and musician",
+"born": 1961,
+"died": null,
+"links": 10
+},
+"Charles Hilton": null,
+"Charles Hilton and Harmony Quartet": null,
+"Charles Marshall": {
+"qid": "Q104698687",
+"label": "Charles Marshall",
+"description": "composer (1857-1927)",
+"born": 1857,
+"died": 1927,
+"links": 0
+},
+"Charles Rousseliere": {
+"qid": "Q1000421",
+"label": "Charles Rousselière",
+"description": "French opera singer (1875-1950)",
+"born": 1875,
+"died": 1950,
+"links": 6
+},
+"Charlottemarie Agussol": null,
+"Chicago Symphony Orchestra": {
+"qid": "Q1050470",
+"label": "Chicago Symphony Orchestra",
+"description": "symphony orchestra in Chicago, Illinois, USA",
+"born": null,
+"died": null,
+"links": 29
+},
+"Christine Miller": null,
+"Claire Friche": {
+"qid": "Q42260081",
+"label": "Claire Friché",
+"description": "Belgian opera singer",
+"born": 1875,
+"died": 1968,
+"links": 2
+},
+"Clarence Whitehill": {
+"qid": "Q5126814",
+"label": "Clarence Whitehill",
+"description": "American opera singer",
+"born": 1871,
+"died": 1932,
+"links": 4
+},
+"Clark's Marimba Orchestra": null,
+"Claudia Muzio": {
+"qid": "Q271405",
+"label": "Claudia Muzio",
+"description": "Italian opera soprano (1889–1936)",
+"born": 1889,
+"died": 1936,
+"links": 18
+},
+"Climax Band": null,
+"Colin O'More": {
+"qid": "Q43301496",
+"label": "Colin O'More",
+"description": "American opera singer",
+"born": 1890,
+"died": 1956,
+"links": 2
+},
+"Coliseum Male Quartette": null,
+"Conklin's Society Orch.": null,
+"Conny Molin": null,
+"Conway's Band": null,
+"Creatore and His Band": null,
+"Criterion Male Quartet": null,
+"Criterion Quartet": {
+"qid": "Q101093845",
+"label": "The Criterion Quartet",
+"description": "musical group",
+"born": null,
+"died": null,
+"links": 1
+},
+"Criterion Quartette": null,
+"D.I. Buchtojarov": null,
+"DE GROOT AND THE PICCADILLY ORCHESTRA": null,
+"DMITRI ALEXEIEVITCH SMIRNÒV": null,
+"DOROTHY LEIGH": {
+"qid": "Q5298538",
+"label": "Dorothy Maynor",
+"description": "American singer (1910–1996)",
+"born": 1910,
+"died": 1996,
+"links": 5
+},
+"Dajos Bala - Kanstner-Kapelle": null,
+"Dajos Bala kanstner-Kapelle": null,
+"Dajos Béla": null,
+"Daly's Theatre Orchestra": null,
+"Dame Nellie Melba": {
+"qid": "Q237607",
+"label": "Nellie Melba",
+"description": "Australian opera singer (1861–1931)",
+"born": 1861,
+"died": 1931,
+"links": 41
+},
+"Dan Beddoe": {
+"qid": "Q5213131",
+"label": "Dan Beddoe",
+"description": "British opera singer (1863-1937)",
+"born": 1863,
+"died": 1937,
+"links": 4
+},
+"Dance Orchestra": {
+"qid": "Q207378",
+"label": "big band",
+"description": "type of music ensemble associated with jazz and Swing Era music",
+"born": null,
+"died": null,
+"links": 43
+},
+"Danse orkester 'Efim Schachmeister'": null,
+"Danseorkester 'Metropol'": null,
+"Dante's Band": null,
+"Dante's Concert Band": null,
+"David": {
+"qid": "Q5383",
+"label": "David Bowie",
+"description": "English musician and actor (1947–2016)",
+"born": 1947,
+"died": 2016,
+"links": 136
+},
+"David Bispham": {
+"qid": "Q4087249",
+"label": "David Bispham",
+"description": "American operatic baritone (1857–1921)",
+"born": 1857,
+"died": 1921,
+"links": 9
+},
+"David Ney": {
+"qid": "Q1217631",
+"label": "Dávid Ney",
+"description": "(1842--1905) opera singer",
+"born": 1842,
+"died": 1905,
+"links": 4
+},
+"Davidk. Jushin": null,
+"Davidk. Lushin": null,
+"De Muro": null,
+"Dell'Acqua": null,
+"Desider Aranyi": {
+"qid": "Q680601",
+"label": "Desider Arányi",
+"description": "Hungarian singer and opera singer (1868-1923)",
+"born": 1868,
+"died": 1923,
+"links": 6
+},
+"Desider Zador": {
+"qid": "Q64008711",
+"label": "Desider Zador",
+"description": "opera singer (1873-1931)",
+"born": 1873,
+"died": 1931,
+"links": 2
+},
+"Det gule Pala's orkester": null,
+"Dinh Gilly": {
+"qid": "Q5278296",
+"label": "Dinh Gilly",
+"description": "French opera singer (1877–1940)",
+"born": 1877,
+"died": 1940,
+"links": 3
+},
+"Dmitri Smirnov": {
+"qid": "Q3819307",
+"label": "Dmitri Smirnov",
+"description": "Russian tenor (1882–1944)",
+"born": 1882,
+"died": 1944,
+"links": 7
+},
+"Dmitri Smirnóv": {
+"qid": "Q3819307",
+"label": "Dmitri Smirnov",
+"description": "Russian tenor (1882–1944)",
+"born": 1882,
+"died": 1944,
+"links": 7
+},
+"Dmitria Smirnov": null,
+"Dmitria. Smirnov": null,
+"Dmitrialexeyevich Smirnov": null,
+"Dmitrii. Buchtojarov": null,
+"Dmitriivanovich Buchtojarov": null,
+"Domenico Viglione-Borghese": {
+"qid": "Q15948661",
+"label": "Domenico Viglione Borghese",
+"description": "Italian singer and actor (1877-1957)",
+"born": 1877,
+"died": 1957,
+"links": 6
+},
+"E. Von Suppe": null,
+"EDDIE PEABODY": {
+"qid": "Q5336393",
+"label": "Eddie Peabody",
+"description": "American musician and entertainer (1902–1970)",
+"born": 1902,
+"died": 1970,
+"links": 5
+},
+"EDGAR CROSSLEY": null,
+"EDISON CONCERT BAND": null,
+"EDITH LORAND ORCHESTRA": null,
+"EDITH McDONALD": null,
+"EDMOND CLEMENT": {
+"qid": "Q5338851",
+"label": "Edmond Clément",
+"description": "French opera singer (1867-1928)",
+"born": 1867,
+"died": 1928,
+"links": 7
+},
+"EDMUND THIELE": null,
+"EDUARD MITTELSTADT": null,
+"ELIZABETH SCHUMANN": null,
+"ELIZABETH SPENCER AND THOMAS CHALMERS": null,
+"ELIZABETH SPENCER and CHARLES HART": null,
+"ELLIOT SHAW": null,
+"ELLIOTT SHAW": {
+"qid": "Q102046197",
+"label": "Elliott Stanton Shaw",
+"description": "American singer",
+"born": 1887,
+"died": 1973,
+"links": 1
+},
+"ELMAN STRING QUARTET": null,
+"ELSHUCO TRIO": null,
+"EMILIA VERGERI y CARLOS VILLARIAS": null,
+"EMMA ALBANI": {
+"qid": "Q2503633",
+"label": "Emma Albani",
+"description": "Canadian opera soprano (1847-1930)",
+"born": 1847,
+"died": 1930,
+"links": 17
+},
+"EMMA ROBERTS": null,
+"EMPIRE STATE MILITARY BAND": null,
+"EMPIRE SYMPHONY ORCHESTRA": null,
+"ENRICO CARUSO": {
+"qid": "Q170726",
+"label": "Enrico Caruso",
+"description": "Italian opera singer (1873–1921)",
+"born": 1873,
+"died": 1921,
+"links": 84
+},
+"ERDODY AND HIS FAMOUS ORCHESTRA": null,
+"ERNEST HARE": null,
+"EUROPEAN CONCERT BAND": null,
+"EVA GAUTHIER": {
+"qid": "Q2041717",
+"label": "Éva Gauthier",
+"description": "Canadian-American mezzo-soprano and voice teacher (1885-1958)",
+"born": 1885,
+"died": 1958,
+"links": 14
+},
+"Eddie Davis Orchestra": null,
+"Eddie Nelson": null,
+"Edison Concert Band": null,
+"Edith Helena": {
+"qid": "Q5338565",
+"label": "Edith Helena",
+"description": "American singer (1876–1956)",
+"born": 1876,
+"died": 1956,
+"links": 2
+},
+"Edith Mason": {
+"qid": "Q5338622",
+"label": "Edith Mason",
+"description": "American opera singer (1892-1973)",
+"born": 1892,
+"died": 1973,
+"links": 7
+},
+"Edith-Lorand-Orchester": null,
+"Edmond Clement": {
+"qid": "Q5338851",
+"label": "Edmond Clément",
+"description": "French opera singer (1867-1928)",
+"born": 1867,
+"died": 1928,
+"links": 7
+},
+"Edoardo Garbin": {
+"qid": "Q2344340",
+"label": "Edoardo Garbin",
+"description": "Italian opera singer (1865-1943)",
+"born": 1865,
+"died": 1943,
+"links": 9
+},
+"Edouard Dereszke": null,
+"Eduard Lankow": null,
+"Eduard Mörike": {
+"qid": "Q1289373",
+"label": "Eduard Mörike",
+"description": "German composer and pianist (1877–1929)",
+"born": 1877,
+"died": 1929,
+"links": 4
+},
+"Edward Johnson": null,
+"Edward Lloyd": {
+"qid": "Q5344187",
+"label": "Edward Lloyd",
+"description": "British tenor singer (1845–1927)",
+"born": 1845,
+"died": 1927,
+"links": 6
+},
+"Edyth Walker": {
+"qid": "Q5346984",
+"label": "Edyth Walker",
+"description": "American opera singer (1867–1950)",
+"born": 1867,
+"died": 1950,
+"links": 6
+},
+"Efim Schachmeister u. sein Kanstler-ensembl.": null,
+"Efrem Zimbalist": {
+"qid": "Q614454",
+"label": "Efrem Zimbalist",
+"description": "Russian-American violinist, composer, teacher, conductor (1889–1985)",
+"born": 1889,
+"died": 1985,
+"links": 19
+},
+"Ekaterinaalexandrov Orel": null,
+"Eleanor Jones-Hudson": null,
+"Elena Gerhardt": {
+"qid": "Q70380",
+"label": "Elena Gerhardt",
+"description": "German classical singer (1883-1961)",
+"born": 1883,
+"died": 1961,
+"links": 12
+},
+"Elena Ruszcowska-Egidio Cunego": null,
+"Elena Theodorini": {
+"qid": "Q3050729",
+"label": "Elena Teodorini",
+"description": "Romanian singer",
+"born": 1857,
+"died": 1926,
+"links": 11
+},
+"Elenak. Katulskaya": null,
+"Elenaklimentyeva Katulskaya": null,
+"Elisa Bruno": {
+"qid": "Q102281181",
+"label": "Elisa Bruno",
+"description": "singer",
+"born": 1869,
+"died": null,
+"links": 0
+},
+"Elisa Petri": {
+"qid": "Q85509370",
+"label": "Elisa Petri",
+"description": "Italian opera singer",
+"born": 1869,
+"died": 1929,
+"links": 2
+},
+"Elisabeth Rethberg": {
+"qid": "Q68911",
+"label": "Elisabeth Rethberg",
+"description": "German American opera singer (1894-1976)",
+"born": 1894,
+"died": 1976,
+"links": 13
+},
+"Elizabeth Spencer": null,
+"Elizavyetaf. Petrenko": null,
+"Ellen Beach Yaw": {
+"qid": "Q5364753",
+"label": "Ellen Beach Yaw",
+"description": "American coloratura soprano (1869-1947)",
+"born": 1869,
+"died": 1947,
+"links": 5
+},
+"Ellen Brandt-Forster": {
+"qid": "Q1331797",
+"label": "Ellen Brandt",
+"description": "Austrian opera singer (1866–1921)",
+"born": 1866,
+"died": 1921,
+"links": 2
+},
+"Ellen Holm": null,
+"Ellen Holm og Nicolai Brechling": null,
+"Ellen Yaw": null,
+"Ellenbeach Yaw": null,
+"Elliott Shaw": {
+"qid": "Q102046197",
+"label": "Elliott Stanton Shaw",
+"description": "American singer",
+"born": 1887,
+"died": 1973,
+"links": 1
+},
+"Elman String Quartet": null,
+"Elsa Hensel-Schweitzer": null,
+"Else Gentner-Fischer": {
+"qid": "Q108375",
+"label": "Else Gentner-Fischer",
+"description": "singer (1883–1943)",
+"born": 1883,
+"died": 1943,
+"links": 4
+},
+"Elvino Ventura": {
+"qid": "Q100149030",
+"label": "Elvino Ventura",
+"description": "opera singer (1875-1931)",
+"born": 1875,
+"died": 1931,
+"links": 2
+},
+"Elvira Ceresoli": null,
+"Emerson Dance Orchestra": null,
+"Emerson International Symphony Orchestra": null,
+"Emerson Military Band": null,
+"Emerson Trumpet Quartet": null,
+"Emil Scaramberg": null,
+"Emile Cossira": {
+"qid": "Q20749292",
+"label": "Émile Cossira",
+"description": "tenor from France",
+"born": 1854,
+"died": 1923,
+"links": 1
+},
+"Emile Scaramberg": null,
+"Emilie Herzog": {
+"qid": "Q40166806",
+"label": "Emilie Welti-Herzog",
+"description": "Swiss opera singer (1859-1923)",
+"born": 1860,
+"died": 1923,
+"links": 3
+},
+"Emilio Degogorza": null,
+"Emilio Perea": {
+"qid": "Q74587698",
+"label": "Emilio Perea",
+"description": "Italian singer",
+"born": 1884,
+"died": 1946,
+"links": 3
+},
+"Emilio de Gogorza": {
+"qid": "Q5371973",
+"label": "Emilio de Gogorza",
+"description": "American opera singer",
+"born": 1872,
+"died": 1949,
+"links": 6
+},
+"Emma Albanie.": null,
+"Emma Calve": {
+"qid": "Q452065",
+"label": "Emma Calvé",
+"description": "French operatic soprano (1858-1942)",
+"born": 1858,
+"died": 1942,
+"links": 26
+},
+"Emma Calvé": {
+"qid": "Q452065",
+"label": "Emma Calvé",
+"description": "French operatic soprano (1858-1942)",
+"born": 1858,
+"died": 1942,
+"links": 26
+},
+"Emma Carelli": {
+"qid": "Q5372752",
+"label": "Emma Carelli",
+"description": "Italian singer",
+"born": 1877,
+"died": 1928,
+"links": 9
+},
+"Emma Eames": {
+"qid": "Q451680",
+"label": "Emma Eames",
+"description": "American singer (1865-1952)",
+"born": 1865,
+"died": 1952,
+"links": 15
+},
+"Emma Juch": {
+"qid": "Q5372868",
+"label": "Emma Juch",
+"description": "Austrian-American soprano (1860–1939)",
+"born": 1861,
+"died": 1939,
+"links": 3
+},
+"Emma Trentini": {
+"qid": "Q5372979",
+"label": "Emma Trentini",
+"description": "singer (1878-1959)",
+"born": 1878,
+"died": 1959,
+"links": 6
+},
+"Emmanuel Chabrier": {
+"qid": "Q313374",
+"label": "Emmanuel Chabrier",
+"description": "French Romantic composer and pianist",
+"born": 1841,
+"died": 1894,
+"links": 37
+},
+"Emmi Leisner": {
+"qid": "Q10482294",
+"label": "Emmi Leisner",
+"description": "German opera and concert singer",
+"born": 1885,
+"died": 1958,
+"links": 6
+},
+"Emmy Destinn": {
+"qid": "Q271731",
+"label": "Emmy Destinn",
+"description": "Czech operatic soprano with a strong and soaring lyric-playwright voice (1878-1930)",
+"born": 1878,
+"died": 1930,
+"links": 23
+},
+"Empire State Military Band": null,
+"Enrico Caruso": {
+"qid": "Q170726",
+"label": "Enrico Caruso",
+"description": "Italian opera singer (1873–1921)",
+"born": 1873,
+"died": 1921,
+"links": 84
+},
+"Enrico Caruso and Antonio Scotti": null,
+"Enrico Caruso and Mario Ancona": null,
+"Enrico Caruso and Metropolitan Opera Chorus": null,
+"Enrico Caruso and Mischa Elman": null,
+"Enrico Moreo": null,
+"Erdody's Hotel Pennsylvania Orchestra": null,
+"Erik Schmedes": {
+"qid": "Q956361",
+"label": "Erik Schmedes",
+"description": "Danish opera singer (1868-1931)",
+"born": 1868,
+"died": 1931,
+"links": 10
+},
+"Erika Morini": {
+"qid": "Q90488",
+"label": "Erika Morini",
+"description": "Austrian musician (1904–1995)",
+"born": 1904,
+"died": 1995,
+"links": 11
+},
+"Erika Wedekind": {
+"qid": "Q91728",
+"label": "Erika Wedekind",
+"description": "German opera singer (1868–1944)",
+"born": 1868,
+"died": 1944,
+"links": 10
+},
+"Ernest Hare and Billy Jones": null,
+"Ernest Vandyck": null,
+"Ernestina Bendazzi-Garulli": null,
+"Ernestina Tebro": null,
+"Ernestine Farber-Strasser": null,
+"Ernestine Schumann-Heink": {
+"qid": "Q79035",
+"label": "Ernestine Schumann-Heink",
+"description": "Austrian-American singer (1861–1936)",
+"born": 1861,
+"died": 1936,
+"links": 17
+},
+"Ernst Albert Couturier": null,
+"Ernst Kraus": {
+"qid": "Q247858",
+"label": "Ernst Kraus",
+"description": "tenor",
+"born": 1863,
+"died": 1941,
+"links": 7
+},
+"Esther Nelson and Charles Hart": null,
+"Esther Pallisser": null,
+"Ethel Finnie": {
+"qid": "Q18150935",
+"label": "Ethel Finnie",
+"description": "American classic blues singer",
+"born": 1898,
+"died": 1981,
+"links": 3
+},
+"Ethel Fleming": null,
+"Eugene Witting": null,
+"Eugenia Mantelli": {
+"qid": "Q5407910",
+"label": "Eugenia Mantelli",
+"description": "singer",
+"born": 1860,
+"died": 1926,
+"links": 5
+},
+"Eugenio Giraldoni": {
+"qid": "Q15453257",
+"label": "Eugenio Giraldoni",
+"description": "Italian opera singer",
+"born": 1871,
+"died": 1924,
+"links": 8
+},
+"European Symphony Orchestra": null,
+"Eva Vonderosten": null,
+"Evan Williams": null,
+"Evgenieduardovich Witting": null,
+"Evgeniya Zbrujeva": null,
+"Evgeniyai. Zbrujeva": null,
+"Evgeniyaivanova Zbrujeva": null,
+"Evgeniyaivanovna Zbrujeva": null,
+"Ezio Pinza": {
+"qid": "Q543293",
+"label": "Ezio Pinza",
+"description": "Italian opera singer (1892-1957)",
+"born": 1892,
+"died": 1957,
+"links": 20
+},
+"F. W. N. Crouch": null,
+"F. WHEELER WADSWORTH": {
+"qid": "Q100311445",
+"label": "Wheeler Wadsworth",
+"description": "American musician",
+"born": 1890,
+"died": 1954,
+"links": 1
+},
+"F.D. Augustov": null,
+"F.I. Polyaev": null,
+"F.v. Blon": null,
+"FERDINAND HIMMELREICH": null,
+"FERERA AND FRANCHINI": null,
+"FERNANDO GUANERI": null,
+"FLETCHER HENDERSON AND HIS ORCHESTRA": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"FLONZALEY QUARTET": null,
+"FLORENCE EASTON": {
+"qid": "Q5460606",
+"label": "Florence Easton",
+"description": "English singer",
+"born": 1882,
+"died": 1955,
+"links": 7
+},
+"FLORENCE WELLS": null,
+"FOREST LAMONT": null,
+"FRANCESCO TAMAGNO": {
+"qid": "Q1248319",
+"label": "Francesco Tamagno",
+"description": "Italian operatic singer (1850–1905)",
+"born": 1850,
+"died": 1905,
+"links": 21
+},
+"FRANCIS DE SOTO": null,
+"FRANK STUART": null,
+"FRANK WILLIAMS": null,
+"FRANZ FALKENBURG": null,
+"FRED HUGHES": {
+"qid": "Q16729962",
+"label": "Fred Hughes",
+"description": "African American musician",
+"born": null,
+"died": null,
+"links": 3
+},
+"FRED L. LANDAU": null,
+"FRED SHAW": null,
+"FRED VAN EPS": null,
+"FRED WILDON": null,
+"FREDERICK KINSLEY": {
+"qid": "Q124043794",
+"label": "Frederick Kinsley",
+"description": "American organist",
+"born": 1886,
+"died": 1960,
+"links": 1
+},
+"FRIEDA HEMPEL": {
+"qid": "Q86727",
+"label": "Frieda Hempel",
+"description": "German soprano singer (1885–1955)",
+"born": 1885,
+"died": 1955,
+"links": 14
+},
+"FRITZ KREISLER": {
+"qid": "Q78517",
+"label": "Fritz Kreisler",
+"description": "Austrian violinist and composer (1875-1962)",
+"born": 1875,
+"died": 1962,
+"links": 43
+},
+"Fanny Toresella": {
+"qid": "Q102278582",
+"label": "Fanny Torresella",
+"description": "soprano (1856-1914)",
+"born": 1856,
+"died": 1914,
+"links": 1
+},
+"Farrar": null,
+"Farrar - Viafora - Caruso - Scotti": null,
+"Farrar-Clement": null,
+"Faust": null,
+"Fedor Chaliapin": {
+"qid": "Q189164",
+"label": "Feodor Chaliapin",
+"description": "Russian opera singer and actor (1873-1938)",
+"born": 1873,
+"died": 1938,
+"links": 60
+},
+"Felia Litvinne": {
+"qid": "Q952599",
+"label": "Félia Litvinne",
+"description": "Russian-born, French-based dramatic soprano",
+"born": 1863,
+"died": 1936,
+"links": 15
+},
+"Felicie Huni-Mihacsek": {
+"qid": "Q3068099",
+"label": "Felicie Hüni-Mihacsek",
+"description": "singer",
+"born": 1891,
+"died": 1976,
+"links": 7
+},
+"Felicie Kaschowska": null,
+"Feodor Chaliapin": {
+"qid": "Q189164",
+"label": "Feodor Chaliapin",
+"description": "Russian opera singer and actor (1873-1938)",
+"born": 1873,
+"died": 1938,
+"links": 60
+},
+"Ferera and Franchini": null,
+"Fernand Baer": null,
+"Fernando Delucia": null,
+"Fernando Melucia": null,
+"Fernando Valero": {
+"qid": "Q5860351",
+"label": "Fernando Valero",
+"description": "Spanish opera singer",
+"born": 1855,
+"died": 1914,
+"links": 3
+},
+"Ferrera-Franchini Quartet": null,
+"Ferruccio Giannini": {
+"qid": "Q16555810",
+"label": "Ferruccio Giannini",
+"description": "Italian opera singer (1868-1948)",
+"born": 1868,
+"died": 1948,
+"links": 4
+},
+"Ferruccio Gianninif.": null,
+"Ferrucio Corradetti": null,
+"Fiorello Giraud": {
+"qid": "Q4180554",
+"label": "Fiorello",
+"description": "Italian opera singer (1870–1928)",
+"born": 1870,
+"died": 1928,
+"links": 6
+},
+"Fletcher Henderson and His Orchestra": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Flonzaley Quartet": null,
+"Florence Easton & Crimi Giulio": null,
+"Florence Ferrell": null,
+"Florentine Quartet": null,
+"Frances Alda": {
+"qid": "Q3398990",
+"label": "Frances Alda",
+"description": "New Zealand-born Australian operatic soprano (1879–1952)",
+"born": 1879,
+"died": 1952,
+"links": 14
+},
+"Frances Alda and Mischa Elman": null,
+"Frances Saville": {
+"qid": "Q94752099",
+"label": "Frances Saville",
+"description": "American-Australian opera singer",
+"born": 1870,
+"died": 1939,
+"links": 2
+},
+"Francesco Marconi": {
+"qid": "Q5479431",
+"label": "Francesco Marconi",
+"description": "Italian singer",
+"born": 1853,
+"died": 1916,
+"links": 5
+},
+"Francesco Navarini": {
+"qid": "Q3750340",
+"label": "Francesco Navarrini",
+"description": "Italian basso (1855-1923)",
+"born": 1855,
+"died": 1923,
+"links": 5
+},
+"Francesco Signorini": {
+"qid": "Q102075792",
+"label": "Francesco Signorini",
+"description": "tenor (1860-1927)",
+"born": 1860,
+"died": 1927,
+"links": 0
+},
+"Francesco Tamagno": {
+"qid": "Q1248319",
+"label": "Francesco Tamagno",
+"description": "Italian operatic singer (1850–1905)",
+"born": 1850,
+"died": 1905,
+"links": 21
+},
+"Francesco Vignas": {
+"qid": "Q3390949",
+"label": "Francisco Viñas",
+"description": "Spanish opera singer (1863–1933)",
+"born": 1863,
+"died": 1933,
+"links": 8
+},
+"Francescomaria Bonini": null,
+"Francis Maclennan": {
+"qid": "Q29459991",
+"label": "Francis Maclennan",
+"description": "American opera singer",
+"born": 1873,
+"died": 1935,
+"links": 2
+},
+"Francisco D'Andrade": {
+"qid": "Q453717",
+"label": "Francisco d’Andrade",
+"description": "Portuguese opera singer (1859–1921)",
+"born": 1859,
+"died": 1921,
+"links": 10
+},
+"Francisco Nuibo": null,
+"Francoeur": null,
+"Frank Horning": null,
+"Frank La Forge": {
+"qid": "Q5487829",
+"label": "Frank La Forge",
+"description": "American composer and pianist (1879–1953)",
+"born": 1879,
+"died": 1953,
+"links": 4
+},
+"Frank Sterling": null,
+"Frank Wright and Frank Bessinger": null,
+"Franz Gautier": null,
+"Franz Naval": {
+"qid": "Q87156",
+"label": "Franz Naval",
+"description": "Austrian singer and opera singer (1865–1939)",
+"born": 1865,
+"died": 1939,
+"links": 7
+},
+"Franz Pacal": {
+"qid": "Q18223332",
+"label": "Franz Pácal",
+"description": "Czech opera singer",
+"born": 1865,
+"died": 1938,
+"links": 3
+},
+"Fred Carlo": null,
+"Fred Van Eps": null,
+"Frederic Knight Logan": {
+"qid": "Q54944029",
+"label": "Frederic Knight Logan",
+"description": "American composer (1871-1928)",
+"born": 1871,
+"died": 1928,
+"links": 0
+},
+"Frederic Martin": null,
+"Frida Leider": {
+"qid": "Q70177",
+"label": "Frida Leider",
+"description": "singer (1888–1975)",
+"born": 1888,
+"died": 1975,
+"links": 15
+},
+"Frieda Hempel": {
+"qid": "Q86727",
+"label": "Frieda Hempel",
+"description": "German soprano singer (1885–1955)",
+"born": 1885,
+"died": 1955,
+"links": 14
+},
+"Friscoe": null,
+"Fritz Kreisler": {
+"qid": "Q78517",
+"label": "Fritz Kreisler",
+"description": "Austrian violinist and composer (1875-1962)",
+"born": 1875,
+"died": 1962,
+"links": 43
+},
+"Fritz Kreisler and Efrem Zimbalist": null,
+"Fritz Schrodter": {
+"qid": "Q1468303",
+"label": "Fritz Schrödter",
+"description": "German opera singer (1855–1924)",
+"born": 1855,
+"died": 1924,
+"links": 1
+},
+"Fritzi Jokl": {
+"qid": "Q1469225",
+"label": "Fritzi Jokl",
+"description": "Austrian singer and opera singer (1895–1974)",
+"born": 1895,
+"died": 1974,
+"links": 3
+},
+"Froken Borghild Bryhn": null,
+"Frosini": null,
+"Fry's Million Dollar Pier Orchestra": null,
+"G Sylva": null,
+"G. Mario Sammarco": null,
+"GARDE REPUBLICAINE BAND": null,
+"GARDE REPUBLICAINE BAND OF FRANCE": null,
+"GEORGE ALEXANDER": {
+"qid": "Q1374708",
+"label": "George Alexander Macfarren",
+"description": "British composer and musicologist (1813–1887)",
+"born": 1813,
+"died": 1887,
+"links": 20
+},
+"GEORGE BARNEY": null,
+"GEORGE GLOVER": null,
+"GERALDINE FARRAR": {
+"qid": "Q241498",
+"label": "Geraldine Farrar",
+"description": "American soprano opera singer and film actress (1882–1967)",
+"born": 1882,
+"died": 1967,
+"links": 34
+},
+"GIACOMO RIMINI": {
+"qid": "Q5557917",
+"label": "Giacomo Rimini",
+"description": "Italian baritone (1888–1952)",
+"born": 1887,
+"died": 1952,
+"links": 5
+},
+"GIOVANNI MARTINELLI": {
+"qid": "Q944986",
+"label": "Giovanni Martinelli",
+"description": "Italian operatic tenor (1880–1969)",
+"born": 1885,
+"died": 1969,
+"links": 18
+},
+"GIOVANNI ZENATELLO": {
+"qid": "Q2259175",
+"label": "Giovanni Zenatello",
+"description": "Italian tenor (1876-1949)",
+"born": 1876,
+"died": 1949,
+"links": 11
+},
+"GIULIO CRIMI": {
+"qid": "Q3769612",
+"label": "Giulio Crimi",
+"description": "Italian opera singer (1885-1939)",
+"born": 1885,
+"died": 1939,
+"links": 3
+},
+"GIUSEPPE ANSELMI": {
+"qid": "Q2458535",
+"label": "Giuseppe Anselmi",
+"description": "Italian opera singer (1876–1929)",
+"born": 1876,
+"died": 1929,
+"links": 9
+},
+"GLANTZ DANCE ORCHESTRA": null,
+"GOTHAM CLUB ORCHESTRA": null,
+"GRACE HOFFMAN": {
+"qid": "Q1541044",
+"label": "Grace Hoffman",
+"description": "American singer (1925–2008)",
+"born": 1921,
+"died": 2008,
+"links": 7
+},
+"GRACE KERNS": {
+"qid": "Q114445244",
+"label": "Grace Kerns",
+"description": "American singer (1879–1936)",
+"born": 1879,
+"died": 1936,
+"links": 1
+},
+"GRAMMOPHON ORKESTER": null,
+"GRAZIELLA PARETO": {
+"qid": "Q3115895",
+"label": "Graziella Pareto",
+"description": "Spanish opera singer",
+"born": 1889,
+"died": 1973,
+"links": 7
+},
+"GREEN BROS. NOVELTY BAND": null,
+"GREEN BROTHERS' NOVELTY BAND": null,
+"GREGORIAN CHOIR": null,
+"GROSVENOR ORCHESTRA": null,
+"GUIDO CICCOLINI": {
+"qid": "Q141223056",
+"label": "Guido Ciccolini",
+"description": "Operatic tenor, born 1882 in Italy and died 11 May 1963 in Neptune City, New Jersey, United States. Correct",
+"born": 1882,
+"died": 1963,
+"links": 0
+},
+"GUIDO CICCOLINI AND THOMAS CHALMERS": null,
+"GUIDO CICCOLINI and ARTHUR MIDDLETON": null,
+"GUIDO GICCOLINI": null,
+"GUSTAVUS MARTIN": null,
+"Gabriel Soulacroix": {
+"qid": "Q5515856",
+"label": "Gabriel Soulacroix",
+"description": "French opera singer",
+"born": 1853,
+"died": 1905,
+"links": 3
+},
+"Gabriela Horvatova": null,
+"Gabriella Besanzoni": {
+"qid": "Q2917592",
+"label": "Gabriella Besanzoni",
+"description": "Italian opera singer, contralto and mezzo-soprano (1890-1962)",
+"born": 1890,
+"died": 1962,
+"links": 13
+},
+"Galli": null,
+"Galli-Curci": {
+"qid": "Q240989",
+"label": "Amelita Galli-Curci",
+"description": "Italian American opera singer",
+"born": 1882,
+"died": 1963,
+"links": 20
+},
+"Galli-Curci-Egener-Caruso-de Luca-Journet-Baba": null,
+"Galli-Curci-Egener-Caruso-de Luca-Journet-Bada": null,
+"Garde Républicaine Band": null,
+"Garde Républicaine orkester": null,
+"Gardner": null,
+"Gemma Bellincioni": {
+"qid": "Q289629",
+"label": "Gemma Bellincioni",
+"description": "singer",
+"born": 1864,
+"died": 1950,
+"links": 17
+},
+"Gennett Concert Band": null,
+"Gennett Military Band": null,
+"Gennett Symphony Orch.": null,
+"Gennett Trio": null,
+"Geo. Stehl": null,
+"Georg Maikl": {
+"qid": "Q1452785",
+"label": "Georg Maikl",
+"description": "Austrian singer and opera singer (1872–1951)",
+"born": 1872,
+"died": 1951,
+"links": 3
+},
+"Georg Zottmeyer": null,
+"George Hamilton Green": {
+"qid": "Q5540185",
+"label": "George Hamilton Green",
+"description": "American musician",
+"born": 1893,
+"died": 1970,
+"links": 4
+},
+"Georges Imbartdelatour": null,
+"Georgette Brejean-Silver": {
+"qid": "Q1509125",
+"label": "Georgette Bréjan-Silver",
+"description": "French singer and opera singer (1870–1951)",
+"born": 1870,
+"died": 1951,
+"links": 4
+},
+"Georgette Leblanc-Maeterlinck": {
+"qid": "Q460180",
+"label": "Georgette Leblanc",
+"description": "French singer (1869–1941)",
+"born": 1869,
+"died": 1941,
+"links": 23
+},
+"Geraldine Farrar": {
+"qid": "Q241498",
+"label": "Geraldine Farrar",
+"description": "American soprano opera singer and film actress (1882–1967)",
+"born": 1882,
+"died": 1967,
+"links": 34
+},
+"Geraldine Farrar - Antonio Scotti": null,
+"Geraldine Farrar and Enrico Caruso": null,
+"Geraldine Farrar and Fritz Kreisler": null,
+"Geraldine Farrar-Antonio Scotti": null,
+"Geraldine Farrar-Edmond Clement": null,
+"Geraldine Ferrar": {
+"qid": "Q241498",
+"label": "Geraldine Farrar",
+"description": "American soprano opera singer and film actress (1882–1967)",
+"born": 1882,
+"died": 1967,
+"links": 34
+},
+"Gerolamo Galbiero": null,
+"Gerson Sirota": null,
+"Gertrud Kappel": {
+"qid": "Q1515596",
+"label": "Gertrude Kappel",
+"description": "German singer and opera singer (1884–1971)",
+"born": 1884,
+"died": 1971,
+"links": 4
+},
+"Gertrud Runge": {
+"qid": "Q1515787",
+"label": "Gertrud Ruenger",
+"description": "German soprano (1899–1965)",
+"born": 1899,
+"died": 1965,
+"links": 2
+},
+"Gertrude Forstel": {
+"qid": "Q19959470",
+"label": "Gertrude Förstel",
+"description": "German opera singer (1880-1950)",
+"born": 1880,
+"died": 1950,
+"links": 4
+},
+"Gertrude Kappel": {
+"qid": "Q1515596",
+"label": "Gertrude Kappel",
+"description": "German singer and opera singer (1884–1971)",
+"born": 1884,
+"died": 1971,
+"links": 4
+},
+"Giacomo Lauri-Volpi": {
+"qid": "Q740211",
+"label": "Giacomo Lauri-Volpi",
+"description": "Italian opera singer (1892-1979)",
+"born": 1892,
+"died": 1979,
+"links": 17
+},
+"Giannina Russ": {
+"qid": "Q3078660",
+"label": "Giannina Russ",
+"description": "singer (1873-1951)",
+"born": 1873,
+"died": 1951,
+"links": 7
+},
+"Giovanni Apostolu": {
+"qid": "Q134297028",
+"label": "Giovanni Apostolù",
+"description": "Italian opera singer (fl. 1893-1897)",
+"born": null,
+"died": null,
+"links": 0
+},
+"Giovanni Cesarini": null,
+"Giovanni Genzardi": null,
+"Giovanni Gravina": null,
+"Giovanni Martinelli": {
+"qid": "Q944986",
+"label": "Giovanni Martinelli",
+"description": "Italian operatic tenor (1880–1969)",
+"born": 1885,
+"died": 1969,
+"links": 18
+},
+"Giovanni Martinelli and Metropolitan Opera Chorus": null,
+"Giovanni Valls": null,
+"Giovanni Zenatello": {
+"qid": "Q2259175",
+"label": "Giovanni Zenatello",
+"description": "Italian tenor (1876-1949)",
+"born": 1876,
+"died": 1949,
+"links": 11
+},
+"Giovannibattista Denegri": null,
+"Giraud": null,
+"Giuletta Wermez": null,
+"Giuliano Biel": null,
+"Giulietta Wermez": {
+"qid": "Q102281732",
+"label": "Giulietta Wermez",
+"description": "soprano",
+"born": null,
+"died": null,
+"links": 1
+},
+"Giulio Rossig.": null,
+"Giuseppe Anselmi": {
+"qid": "Q2458535",
+"label": "Giuseppe Anselmi",
+"description": "Italian opera singer (1876–1929)",
+"born": 1876,
+"died": 1929,
+"links": 9
+},
+"Giuseppe Borgatti": {
+"qid": "Q3107995",
+"label": "Giuseppe Borgatti",
+"description": "Italian tenor (1871-1950)",
+"born": 1871,
+"died": 1950,
+"links": 7
+},
+"Giuseppe Deluca": {
+"qid": "Q952991",
+"label": "Giuseppe De Luca",
+"description": "Italian opera singer (1876-1950)",
+"born": 1876,
+"died": 1950,
+"links": 18
+},
+"Giuseppe Oxilia": null,
+"Giuseppe Pacinig.": null,
+"Giuseppe Rizzini": null,
+"Giuseppe de Luca": {
+"qid": "Q952991",
+"label": "Giuseppe De Luca",
+"description": "Italian opera singer (1876-1950)",
+"born": 1876,
+"died": 1950,
+"links": 18
+},
+"Giuseppina Huguet": {
+"qid": "Q5565552",
+"label": "Giuseppina Huguet",
+"description": "singer (1871-1950)",
+"born": 1871,
+"died": 1950,
+"links": 8
+},
+"Golden Gate Orchestra": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Gota Ljungberg": {
+"qid": "Q4963298",
+"label": "Göta Ljungberg",
+"description": "Swedish soprano",
+"born": 1893,
+"died": 1955,
+"links": 6
+},
+"Gotham Club Orchestra": null,
+"Gotham's Favorites": null,
+"Grace Kearns": null,
+"Grammophon-Orchester": null,
+"Gregor Skolnik and His Orchestra": null,
+"Gregorian Choir": {
+"qid": "Q60298234",
+"label": "Chœur grégorien de Paris",
+"description": "French musical group",
+"born": null,
+"died": null,
+"links": 0
+},
+"Grete Forst": {
+"qid": "Q5607728",
+"label": "Grete Forst",
+"description": "soprano (1878–1942)",
+"born": 1878,
+"died": 1942,
+"links": 7
+},
+"Grey Gull Dance Orchestra": null,
+"Guards Military Band": null,
+"Guerrina Fabbri": null,
+"Guido Ciccolini": {
+"qid": "Q141223056",
+"label": "Guido Ciccolini",
+"description": "Operatic tenor, born 1882 in Italy and died 11 May 1963 in Neptune City, New Jersey, United States. Correct",
+"born": 1882,
+"died": 1963,
+"links": 0
+},
+"Guido Deiro": null,
+"Guido Gialdini (flojter)": null,
+"Guilio Crimi": null,
+"Guilio Rossig.": null,
+"Guillon-Brasseur": null,
+"Guiomar Novaes": {
+"qid": "Q435341",
+"label": "Guiomar Novaes",
+"description": "Brazilian pianist (1895-1979)",
+"born": 1895,
+"died": 1979,
+"links": 16
+},
+"Guiseppe Taccani": null,
+"Gustav Walter": {
+"qid": "Q12018560",
+"label": "Gustav Walter",
+"description": "German-Bohemian opera singer (1834–1910)",
+"born": 1834,
+"died": 1910,
+"links": 9
+},
+"H. Feltesse-Oscombe": null,
+"H. Kurse, Cellovirtuose": null,
+"H. Vieuxtemps": null,
+"H. Wieniawski": null,
+"H.M. The Royal Irish Fusiliers": null,
+"HACKEL-BERGE ORCHESTRA": null,
+"HANS KRONOLD": {
+"qid": "Q18708378",
+"label": "Hans Kronold",
+"description": "cellist",
+"born": 1872,
+"died": 1922,
+"links": 2
+},
+"HARDY WILLIAMSON": null,
+"HAROLD L. LYMAN": null,
+"HAROLD WILDE": null,
+"HARRY BRINDLE": null,
+"HARRY E. HUMPHREY": null,
+"HARRY OSBORNE": null,
+"HARRY TOPPING": null,
+"HAYES & CROFT": null,
+"HAZAY NATZY'S ORCHESTRA": null,
+"HELEN BLAIN": null,
+"HELEN CLARK": null,
+"HELEN CLARK & ELLIOT SHAW": null,
+"HELEN DAVIS": null,
+"HENRI SCOTT": null,
+"HENRY HADLEY'S SYMPHONY ORCHESTRA": null,
+"HENRY KALMER": null,
+"HERBERT PAYNE": null,
+"HERMAN SANDBY": {
+"qid": "Q19977044",
+"label": "Herman Sandby",
+"description": "Danish composer",
+"born": 1881,
+"died": 1965,
+"links": 2
+},
+"HOLLYWOOD DANCE ORCHESTRA": null,
+"HOMER RODEHEAVER": {
+"qid": "Q5890208",
+"label": "Homer Rodeheaver",
+"description": "American musician (1880–1955)",
+"born": 1880,
+"died": 1955,
+"links": 2
+},
+"HUGO DONIVETTI": null,
+"HUGO KORTSCHAK": {
+"qid": "Q15998988",
+"label": "Hugo Kortschak",
+"description": "Austrian-born American musician (1884–1957)",
+"born": 1884,
+"died": 1957,
+"links": 1
+},
+"Hackel Berge Orchestra": null,
+"Hackel Berge Trio": null,
+"Hackel-Berge Trio": null,
+"Hans Buff-Giessen": {
+"qid": "Q56676043",
+"label": "Karl Buff",
+"description": "German opera singer (tenor)",
+"born": 1862,
+"died": 1907,
+"links": 2
+},
+"Hans Kindler": {
+"qid": "Q104813492",
+"label": "Hans Kindler",
+"description": "German conductor (1908-1994)",
+"born": 1908,
+"died": 1994,
+"links": 1
+},
+"Harmony Band": null,
+"Harold Bauer": {
+"qid": "Q2467438",
+"label": "Harold Bauer",
+"description": "American pianist of English birth (1873–1951)",
+"born": 1873,
+"died": 1951,
+"links": 12
+},
+"Harold Jarvis": {
+"qid": "Q17322151",
+"label": "Harold Jarvis",
+"description": "Canadian singer (1864-1924)",
+"born": 1864,
+"died": 1924,
+"links": 4
+},
+"Harry Evans": {
+"qid": "Q11150065",
+"label": "Harry Evans",
+"description": "Welsh musician, conductor and composer",
+"born": 1873,
+"died": 1914,
+"links": 2
+},
+"Hartley & Litchfield": null,
+"Harvey Hindermeyer": null,
+"Hatherley Clarke": null,
+"Haupt's orkester, Budapest": null,
+"Hazay Natzy & His Orch.": null,
+"Hazay Natzy and His Orchestra": null,
+"Hazay Natzy's Orchestra": null,
+"Hazel Meyers": {
+"qid": "Q5687974",
+"label": "Hazel Meyers",
+"description": "American classic blues and country blues singer",
+"born": null,
+"died": null,
+"links": 5
+},
+"Hedwig Francillo-Kaufmann": {
+"qid": "Q59653200",
+"label": "Hedwig Francillo-Kauffmann",
+"description": "Austrian singer",
+"born": 1878,
+"died": 1948,
+"links": 4
+},
+"Hedwig Zimmer": null,
+"Heimburgh": null,
+"Heinrich Botel": {
+"qid": "Q18412297",
+"label": "Heinrich Bötel",
+"description": "German tenor",
+"born": 1854,
+"died": 1938,
+"links": 5
+},
+"Heinrich Hensel": {
+"qid": "Q48977662",
+"label": "Heinrich Hensel",
+"description": "German opera singer (1874-1935)",
+"born": 1874,
+"died": 1935,
+"links": 2
+},
+"Heinrich Spemann": null,
+"Helen Ware": {
+"qid": "Q39170536",
+"label": "Helen Ware",
+"description": "American violinist",
+"born": 1887,
+"died": 1962,
+"links": 2
+},
+"Helene Jacoby": null,
+"Helene Wildbrunn": {
+"qid": "Q89504",
+"label": "Helene Wildbrunn",
+"description": "Austrian soprano (1882–1972)",
+"born": 1882,
+"died": 1972,
+"links": 5
+},
+"Henri Albers": {
+"qid": "Q15428818",
+"label": "Henri Albers",
+"description": "opera singer (1866-1926)",
+"born": 1866,
+"died": 1926,
+"links": 7
+},
+"Henri Scott": null,
+"Henri's Orchestra": null,
+"Henry Hadley's Symphony Orchestra": null,
+"Henry Scott": null,
+"Herman Kolodkin": null,
+"Herman Ostheimer": null,
+"Herman Sandby": {
+"qid": "Q19977044",
+"label": "Herman Sandby",
+"description": "Danish composer",
+"born": 1881,
+"died": 1965,
+"links": 2
+},
+"Hermann Jadlowker": {
+"qid": "Q741171",
+"label": "Herman Jadlowker",
+"description": "Russian singer (1877–1953)",
+"born": 1877,
+"died": 1953,
+"links": 12
+},
+"Hermann Schramm": {
+"qid": "Q1470318",
+"label": "Hermann Schramm",
+"description": "opera singer (1871–1951)",
+"born": 1871,
+"died": 1951,
+"links": 3
+},
+"Hermann Winkelmann": {
+"qid": "Q580552",
+"label": "Hermann Winkelmann",
+"description": "German Heldentenor (1847-1912)",
+"born": 1849,
+"died": 1912,
+"links": 12
+},
+"Hermine Bosetti": {
+"qid": "Q103348",
+"label": "Hermine Bosetti",
+"description": "Austrian opera singer (1875–1936)",
+"born": 1875,
+"died": 1936,
+"links": 6
+},
+"Herr. Kgl. Kammersanger Helge Nissen": null,
+"His Majesty's Scots Guards Band": null,
+"Hjalmar Frey": null,
+"Holy Trinity Male Quartette": null,
+"Homer Rodeheaver": {
+"qid": "Q5890208",
+"label": "Homer Rodeheaver",
+"description": "American musician (1880–1955)",
+"born": 1880,
+"died": 1955,
+"links": 2
+},
+"Hotel Cleveland Orchestra": null,
+"Hugh Donovan": null,
+"Hugo Donivetti": null,
+"Hugo Kortschak": {
+"qid": "Q15998988",
+"label": "Hugo Kortschak",
+"description": "Austrian-born American musician (1884–1957)",
+"born": 1884,
+"died": 1957,
+"links": 1
+},
+"Hugo Kreisler": null,
+"Hulda Lashanka": null,
+"Hulda Lashanska": {
+"qid": "Q21608095",
+"label": "Hulda Lashanska",
+"description": "American opera singer (1893–1974)",
+"born": 1893,
+"died": 1974,
+"links": 2
+},
+"Hurtado Bros. Royal Marimba Band of Guatemala": null,
+"Huston Ray": null,
+"I.E. Gritsenko": null,
+"I.S. Patorzhinsky": null,
+"I.S. Vasilievich": null,
+"IDA GARDNER": null,
+"IGOR SOKOLOFF": null,
+"IMPERIAL MARIMBA BAND": null,
+"IMPERIAL MILITARY BAND": null,
+"IMPERIAL PHILHARMONIC ORCHESTRA": null,
+"IRVING KAUFMAN": {
+"qid": "Q1834260",
+"label": "Irving Kaufman",
+"description": "American singer (1890-1976)",
+"born": 1890,
+"died": 1976,
+"links": 5
+},
+"ISIDORE MOSKOWITZ": null,
+"Ida Hiedler": {
+"qid": "Q63485351",
+"label": "Ida Hiedler",
+"description": "Austrian opera singer (1867-1932)",
+"born": 1867,
+"died": 1932,
+"links": 3
+},
+"Ida Rappini": {
+"qid": "Q102280418",
+"label": "Ida Rappini",
+"description": "mezzosoprano (00-1927)",
+"born": null,
+"died": 1927,
+"links": 0
+},
+"Ignace Jan Paderewksi": null,
+"Ignace Jan Paderewski": {
+"qid": "Q191957",
+"label": "Ignacy Jan Paderewski",
+"description": "Polish pianist, composer, supporter of Poland's independence movements, politician, Prime Minister of reborn Poland (1860–1941)",
+"born": 1860,
+"died": 1941,
+"links": 60
+},
+"Ignacy Dygas": {
+"qid": "Q570950",
+"label": "Ignacy Dygas",
+"description": "Polish singer (1881–1947)",
+"born": 1881,
+"died": 1947,
+"links": 4
+},
+"Ilonka Szoyer": {
+"qid": "Q1300123",
+"label": "Ilonka Szoyer",
+"description": "opera and operetta singer (1879–1956)",
+"born": 1879,
+"died": 1956,
+"links": 4
+},
+"Imperial Infantry Band": null,
+"Imperial Marimba Band": null,
+"Imperial Military Band": null,
+"Inez Barbour": {
+"qid": "Q111435430",
+"label": "Inez Barbour Hadley",
+"description": "American singer",
+"born": 1879,
+"died": 1971,
+"links": 1
+},
+"Instrumental Quartet": null,
+"International Viennese Orchestra": null,
+"Ioakhimviktorovich Tartakov": null,
+"Irene Abendroth": {
+"qid": "Q79002",
+"label": "Irene Abendroth",
+"description": "Austrian opera singer (1872–1932)",
+"born": 1872,
+"died": 1932,
+"links": 15
+},
+"Irving Kaufman": {
+"qid": "Q1834260",
+"label": "Irving Kaufman",
+"description": "American singer (1890-1976)",
+"born": 1890,
+"died": 1976,
+"links": 5
+},
+"Isabella Paoli": {
+"qid": "Q102280042",
+"label": "Isabella Paoli",
+"description": "soprano (1863-)",
+"born": 1863,
+"died": null,
+"links": 0
+},
+"Isabella Svicher": null,
+"Isidore Moskowitz": null,
+"Italia(Countess) Vasquez": null,
+"Ivan Chenski": null,
+"Ivanalexeyevich Alchevsky": null,
+"Ivanalexyevich Alchevsky": null,
+"Ivanvasilievich Ershov": null,
+"Ivanvasilyevich Grizounov": null,
+"J. C. Beck's Orchestra": null,
+"J. Harold Murray and Elizabeth Spencer": null,
+"J. PIASTRO BORISSOFF": null,
+"JACK CHARMAN": null,
+"JACQUES URLUS": {
+"qid": "Q1678122",
+"label": "Jacques Urlus",
+"description": "Dutch opera singer (1867-1935)",
+"born": 1867,
+"died": 1935,
+"links": 6
+},
+"JAMES A. HAGER": null,
+"JAN KUBELIK": {
+"qid": "Q360863",
+"label": "Jan Kubelík",
+"description": "Czech violinist and composer (1880–1940)",
+"born": 1880,
+"died": 1940,
+"links": 28
+},
+"JASCHA HEIFETZ": {
+"qid": "Q243472",
+"label": "Jascha Heifetz",
+"description": "Russian-American violinist (1901–1987)",
+"born": 1901,
+"died": 1987,
+"links": 50
+},
+"JASCHA HEIFITZ": {
+"qid": "Q243472",
+"label": "Jascha Heifetz",
+"description": "Russian-American violinist (1901–1987)",
+"born": 1901,
+"died": 1987,
+"links": 50
+},
+"JEAN NOTE": {
+"qid": "Q1685726",
+"label": "Jean Noté",
+"description": "Belgian opera singer (1858–1922)",
+"born": 1858,
+"died": 1922,
+"links": 7
+},
+"JOAN MURRAY": null,
+"JOE THOMAS' SAX-O-TETTE": null,
+"JOHN ADAMS": {
+"qid": "Q84114",
+"label": "John Adams",
+"description": "American composer (born 1947)",
+"born": 1947,
+"died": null,
+"links": 42
+},
+"JOHN ADAMS & TOM KINNIBURGH": null,
+"JOHN CHARLES THOMAS": {
+"qid": "Q15504109",
+"label": "John Charles Thomas",
+"description": "American opera singer (1890–1960)",
+"born": 1891,
+"died": 1960,
+"links": 6
+},
+"JOHN McCORMACK": {
+"qid": "Q733814",
+"label": "John McCormack",
+"description": "Irish tenor (1884–1945)",
+"born": 1884,
+"died": 1945,
+"links": 14
+},
+"JOHN McCORMICK": null,
+"JOHN THORNE": {
+"qid": "Q18593287",
+"label": "John Thorne",
+"description": "English composer and poet",
+"born": null,
+"died": 1573,
+"links": 0
+},
+"JOSEF BORISOFF": null,
+"JOSEPH KNECHT'S WALDORF-ASTORIA DANCE ORCHESTRA": null,
+"JOSEPH SAMUELS AND HIS ORCHESTRA": null,
+"JULIA HEINRICH": null,
+"JULIUS BERGER": {
+"qid": "Q1712499",
+"label": "Julius Berger",
+"description": "German cellist and academic",
+"born": 1954,
+"died": null,
+"links": 6
+},
+"Jack Jeffries": null,
+"Jack Kimbal": null,
+"Jacques Thibaud": {
+"qid": "Q319456",
+"label": "Jacques Thibaud",
+"description": "French violinist",
+"born": 1880,
+"died": 1953,
+"links": 26
+},
+"Jacques Urlus": {
+"qid": "Q1678122",
+"label": "Jacques Urlus",
+"description": "Dutch opera singer (1867-1935)",
+"born": 1867,
+"died": 1935,
+"links": 6
+},
+"James Harrod": null,
+"Jan Kubelik": {
+"qid": "Q360863",
+"label": "Jan Kubelík",
+"description": "Czech violinist and composer (1880–1940)",
+"born": 1880,
+"died": 1940,
+"links": 28
+},
+"Jan Linden": null,
+"Jane Bartlett": null,
+"Jane MARIGNAN": {
+"qid": "Q142199079",
+"label": "Jane Marignan",
+"description": "French operatic soprano",
+"born": 1873,
+"died": 1930,
+"links": 1
+},
+"Janet Spencer": null,
+"Janina Korolewicz-Wayda": null,
+"Janine Korolewicz-Wayda": null,
+"Jarmila Novotna": {
+"qid": "Q433709",
+"label": "Jarmila Novotná",
+"description": "Czech actress, opera singer and singer (1907–1994)",
+"born": 1907,
+"died": 1994,
+"links": 14
+},
+"Jascha Heifetz": {
+"qid": "Q243472",
+"label": "Jascha Heifetz",
+"description": "Russian-American violinist (1901–1987)",
+"born": 1901,
+"died": 1987,
+"links": 50
+},
+"Jascha Helfetz": null,
+"Jean Goldkette & his Orchestra": null,
+"Jean Lassalle": {
+"qid": "Q20003398",
+"label": "Jean-Louis Lasalle",
+"description": "French baritone (1847–1909)",
+"born": 1847,
+"died": 1909,
+"links": 4
+},
+"Jean Note": {
+"qid": "Q1685726",
+"label": "Jean Noté",
+"description": "Belgian opera singer (1858–1922)",
+"born": 1858,
+"died": 1922,
+"links": 7
+},
+"Jean Perier": {
+"qid": "Q3174172",
+"label": "Jean Périer",
+"description": "French opera singer (1869–1954)",
+"born": 1869,
+"died": 1954,
+"links": 7
+},
+"Jean Schwiller": null,
+"Jean Vallier": null,
+"Jean-Emile Vanni-Marcoux": null,
+"Jean-Francois Delmas": {
+"qid": "Q3082003",
+"label": "Jean-François Delmas",
+"description": "French opera singer",
+"born": 1861,
+"died": 1933,
+"links": 6
+},
+"Jeanne Gerville-Reache": {
+"qid": "Q6172088",
+"label": "Jeanne Gerville-Réache",
+"description": "French opera singer (1882–1915)",
+"born": 1882,
+"died": 1915,
+"links": 4
+},
+"Jeanne Gerville-Réache": {
+"qid": "Q6172088",
+"label": "Jeanne Gerville-Réache",
+"description": "French opera singer (1882–1915)",
+"born": 1882,
+"died": 1915,
+"links": 4
+},
+"Jeanne Gordon": {
+"qid": "Q15485975",
+"label": "Jeanne Gordon",
+"description": "Canadian opera singer",
+"born": 1885,
+"died": 1952,
+"links": 2
+},
+"Jeanne Gérville-Reache": {
+"qid": "Q6172088",
+"label": "Jeanne Gerville-Réache",
+"description": "French opera singer (1882–1915)",
+"born": 1882,
+"died": 1915,
+"links": 4
+},
+"Jeanne Laffittej.": null,
+"Jesse Crawford": {
+"qid": "Q6186238",
+"label": "Jesse Crawford",
+"description": "pianist and organist (1895-1962)",
+"born": 1895,
+"died": 1962,
+"links": 5
+},
+"Joachim": {
+"qid": "Q108887",
+"label": "Joachim Boldt",
+"description": "German anesthesiologist known for research misconduct",
+"born": 1954,
+"died": null,
+"links": 5
+},
+"Joan La Vere": null,
+"Joan La Vere and Miriam Clark": null,
+"Jocelyn": null,
+"Jockers' Dance Orchestra": null,
+"Joe Samuels and His Master Players": null,
+"Johanna Gadski": {
+"qid": "Q96176",
+"label": "Johanna Gadski",
+"description": "German-born operatic soprano",
+"born": 1872,
+"died": 1932,
+"links": 12
+},
+"John Charles Thomas": {
+"qid": "Q15504109",
+"label": "John Charles Thomas",
+"description": "American opera singer (1890–1960)",
+"born": 1891,
+"died": 1960,
+"links": 6
+},
+"John Finnegan": null,
+"John McCormack": {
+"qid": "Q733814",
+"label": "John McCormack",
+"description": "Irish tenor (1884–1945)",
+"born": 1884,
+"died": 1945,
+"links": 14
+},
+"John McCormack - Fritz Kreisler": null,
+"John McCormack and Fritz Kreisler": null,
+"John McCormack and Fritz Kriesler": null,
+"John McCormack-Reinald Werrenrath": null,
+"John Mccormack": {
+"qid": "Q733814",
+"label": "John McCormack",
+"description": "Irish tenor (1884–1945)",
+"born": 1884,
+"died": 1945,
+"links": 14
+},
+"John Young": null,
+"John Young and Fred Wheeler": null,
+"Jose Garcia": null,
+"Jose Mojica": {
+"qid": "Q2880189",
+"label": "José Mojica",
+"description": "Mexican Franciscan friar, tenor and film actor",
+"born": 1896,
+"died": 1974,
+"links": 11
+},
+"Josef Borisoff": null,
+"Josef Shlisky": null,
+"Josefina Huguet": {
+"qid": "Q5565552",
+"label": "Giuseppina Huguet",
+"description": "singer (1871-1950)",
+"born": 1871,
+"died": 1950,
+"links": 8
+},
+"Joseph Hislop": {
+"qid": "Q5807152",
+"label": "Joseph Dewar Hislop",
+"description": "Scottish opera singer (1884-1977)",
+"born": 1884,
+"died": 1977,
+"links": 3
+},
+"Joseph Samuels and His Orchestra": null,
+"Joseph Schwarz": {
+"qid": "Q1707986",
+"label": "Joseph Schwarz",
+"description": "German opera singer (1880-1926)",
+"born": 1880,
+"died": 1926,
+"links": 5
+},
+"Julia Caroli": null,
+"Julia Culp": {
+"qid": "Q530056",
+"label": "Julia Culp",
+"description": "Dutch singer (1880-1970)",
+"born": 1880,
+"died": 1970,
+"links": 9
+},
+"Julia Guiraudon": {
+"qid": "Q55347347",
+"label": "Julia Guiraudon",
+"description": "French opera singer",
+"born": 1873,
+"died": 1966,
+"links": 2
+},
+"Julia Heinrich": null,
+"Julia Heinrich and Hardy Williamson": null,
+"Julius Spindler and Anthony Giammatteo": null,
+"Julius Vomscheidtj.": null,
+"Julius Vonraatz-Brockmann": null,
+"KALMAN & LAMPMAN": null,
+"KAPLAN'S MELODISTS": null,
+"KARL JORN AND ARTHUR MIDDLETON": null,
+"KARL RUBENS": null,
+"KITTY BERGER": null,
+"Kapitond. Zaporozhetz": null,
+"Kapitondenisovich Zaporozhetz": null,
+"Kaplan's Melodists": null,
+"Karl Jorn": {
+"qid": "Q4205982",
+"label": "Karl Jörn",
+"description": "German American singer (1873-1947)",
+"born": 1873,
+"died": 1947,
+"links": 4
+},
+"Karl Scheidemantel": {
+"qid": "Q86733",
+"label": "Karl Scheidemantel",
+"description": "German baritone (1859–1923)",
+"born": 1859,
+"died": 1923,
+"links": 8
+},
+"Katharina Fleischer-Edel": null,
+"Katherina Fleischer-Edel": null,
+"Ketty Lapeyrette": {
+"qid": "Q20005028",
+"label": "Ketty Lapeyrette",
+"description": "French opera singer",
+"born": 1884,
+"died": 1960,
+"links": 5
+},
+"Kgl. Kammersanger Peter Cornelius": null,
+"Kgl. Kammersanger Vilh. Herold": null,
+"Kgl. Kammersanger Vilhelm Harold": null,
+"Kgl. Kammersanger Vilhelm Herold": null,
+"Kgl. Kammersanger Vilhelm Herold, Kobenhavn": null,
+"Kgl. Kammersangerinde Tenna Frederiksen": null,
+"Kgl. Operasanger Johannnes Fonss": null,
+"Kgl. Operasanger Niels Hansen": null,
+"Kgl. Operasanger Per Björn": null,
+"Kirsten Flagstad": {
+"qid": "Q234380",
+"label": "Kirsten Flagstad",
+"description": "Norwegian opera singer (1895-1962)",
+"born": 1895,
+"died": 1962,
+"links": 33
+},
+"Kitty Berger": null,
+"Koncertsanger Aage Thygesen": null,
+"Kyprianivanovich Piotrovsky": null,
+"L. Gyldmarks Orkester": null,
+"L.B. Zinoviev": null,
+"LANE ROGERS": null,
+"LANGE'S SYMPHONIC DANCE ORCHESTRA": null,
+"LEETA CORDER": null,
+"LEO SLEZAK (1873-1946) and WILHELM HESCH (1860-1908)": null,
+"LEOLA LUCKY AND CHARLES HART": null,
+"LEONARD BARNES": null,
+"LEONARD DERBY": null,
+"LEWIS JAMES AND ELLIOTT SHAW": null,
+"LIBERATI'S CONCERT BAND": null,
+"LIBERTY DANCE ORCHESTRA": null,
+"LICCO LIGGY'S STRING ENSEMBLE": null,
+"LIGHT OPERA COMPANY": null,
+"LILLIAN NORDICA": {
+"qid": "Q2916204",
+"label": "Lillian Nordica",
+"description": "American opera singer (1857–1914)",
+"born": 1857,
+"died": 1914,
+"links": 14
+},
+"LINCOLN CONCERT ORCHESTRA": null,
+"LINCOLN DANCE ORCHESTRA": null,
+"LINCOLN SYMPHONY ORCHESTRA": null,
+"LOU RADERMAN": null,
+"LOUIS KATZMAN": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"LOUIS WINSCH": null,
+"LOUISE and FERERA WAIKIKI ORCHESTRA": null,
+"LOUISE and FERRERA WAIKIKI ORCHESTRA": null,
+"LUCIEN SCHMIT": null,
+"LUCREZIA BORI": {
+"qid": "Q933915",
+"label": "Lucrezia Bori",
+"description": "Spanish opera singer (1887–1960)",
+"born": 1887,
+"died": 1960,
+"links": 11
+},
+"LUCY MARSH AND McCORMACK": null,
+"LUISA TETRAZZINI": {
+"qid": "Q433131",
+"label": "Luisa Tetrazzini",
+"description": "Italian opera singer (1871-1940)",
+"born": 1871,
+"died": 1940,
+"links": 18
+},
+"La Musique de la Garde Republicaine": null,
+"La Perle du Brésil": {
+"qid": "Q106870551",
+"label": "La Perle du Brésil",
+"description": "1851 drame lyrique in 3 acts by composer Félicien David to a French-language libretto by J. Gabriel and Sylvain Saint-Étienne",
+"born": null,
+"died": null,
+"links": 3
+},
+"La Sonnambula": {
+"qid": "Q753123",
+"label": "La sonnambula",
+"description": "opera by Vincenzo Bellini",
+"born": null,
+"died": null,
+"links": 30
+},
+"Ladd's Black Aces": null,
+"Lalla Miranda": {
+"qid": "Q15995953",
+"label": "Lalla Miranda",
+"description": "Australian opera singer (1874-1944)",
+"born": 1874,
+"died": 1944,
+"links": 5
+},
+"Lange's Symphonic Dance Orchestra": null,
+"Lange's Symphony Dance Orchestra": null,
+"Lanin's Arcadians": null,
+"Lanin's Orchestra": null,
+"Laudau": {
+"qid": "Q10316519",
+"label": "Laudaukse Kääksutajad",
+"description": "Estonian musical group",
+"born": null,
+"died": null,
+"links": 2
+},
+"Laura Combs": null,
+"Laura Detschy": null,
+"Laura Hilgermann": {
+"qid": "Q18977507",
+"label": "Laura Hilgermann",
+"description": "Austrian singer",
+"born": 1865,
+"died": 1945,
+"links": 5
+},
+"Lauritz Melchior": {
+"qid": "Q542823",
+"label": "Lauritz Melchior",
+"description": "Danish opera singer (1890-1973)",
+"born": 1890,
+"died": 1973,
+"links": 23
+},
+"Lehmann": null,
+"Lelio Casini": {
+"qid": "Q3830073",
+"label": "Lelio Casini",
+"description": "baritone Italian.",
+"born": 1865,
+"died": 1910,
+"links": 2
+},
+"Leo CHERNIAVSKY": {
+"qid": "Q1818514",
+"label": "Leo Cherniavsky",
+"description": "Canadian violinist of Ukrainian origin",
+"born": 1890,
+"died": 1974,
+"links": 3
+},
+"Leo Nlezak": null,
+"Leo Slezak": {
+"qid": "Q78586",
+"label": "Leo Slezak",
+"description": "Austrian opera singer (1873–1946)",
+"born": 1873,
+"died": 1946,
+"links": 18
+},
+"Leo, Jan and Michel CHERNIAVSKY": null,
+"Leo, Jan and Mischel CHERNIAVSKY": null,
+"Leo, Jan and Mischel Cherniavsky": null,
+"Leola Lucey": null,
+"Leon David": {
+"qid": "Q110223016",
+"label": "Léon David",
+"description": "French opera singer (1867–1962)",
+"born": 1867,
+"died": 1962,
+"links": 1
+},
+"Leon Escalais": {
+"qid": "Q6148496",
+"label": "Léon Escalais",
+"description": "French opera singer (1859–1941)",
+"born": 1859,
+"died": 1941,
+"links": 5
+},
+"Leon Laffitte": null,
+"Leon Melchissedec": {
+"qid": "Q6711099",
+"label": "Léon Melchissédec",
+"description": "French opera singer",
+"born": 1843,
+"died": 1925,
+"links": 4
+},
+"Leon Rains": {
+"qid": "Q22670668",
+"label": "Leon Rains",
+"description": "American operatic bass and actor",
+"born": 1870,
+"died": 1954,
+"links": 3
+},
+"Leone Cazauran": null,
+"Leonidfilippovich Savransky": null,
+"Leonidv. Sobinov": null,
+"Leonidvitalyevich Sobinov": null,
+"Leonora Sparkes": {
+"qid": "Q6526707",
+"label": "Lenora Beatrice Sparkes",
+"description": "American opera singer",
+"born": 1879,
+"died": 1969,
+"links": 4
+},
+"Levm. Sibiriakov": null,
+"Levmikhailovich Sibiriakov": null,
+"Lewis James and Charles Hart": null,
+"Lewis James and Elliott Shaw": null,
+"Lieut. Francis W. Sutherland and his 7th Regiment Band": null,
+"Lilli Lehmann": {
+"qid": "Q61641",
+"label": "Lilli Lehmann",
+"description": "German operatic soprano (1848–1929)",
+"born": 1848,
+"died": 1929,
+"links": 20
+},
+"Lillian Nordica": {
+"qid": "Q2916204",
+"label": "Lillian Nordica",
+"description": "American opera singer (1857–1914)",
+"born": 1857,
+"died": 1914,
+"links": 14
+},
+"Lise Landouzy": {
+"qid": "Q20005066",
+"label": "Lise Landouzy",
+"description": "French opera singer",
+"born": 1865,
+"died": 1943,
+"links": 3
+},
+"London Regimental Band": null,
+"Long Beach Society Serenaders": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Longo Trio": null,
+"Lotte Lehmann": {
+"qid": "Q60303",
+"label": "Lotte Lehmann",
+"description": "German soprano (1888–1976)",
+"born": 1888,
+"died": 1976,
+"links": 23
+},
+"Lotte Schone": {
+"qid": "Q86674",
+"label": "Lotte Schöne",
+"description": "Austrian singer and opera singer (1891–1977)",
+"born": 1891,
+"died": 1977,
+"links": 9
+},
+"Lou Chiha 'Frisco'": null,
+"Lou Gold and His Club Wigwam Orchestra": null,
+"Lou Raderman": null,
+"Louis Graveure": {
+"qid": "Q23613086",
+"label": "Louis Graveure",
+"description": "English actor and baritone singer known as \"The Mystery Man\"",
+"born": 1888,
+"died": 1965,
+"links": 6
+},
+"Louis Homer": null,
+"Louis Morrisson": null,
+"Louise Homer": {
+"qid": "Q589719",
+"label": "Louise Homer",
+"description": "American opera singer (1871-1947)",
+"born": 1871,
+"died": 1947,
+"links": 15
+},
+"Louise Homer - Enrico Caruso": null,
+"Louise and Ferera": null,
+"Louise and Ferera Waikiki Orchestra": null,
+"Lucia di Lammermoor": {
+"qid": "Q244209",
+"label": "Lucia di Lammermoor",
+"description": "opera by Gaetano Donizetti",
+"born": null,
+"died": null,
+"links": 39
+},
+"Lucie Weidt": {
+"qid": "Q32216081",
+"label": "Lucie Weidt",
+"description": "soprano (1876-1940)",
+"born": 1876,
+"died": 1940,
+"links": 6
+},
+"Lucien Fugere": {
+"qid": "Q6697066",
+"label": "Lucien Fugère",
+"description": "French opera singer",
+"born": 1848,
+"died": 1935,
+"links": 6
+},
+"Lucien Muratore": {
+"qid": "Q1538601",
+"label": "Lucien Muratore",
+"description": "French opera singer (1876–1954)",
+"born": 1876,
+"died": 1954,
+"links": 5
+},
+"Lucien Schmit": null,
+"Lucille Marcel": {
+"qid": "Q42529519",
+"label": "Lucille Marcel",
+"description": "American opera singer (soprano)",
+"born": 1887,
+"died": 1921,
+"links": 1
+},
+"Lucille Panis": null,
+"Lucina Messal": null,
+"Lucrezia Bori": {
+"qid": "Q933915",
+"label": "Lucrezia Bori",
+"description": "Spanish opera singer (1887–1960)",
+"born": 1887,
+"died": 1960,
+"links": 11
+},
+"Lucy Isabelle Marsh": {
+"qid": "Q13561936",
+"label": "Lucy Isabelle Marsh",
+"description": "American lyric soprano, church soloist and concert performer (1878-1956)",
+"born": 1878,
+"died": 1956,
+"links": 5
+},
+"Luigi Montecucchi": null,
+"Luisa Sobrino": null,
+"Luisa Tetrazzini": {
+"qid": "Q433131",
+"label": "Luisa Tetrazzini",
+"description": "Italian opera singer (1871-1940)",
+"born": 1871,
+"died": 1940,
+"links": 18
+},
+"Luise Perard-Petzl": {
+"qid": "Q49870733",
+"label": "Luise Perard-Petzl",
+"description": "German opera singer",
+"born": 1884,
+"died": 1936,
+"links": 1
+},
+"Lydia Lipkowskaya": null,
+"Lydiayakovlevna Lipkowskaya": null,
+"Lèon Melchissedec": {
+"qid": "Q6711099",
+"label": "Léon Melchissédec",
+"description": "French opera singer",
+"born": 1843,
+"died": 1925,
+"links": 4
+},
+"Léon David": {
+"qid": "Q110223016",
+"label": "Léon David",
+"description": "French opera singer (1867–1962)",
+"born": 1867,
+"died": 1962,
+"links": 1
+},
+"Léon Escalais": {
+"qid": "Q6148496",
+"label": "Léon Escalais",
+"description": "French opera singer (1859–1941)",
+"born": 1859,
+"died": 1941,
+"links": 5
+},
+"Léon Escalaïs": {
+"qid": "Q6148496",
+"label": "Léon Escalais",
+"description": "French opera singer (1859–1941)",
+"born": 1859,
+"died": 1941,
+"links": 5
+},
+"M. A. MICHAILOVA": null,
+"M. A. Michailowa": null,
+"M. Caffarelli": null,
+"M. E. FLYNN": null,
+"M. FELICE DANN": null,
+"M. Henriel": null,
+"M. Michailow": null,
+"M. PEPPINO": null,
+"M. PERRY": null,
+"M. Rigaux, baryton de l'Opera, Paris": null,
+"M.A. Michailowa": null,
+"M.Aquistapace, baryton de l'Opera": null,
+"MABELLE WAGNER-SHANK": null,
+"MACKENZIE-ROGAN'S MILITARY BAND": null,
+"MADAME ALMA GLUCK": null,
+"MADAME VIOLETTA and MR. ERNEST PIKE": null,
+"MAJESTIC DANCE ORCHESTRA": null,
+"MAMIE SMITH AND HER JAZZ HOUNDS": null,
+"MANUELLO": {
+"qid": "Q131905493",
+"label": "Manuelo",
+"description": "original song written and composed by Sammy Fain and Jack Yellen; from the 1941 musical \"Sons o' Fun\"",
+"born": null,
+"died": null,
+"links": 1
+},
+"MARGARET HART": null,
+"MARGARET LORENZO": null,
+"MARGARET McKEE": null,
+"MARIA JERITZA (1887- )": null,
+"MARIE DAWSON MORRELL": null,
+"MARIE DE KYZER and VERNON DALHART": null,
+"MARIE DELNA": {
+"qid": "Q15938593",
+"label": "Marie Delna",
+"description": "French opera singer and singer (1875-1932)",
+"born": 1875,
+"died": 1932,
+"links": 7
+},
+"MARIE GRAVELLE": null,
+"MARIE RAPPOLD": {
+"qid": "Q6762999",
+"label": "Marie Rappold",
+"description": "American operatic soprano",
+"born": 1874,
+"died": 1957,
+"links": 4
+},
+"MARIE RAPPOLD, GIOVANNI ZENATELLO and GRAND OPERA CHORUS": null,
+"MARIE SUNDELIUS": {
+"qid": "Q6763044",
+"label": "Marie Sundelius",
+"description": "Swedish-American classical soprano",
+"born": 1884,
+"died": 1958,
+"links": 4
+},
+"MARIE TILLOTSON": null,
+"MARIK TIFFANY": null,
+"MARIO BREFELLI": {
+"qid": "Q111768988",
+"label": "Max Bloch",
+"description": "German opera singer (c. 1890 – 1930)",
+"born": 1890,
+"died": 1930,
+"links": 1
+},
+"MARIO LAURENTI": null,
+"MARJORIE HAYWARD": {
+"qid": "Q4502757",
+"label": "Marjorie Hayward",
+"description": "British musician (1885–1953)",
+"born": 1885,
+"died": 1953,
+"links": 6
+},
+"MARJORIE HAYWARD AND UNA BOURNE": null,
+"MARKELS ORCHESTRA": null,
+"MARTINO BREFELLI": null,
+"MARY CARSON": {
+"qid": "Q141653790",
+"label": "Mary Carson Kidd",
+"description": "American soprano and voice teacher",
+"born": 1876,
+"died": 1951,
+"links": 2
+},
+"MASTER SAXAPHONE SEXTET": null,
+"MATTIA BATTISTINI": {
+"qid": "Q963005",
+"label": "Mattia Battistini",
+"description": "Italian opera singer (1856–1928)",
+"born": 1856,
+"died": 1928,
+"links": 18
+},
+"MAURICE COLE": {
+"qid": "Q6792963",
+"label": "Maurice Cole",
+"description": "English pianist, teacher and adjudicator",
+"born": 1902,
+"died": 1990,
+"links": 1
+},
+"MAURICE DAMBOIS": {
+"qid": "Q4154393",
+"label": "Maurice Félix Dambois",
+"description": "Belgian cellist (1889-1969)",
+"born": 1889,
+"died": 1969,
+"links": 3
+},
+"MAX BLOCH": {
+"qid": "Q111768988",
+"label": "Max Bloch",
+"description": "German opera singer (c. 1890 – 1930)",
+"born": 1890,
+"died": 1930,
+"links": 1
+},
+"MAX FELLS' DELLA ROBBIA ORCHESTRA": null,
+"MAYER GORDON": null,
+"MAYFAIR ORCHESTRA": null,
+"MDLLE. MICHAILOWA": null,
+"MENDELSSOHN TRIO": null,
+"MERLE ALCOCK": {
+"qid": "Q42064563",
+"label": "Merle Tillotson Alcock",
+"description": "American opera singer",
+"born": 1884,
+"died": 1975,
+"links": 3
+},
+"METROPOLITAN QUARTET": null,
+"MILAN LUSK": null,
+"MISCHA ELMAN": {
+"qid": "Q1391355",
+"label": "Mischa Elman",
+"description": "American violinist (1891–1967)",
+"born": 1891,
+"died": 1967,
+"links": 21
+},
+"MISS ALVENA YARROW and MR. ERNEST PIKE": null,
+"MISS CARRIE HERWIN": null,
+"MISS IVY LORRAINE": null,
+"MR. JAMIESON DODDS": null,
+"MR. JOSEPH FARRINGTON": null,
+"MR. ROBERT RADFORD": null,
+"MR. and MRS. IGOR SOKOLOFF": null,
+"MUSIC LOVERS STELLAR QUARTETTE": null,
+"Mabel Garrison": {
+"qid": "Q6721441",
+"label": "Mabel Garrison",
+"description": "American opera singer (1886-1963)",
+"born": 1886,
+"died": 1963,
+"links": 8
+},
+"Madame Violetta and Mr. Ernest Pike": null,
+"Majestic Dance Orchestra": null,
+"Majestic Danes Orchestra": null,
+"Manhattan Symphony Orchestra": null,
+"Mantelli": null,
+"Marcel JOURNET": {
+"qid": "Q1749177",
+"label": "Marcel Journet",
+"description": "French opera singer (1868–1933)",
+"born": 1868,
+"died": 1933,
+"links": 9
+},
+"Marcel Jounet": null,
+"Marcel Journet": {
+"qid": "Q1749177",
+"label": "Marcel Journet",
+"description": "French opera singer (1868–1933)",
+"born": 1868,
+"died": 1933,
+"links": 9
+},
+"Marcella Sembrich": {
+"qid": "Q265698",
+"label": "Marcella Sembrich",
+"description": "Polish coloratura soprano singer (1858–1935)",
+"born": 1858,
+"died": 1935,
+"links": 15
+},
+"Marcelle Dartoy": null,
+"Marek Weber Trio": null,
+"Marga Burchardt": null,
+"Margaret Lorenzo": null,
+"Margarete Matzenauer": {
+"qid": "Q2916502",
+"label": "Margaret Matzenauer",
+"description": "American opera singer (1881-1963)",
+"born": 1881,
+"died": 1963,
+"links": 14
+},
+"Margarete Ober": {
+"qid": "Q13562128",
+"label": "Margarethe Arndt-Ober",
+"description": "German opera singer",
+"born": 1885,
+"died": 1971,
+"links": 6
+},
+"Margarethe Matzenauer": {
+"qid": "Q2916502",
+"label": "Margaret Matzenauer",
+"description": "American opera singer (1881-1963)",
+"born": 1881,
+"died": 1963,
+"links": 14
+},
+"Margarethe Michalek": null,
+"Margarethe Siems": {
+"qid": "Q109991",
+"label": "Margarethe Siems",
+"description": "singer (1879-1952)",
+"born": 1879,
+"died": 1952,
+"links": 9
+},
+"Margherita Perosio": null,
+"Marguerite D'Alvarez": {
+"qid": "Q6760828",
+"label": "Marguerite d'Alvarez",
+"description": "British opera singer",
+"born": 1884,
+"died": 1953,
+"links": 3
+},
+"Marguerite Merentie": null,
+"Marguerite Namara": {
+"qid": "Q6760803",
+"label": "Marguerite Namara",
+"description": "American lyric soprano (1888-1974)",
+"born": 1888,
+"died": 1974,
+"links": 7
+},
+"Maria Barrientos": {
+"qid": "Q4888169",
+"label": "Maria Barrientos",
+"description": "Spanish singer",
+"born": 1884,
+"died": 1946,
+"links": 15
+},
+"Maria Demacchi": null,
+"Maria Farneti": {
+"qid": "Q19547000",
+"label": "Maria Farneti",
+"description": "Italian soprano and opera singer (1877-1955)",
+"born": 1877,
+"died": 1955,
+"links": 5
+},
+"Maria Galvany": {
+"qid": "Q546734",
+"label": "Maria Galvany",
+"description": "Spanish soprano (1875–1927)",
+"born": 1878,
+"died": 1927,
+"links": 9
+},
+"Maria Galvany-Titta Ruffo": null,
+"Maria Gay": {
+"qid": "Q589919",
+"label": "Maria Gay",
+"description": "Catalan opera singer (1876–1943)",
+"born": 1876,
+"died": 1943,
+"links": 14
+},
+"Maria Gerhart": {
+"qid": "Q1897341",
+"label": "Maria Gerhart",
+"description": "Austrian operatic soprano (1890–1975)",
+"born": 1890,
+"died": 1975,
+"links": 2
+},
+"Maria Grisi": {
+"qid": "Q42529537",
+"label": "Maria Grisi Ghiselli",
+"description": "soprano (1873-1930)",
+"born": 1873,
+"died": 1930,
+"links": 0
+},
+"Maria Jeritza": {
+"qid": "Q78590",
+"label": "Maria Jeritza",
+"description": "Czech opera singer (1887–1982)",
+"born": 1887,
+"died": 1982,
+"links": 21
+},
+"Maria Labia": {
+"qid": "Q3204339",
+"label": "Maria Labia",
+"description": "singer (1880–1953)",
+"born": 1880,
+"died": 1953,
+"links": 7
+},
+"Maria Olszewska": {
+"qid": "Q121211",
+"label": "Maria Olszewska",
+"description": "German opera singer (1892-1969)",
+"born": 1892,
+"died": 1969,
+"links": 6
+},
+"Mariaalexandrovna Michailova": null,
+"Mariaboriskova Tcherkasskaya": null,
+"Mariaivanovna Dolina": null,
+"Marian Alma": {
+"qid": "Q17417821",
+"label": "Marian Alma",
+"description": "Polish and German opera singer and film actor (1860-1945)",
+"born": 1860,
+"died": 1945,
+"links": 3
+},
+"Marianikolayevna Kuznetsova": null,
+"Marie Dawson Morrell": null,
+"Marie Delna": {
+"qid": "Q15938593",
+"label": "Marie Delna",
+"description": "French opera singer and singer (1875-1932)",
+"born": 1875,
+"died": 1932,
+"links": 7
+},
+"Marie Dietrich": {
+"qid": "Q21747207",
+"label": "Marie Dietrich",
+"description": "opera singer (1868-1939)",
+"born": 1868,
+"died": 1939,
+"links": 5
+},
+"Marie Goetze": {
+"qid": "Q2251492",
+"label": "Marie Götze",
+"description": "German opera singer (1865–1922)",
+"born": 1865,
+"died": 1922,
+"links": 5
+},
+"Marie Gutheil-Schoder": {
+"qid": "Q77982",
+"label": "Marie Gutheil-Schoder",
+"description": "German opera soprano (1874-1935)",
+"born": 1874,
+"died": 1935,
+"links": 13
+},
+"Marie Kubatova": null,
+"Marie Lafargue": null,
+"Marie Michailowa": null,
+"Marie Rappold": {
+"qid": "Q6762999",
+"label": "Marie Rappold",
+"description": "American operatic soprano",
+"born": 1874,
+"died": 1957,
+"links": 4
+},
+"Marie Rappold and Giovanni Zenattello": null,
+"Marie Rappoli": null,
+"Marie Tempest": {
+"qid": "Q5478731",
+"label": "Marie Tempest",
+"description": "English singer and comic actress (1864–1942)",
+"born": 1864,
+"died": 1942,
+"links": 7
+},
+"Marie Tiffany": {
+"qid": "Q6763051",
+"label": "Marie Tiffany",
+"description": "American singer and opera singer (1881-1948)",
+"born": 1881,
+"died": 1948,
+"links": 5
+},
+"Marimba \"La Centro Americana\"": null,
+"Marina Campanari": null,
+"Mario Ancona": {
+"qid": "Q3848279",
+"label": "Mario Ancona",
+"description": "Italian opera singer (1860–1931)",
+"born": 1860,
+"died": 1931,
+"links": 7
+},
+"Mario Brefelli": {
+"qid": "Q111768988",
+"label": "Max Bloch",
+"description": "German opera singer (c. 1890 – 1930)",
+"born": 1890,
+"died": 1930,
+"links": 1
+},
+"Mario Gilion": null,
+"Mario Laurenti": null,
+"Mario Sammarco": {
+"qid": "Q426361",
+"label": "Mario Sammarco",
+"description": "Italian operatic baritone (1868–1930)",
+"born": 1868,
+"died": 1930,
+"links": 9
+},
+"Marius Chambon": {
+"qid": "Q28790094",
+"label": "Marius Chambon",
+"description": "French opera singer",
+"born": 1864,
+"died": 1945,
+"links": 0
+},
+"Mark Andrews": {
+"qid": "Q129676141",
+"label": "Mark Andrews",
+"description": "British organist, composer and conductor (1875-1939)",
+"born": 1875,
+"died": 1939,
+"links": 1
+},
+"Marquisde Souza": null,
+"Martha Leffler-Burckhard": {
+"qid": "Q94752157",
+"label": "Martha Leffler-Burckard",
+"description": "German singer",
+"born": 1865,
+"died": 1954,
+"links": 2
+},
+"Mary Carson": {
+"qid": "Q141653790",
+"label": "Mary Carson Kidd",
+"description": "American soprano and voice teacher",
+"born": 1876,
+"died": 1951,
+"links": 2
+},
+"Mary Garden": {
+"qid": "Q242752",
+"label": "Mary Garden",
+"description": "Scottish opera singer (1874-1967)",
+"born": 1874,
+"died": 1967,
+"links": 25
+},
+"Maryland Dance Orchestra": null,
+"Master Saxophone Sextet": null,
+"Matilda Dibowski": null,
+"Mattia Battistini": {
+"qid": "Q963005",
+"label": "Mattia Battistini",
+"description": "Italian opera singer (1856–1928)",
+"born": 1856,
+"died": 1928,
+"links": 18
+},
+"Maud Powell": {
+"qid": "Q1772440",
+"label": "Maud Powell",
+"description": "American violinist (1867–1920)",
+"born": 1867,
+"died": 1920,
+"links": 12
+},
+"Maude Powell": null,
+"Maurice Dambois": {
+"qid": "Q4154393",
+"label": "Maurice Félix Dambois",
+"description": "Belgian cellist (1889-1969)",
+"born": 1889,
+"died": 1969,
+"links": 3
+},
+"Maurice Damois": null,
+"Maurice Marechal": {
+"qid": "Q2024992",
+"label": "Maurice Maréchal",
+"description": "French cellist (1892-1964)",
+"born": 1892,
+"died": 1964,
+"links": 9
+},
+"Maurice Renaud": {
+"qid": "Q632968",
+"label": "Maurice Renaud",
+"description": "French opera singer (1861–1933)",
+"born": 1861,
+"died": 1933,
+"links": 8
+},
+"Max Bloch": {
+"qid": "Q111768988",
+"label": "Max Bloch",
+"description": "German opera singer (c. 1890 – 1930)",
+"born": 1890,
+"died": 1930,
+"links": 1
+},
+"Max Maksakov": null,
+"Max Terr and His Orchestra": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Maximilian Pilzer": {
+"qid": "Q25039516",
+"label": "Maximilian Pilzer",
+"description": "American violinist, conductor (1890–1958)",
+"born": 1890,
+"died": 1958,
+"links": 4
+},
+"Maximiliankarlovich Maksakov": null,
+"Maximillian Rose": null,
+"May A. Meyer": null,
+"McCormack, John": null,
+"Mdme. Eleanor Jones-Hudson": null,
+"Medea Mei-Figner": {
+"qid": "Q454227",
+"label": "Zoraide Amedea Mei Figner",
+"description": "Italian Russian opera singer (1859–1952)",
+"born": 1859,
+"died": 1952,
+"links": 9
+},
+"Medeaivanova Mei-Figner": null,
+"Medeaivanovna Mei-Figner": null,
+"Melanie Kurt": {
+"qid": "Q86500",
+"label": "Melanie Kurt",
+"description": "Austran soprano opera singer (1880-1941)",
+"born": 1880,
+"died": 1941,
+"links": 7
+},
+"Meta Seinemeyer": {
+"qid": "Q75256",
+"label": "Meta Seinemeyer",
+"description": "German opera singer (1895–1929)",
+"born": 1895,
+"died": 1929,
+"links": 10
+},
+"Michele Fleta": {
+"qid": "Q727853",
+"label": "Miguel Fleta",
+"description": "Spanish operatic tenor (1897–1938)",
+"born": 1897,
+"died": 1938,
+"links": 18
+},
+"Miguel Fleta": {
+"qid": "Q727853",
+"label": "Miguel Fleta",
+"description": "Spanish operatic tenor (1897–1938)",
+"born": 1897,
+"died": 1938,
+"links": 18
+},
+"Milan Lusk": null,
+"Militar orkester, Kobenhavn": null,
+"Miller": {
+"qid": "Q694116",
+"label": "miller",
+"description": "person who operates a mill",
+"born": null,
+"died": null,
+"links": 35
+},
+"Minnie Nast": {
+"qid": "Q12352707",
+"label": "Minnie Nast",
+"description": "opera singer",
+"born": 1874,
+"died": 1956,
+"links": 6
+},
+"Mira Nobili-Mazzucchelli": null,
+"Mischa Elman": {
+"qid": "Q1391355",
+"label": "Mischa Elman",
+"description": "American violinist (1891–1967)",
+"born": 1891,
+"died": 1967,
+"links": 21
+},
+"Miss Alice C. Stevenson": null,
+"Miss Alvena Yarrow": null,
+"Miss BARBARA KNOWLES": null,
+"Miss Elsie Southgate & her sister Dorothy": null,
+"Miss Elsie Southgate and her sister Dorothy": null,
+"Miss LENORA SPARKES": null,
+"Miss Marie Novello": null,
+"Mister X": null,
+"Mitzi Zwerenz": null,
+"Mizzi Gunther": {
+"qid": "Q525867",
+"label": "Mizzi Günther",
+"description": "Austrian operetta singer (1879–1961)",
+"born": 1879,
+"died": 1961,
+"links": 9
+},
+"Mizzi Zwerenz": {
+"qid": "Q1739491",
+"label": "Mizzi Zwerenz",
+"description": "Austrian singer and actress (1876-1947)",
+"born": 1881,
+"died": 1947,
+"links": 5
+},
+"Mlle MARIGNAN": null,
+"Mme. Boninsegna and Sig. Cigada": null,
+"Mme. Homer": null,
+"Mme. Homer-Miss Louise Homer": null,
+"Mme. Melba": {
+"qid": "Q448876",
+"label": "Melba Moore",
+"description": "American singer, and actress",
+"born": 1945,
+"died": null,
+"links": 21
+},
+"Mme.Charles Cahier": null,
+"Modest Menzinsky": {
+"qid": "Q5984681",
+"label": "Modest Menzinsky",
+"description": "Ukrainian opera singer",
+"born": 1875,
+"died": 1935,
+"links": 5
+},
+"Moore": null,
+"Moore and Davis": null,
+"Moulin Rouge Orchestra": null,
+"Mr. \"X\"": null,
+"Mr. & Mrs. Charles Hart": null,
+"Mr. BEDETTI": null,
+"Mr. Ernest Pike": null,
+"Mr. George Parker": null,
+"Mr. Harold Wilde": null,
+"Mr. Harry Bryan": null,
+"Mr. Herbert Payne": null,
+"Mr. J. Hume": null,
+"Mr. Jan Linden": null,
+"Mr. Percy St. Albyn": null,
+"Mr. Phillip Ritte": null,
+"Mr. Randell Jackson": null,
+"Mr. Robert Radford": null,
+"Mr. Rudolf Svinerfeldt": null,
+"Mr. Sydney Coltham": null,
+"Mr. Wilfred Shepherd": null,
+"Mrshenryj. Wood": null,
+"Music Lovers Stellar Quartette": null,
+"Music Lovers Stellar Sextette": null,
+"NATIONAL MUSIC LOVERS SYMPHONY ORCHESTRA": null,
+"NATIVE BRAZILIAN ORCHESTRA": null,
+"NELLIE KOUNS": {
+"qid": "Q100701088",
+"label": "Nellie Kouns",
+"description": "American singer",
+"born": 1889,
+"died": 1979,
+"links": 0
+},
+"NEVADA VAN DER VEER": {
+"qid": "Q50437853",
+"label": "Nevada Van der Veer",
+"description": "American contralto singer",
+"born": 1884,
+"died": 1958,
+"links": 3
+},
+"NEVADA VAN DER VEER & REED MILLER": null,
+"NEW YORK LIGHT OPERA CO.": null,
+"NEW YORK MILITARY BAND": null,
+"NEWPORT SOCIETY ORCHESTRA": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Nadezhda Zabella-Vrubel": null,
+"Nadezhdaivanova Zabella-Vrubel": null,
+"Nadezhdat. Vanbrandt": null,
+"Nanette Flack": {
+"qid": "Q63888200",
+"label": "Nanette Flack",
+"description": "musical character in the musical Good Times by John Raymond Hubbell",
+"born": null,
+"died": null,
+"links": 0
+},
+"Nataliastepanovna Jushina": null,
+"Nathalie Hansen": {
+"qid": "Q67200034",
+"label": "Nathalie Hansen",
+"description": "Norwegian opera singer",
+"born": 1870,
+"died": 1931,
+"links": 1
+},
+"Nathan Glantz and His Orchestra": {
+"qid": "Q5579833",
+"label": "Golden State Pops Orchestra",
+"description": "American symphony pops orchestra",
+"born": null,
+"died": null,
+"links": 2
+},
+"Neapolitan Trio": null,
+"Nellie Melba": {
+"qid": "Q237607",
+"label": "Nellie Melba",
+"description": "Australian opera singer (1861–1931)",
+"born": 1861,
+"died": 1931,
+"links": 41
+},
+"Nellie Melba and Enrico Caruso": null,
+"Nellie Melba and Jan Kubelik": null,
+"New Symphony Orchestra": {
+"qid": "Q684435",
+"label": "Toronto Symphony Orchestra",
+"description": "orchestra in Toronto, Ontario, Canada",
+"born": null,
+"died": null,
+"links": 16
+},
+"New York Casino Orchestra": null,
+"New York Light Opera Co.": null,
+"New York Military Band": null,
+"New York Philharmonic Orchestra": {
+"qid": "Q471154",
+"label": "New York Philharmonic",
+"description": "American symphony orchestra in New York City",
+"born": null,
+"died": null,
+"links": 42
+},
+"Nicola Zerola": {
+"qid": "Q7029139",
+"label": "Nicola Zerola",
+"description": "Italian opera singer (1876–1936)",
+"born": 1876,
+"died": 1936,
+"links": 3
+},
+"Nicolo Fosetta": null,
+"Nicolo Fossetta": null,
+"Nikolaia. Shevelev": null,
+"Nikolaiabramovich Rostovsky": null,
+"Nikolaif. Monakhov": null,
+"Nikolaifedorovich Monakhov": null,
+"Nikolaig. Seversky": null,
+"Nikolain. Figner": null,
+"Nikolainikolayevich Figner": null,
+"Ninaalexandrovna Friede": null,
+"None legible FLUTE SOLO.": null,
+"None legible From \"Faust\"": null,
+"None legible From \"Il Trovatore\"": null,
+"O.A. Shyulgina": null,
+"OBERBAYERISCHE BAUERNKAPELLE": null,
+"ODETTE LE FONTENAY": {
+"qid": "Q30153144",
+"label": "Odette Le Fontenay",
+"description": "French opera singer - soprano",
+"born": 1885,
+"died": 1965,
+"links": 3
+},
+"OKEH CONCERT ORCHESTRA": null,
+"ORATORIO CHORUS": null,
+"ORPHEE LANGEVIN": null,
+"Odeon-orchester": null,
+"Odeon-orchester mit Glocken": null,
+"Odeon-orkester, London": null,
+"Oesten": {
+"qid": "Q118881580",
+"label": "Oesten, Theodor",
+"description": "encyclopedic article in Dictionary of Music and Musicians, 1900",
+"born": null,
+"died": null,
+"links": 1
+},
+"Okeh Concert Orchestra": null,
+"Old Homestead Trio": null,
+"Olga Samaroff": {
+"qid": "Q3350455",
+"label": "Olga Samaroff",
+"description": "American pianist (1880–1948)",
+"born": 1880,
+"died": 1948,
+"links": 11
+},
+"Olga Steeb": {
+"qid": "Q43547021",
+"label": "Olga Steeb",
+"description": "US pianist",
+"born": 1886,
+"died": 1941,
+"links": 4
+},
+"Olimpia Boronat": {
+"qid": "Q7086879",
+"label": "Olimpia Boronat",
+"description": "Italian singer (1867–1933)",
+"born": 1867,
+"died": 1933,
+"links": 8
+},
+"Olive Fremstad": {
+"qid": "Q2919578",
+"label": "Olive Fremstad",
+"description": "Swedish-American operatic mezzo-soprano and soprano singer",
+"born": 1871,
+"died": 1951,
+"links": 12
+},
+"Olly Oakley": {
+"qid": "Q108151039",
+"label": "Olly Oakley",
+"description": "British banjo player and composer",
+"born": 1877,
+"died": 1943,
+"links": 2
+},
+"Olly Oakley & Victor Opferman": null,
+"Onegin": null,
+"Operasangare Oscar Ralf": null,
+"Operasanger Niels Hansen": null,
+"Operasanger Poul Hansen": null,
+"Orch Patha Freres": null,
+"Orch. Des Deutsches opernhauses - Kapellm. Marike": null,
+"Orchester": {
+"qid": "Q42998",
+"label": "orchestra",
+"description": "large instrumental ensemble typical of classical music or jazz, which combines instruments from different families",
+"born": null,
+"died": null,
+"links": 116
+},
+"Orchestra": {
+"qid": "Q42998",
+"label": "orchestra",
+"description": "large instrumental ensemble typical of classical music or jazz, which combines instruments from different families",
+"born": null,
+"died": null,
+"links": 116
+},
+"Orchestre des Palace-Theaters London": null,
+"Oreste Luppi": {
+"qid": "Q27862994",
+"label": "Oreste Luppi",
+"description": "Italian bass and opera singer",
+"born": 1870,
+"died": 1962,
+"links": 1
+},
+"Organ solo by Edouard Commette": null,
+"Original Memphis Five": null,
+"Orphee Langevin": null,
+"Orville Harrold": {
+"qid": "Q15486580",
+"label": "Orville Harrold",
+"description": "American opera singer (1877-1933)",
+"born": 1877,
+"died": 1933,
+"links": 4
+},
+"Oskarisaevich Kamionsky": null,
+"Ossip Gabrilowitsch": {
+"qid": "Q1344071",
+"label": "Ossip Gabrilowitsch",
+"description": "Russian-American pianist and conductor (1878–1936)",
+"born": 1878,
+"died": 1936,
+"links": 15
+},
+"Ottakar Marak": null,
+"Ottavio Frosini": null,
+"Ottilie Metzger": {
+"qid": "Q91841",
+"label": "Ottilie Metzger-Lattermann",
+"description": "German operatic contralto (1878–1943)",
+"born": 1878,
+"died": 1943,
+"links": 8
+},
+"Otto Briesemeister": null,
+"Otto Lington og hans Lingtonians": null,
+"P. Lewis Paladium Octette": null,
+"P. PEPPINO": null,
+"P.F.": null,
+"P.I. Slovtsov": null,
+"P.I. Tchekin": null,
+"PALACE GUARDS BAND": null,
+"PARLOPHONE ORCHESTRA": null,
+"PATHÉ Military Band": null,
+"PATHÉ SYMPHONY ORCHESTRA": null,
+"PAUL EISLER'S INSTRUMENTAL QUARTETTE": null,
+"PAUL RENDELL": null,
+"PAULO GRUPPE": null,
+"PEERLESS ORCHESTRA": {
+"qid": "Q21546625",
+"label": "Peerless Orchestra",
+"description": "London studio orchestra used for recording purposes by The Gramophone Company from 1911 to 1920",
+"born": null,
+"died": null,
+"links": 0
+},
+"PEERLESS ORCHSTRA": null,
+"PHILHARMONIC TRIO": null,
+"PIETRO CASO and ANTHONY GIAMMATTEO": null,
+"PRINCE'S DANCE ORCHESTRA": null,
+"PRINCE'S SYMPHONY ORCHESTRA": null,
+"Palace Trio": null,
+"Palomita": {
+"qid": "Q142202190",
+"label": "Palomita",
+"description": "musical work from the film Il diario di una stella (1940)",
+"born": null,
+"died": null,
+"links": 0
+},
+"Paolo Wulman": null,
+"Paramount Symphony Orchestra": null,
+"Parlophon -orch., Berlin": null,
+"Parlophon-Orchester London": null,
+"Pasquale Amato": {
+"qid": "Q1885813",
+"label": "Pasquale Amato",
+"description": "Italian opera singer (1878–1942)",
+"born": 1878,
+"died": 1942,
+"links": 13
+},
+"Paul Aumonier": null,
+"Paul Bender": {
+"qid": "Q1771707",
+"label": "Paul Bender",
+"description": "German opera singer (1875–1947)",
+"born": 1875,
+"died": 1947,
+"links": 6
+},
+"Paul Henneberg": null,
+"Paul Hesch": null,
+"Paul Trede": null,
+"Paul Whiteman and His Orchestra": {
+"qid": "Q122927100",
+"label": "Paul Whiteman and his Orchestra",
+"description": "American musical group",
+"born": null,
+"died": null,
+"links": 0
+},
+"Pauline Donalda": {
+"qid": "Q15499685",
+"label": "Pauline Donalda",
+"description": "singer",
+"born": 1882,
+"died": 1970,
+"links": 11
+},
+"Paulo Gruppe": null,
+"Pavel Lisitsian": {
+"qid": "Q738092",
+"label": "Pavel Lisitsian",
+"description": "Armenian opera singer (1911–2004)",
+"born": 1911,
+"died": 2004,
+"links": 12
+},
+"Pavel Ludikar": {
+"qid": "Q7155679",
+"label": "Pavel Ludikar",
+"description": "Czech opera singer (1882–1970)",
+"born": 1882,
+"died": 1970,
+"links": 3
+},
+"Pavelilyich Tikhonov": null,
+"Peerless Orchestra": {
+"qid": "Q21546625",
+"label": "Peerless Orchestra",
+"description": "London studio orchestra used for recording purposes by The Gramophone Company from 1911 to 1920",
+"born": null,
+"died": null,
+"links": 0
+},
+"Peggy Cochrane": {
+"qid": "Q105976456",
+"label": "Peggy Cochrane",
+"description": "English musician, singer and composer",
+"born": 1902,
+"died": 1988,
+"links": 2
+},
+"Pelagie Greef-Andriessen": null,
+"Pelagie Greeff-Andriessen": {
+"qid": "Q94747078",
+"label": "Pélagie Greeff",
+"description": "German operetta singer, mezzosoprano, soprano (1876-1937)",
+"born": 1860,
+"died": 1937,
+"links": 1
+},
+"Per Biörn": {
+"qid": "Q12331291",
+"label": "Per Biørn",
+"description": "Danish opera singer (1887-1944)",
+"born": 1887,
+"died": 1944,
+"links": 1
+},
+"Per Björn, Kgl. Operasanger": null,
+"Philadelphia Symphony Orchestra": null,
+"Phillaseigmann Wolff": null,
+"Philémon Et Baucis": null,
+"Piero Schiavazzi": {
+"qid": "Q3903360",
+"label": "Piero Schiavazzi",
+"description": "Italian opera singer (1875-1949)",
+"born": 1875,
+"died": 1949,
+"links": 3
+},
+"Pierre Cornubert": null,
+"Pietro Capodiferro": {
+"qid": "Q106377627",
+"label": "Pietro Capodiferro",
+"description": "American musician (1882-1953)",
+"born": 1882,
+"died": 1953,
+"links": 1
+},
+"Pietro Caso and Anthony Giammatteo": null,
+"Pietro Lara": null,
+"Placide Morency": null,
+"Pol Plancon": {
+"qid": "Q382376",
+"label": "Pol Plançon",
+"description": "French opera singer, operatic bass (1851–1914)",
+"born": 1851,
+"died": 1914,
+"links": 7
+},
+"Pol Plançon": {
+"qid": "Q382376",
+"label": "Pol Plançon",
+"description": "French opera singer, operatic bass (1851–1914)",
+"born": 1851,
+"died": 1914,
+"links": 7
+},
+"Polikarpdavidovich Orlov": null,
+"Premier Quartet": null,
+"Premiere Quartet": null,
+"Prince's Orchestra": null,
+"Professor Adof Busch - violin": null,
+"Pryor's Orchestra": null,
+"Pédro Gailhard": {
+"qid": "Q1385932",
+"label": "Pedro Gailhard",
+"description": "French opera singer and theatre director (1848-1918)",
+"born": 1848,
+"died": 1918,
+"links": 8
+},
+"R. COLMER": null,
+"RAE ELEANOR BALL": null,
+"RAY HAMILTON": null,
+"RAY MILLER'S BLACK & WHITE MELODY MEN": null,
+"RAY MILLER'S BLACK AND WHITE MELODY BOYS": null,
+"RAY MILLER'S Black and White Melody Boys": null,
+"RAY STANNARD": null,
+"REDFERNE HOLLINSHEAD": {
+"qid": "Q55156934",
+"label": "Redferne Hollinshead",
+"description": "Canadian classical singer",
+"born": 1885,
+"died": null,
+"links": 2
+},
+"REED MILLER": {
+"qid": "Q7306677",
+"label": "Reed Miller",
+"description": "American singer (1880–1923)",
+"born": 1880,
+"died": 1923,
+"links": 5
+},
+"REED MILLER & ROYAL DADMUN": null,
+"REGAL CONCERT BAND": null,
+"REGAL MALE QUARTETTE": null,
+"REGAL MILITARY BAND": null,
+"REGAL ORCHESTRA": null,
+"REGENT SYMPHONY ORCHESTRA": null,
+"REGIMENTAL BAND OF H.M. SCOTS GUARDS": null,
+"REGIMENTAL BAND OF H.M. WELSH GUARDS": null,
+"REIDAR KAAS": {
+"qid": "Q19976637",
+"label": "Reidar Kaas",
+"description": "Norwegian singer and actor",
+"born": 1881,
+"died": 1952,
+"links": 4
+},
+"RIALTO DANCE ORCHESTRA": null,
+"RICHARD CZERWONKY": null,
+"ROBERT C. DYRENFORTH": null,
+"ROBERT RADFORD": {
+"qid": "Q7349138",
+"label": "Robert Radford",
+"description": "British opera singer (1874–1933)",
+"born": 1874,
+"died": 1933,
+"links": 3
+},
+"ROGER PRYOR and his ORCHESTRA": null,
+"ROSA RAISA": {
+"qid": "Q731448",
+"label": "Rosa Raisa",
+"description": "Operatic soprano (1893-1963)",
+"born": 1893,
+"died": 1963,
+"links": 12
+},
+"ROSALIA CHALIA": {
+"qid": "Q5069105",
+"label": "Chalía Herrera",
+"description": "Cuban opera singer",
+"born": 1864,
+"died": 1948,
+"links": 4
+},
+"ROY COLLINS' DANCE ORCHESTRA": null,
+"ROYAL DADMUN": {
+"qid": "Q37181971",
+"label": "Royal Francis Dadmun",
+"description": "American baritone singer (1884-1964)",
+"born": 1884,
+"died": 1964,
+"links": 1
+},
+"ROYAL WAIKIKI ORCHESTRA": null,
+"RUDOLPH POLK": {
+"qid": "Q7377446",
+"label": "Rudolph Polk",
+"description": "American violinist",
+"born": 1892,
+"died": 1957,
+"links": 2
+},
+"RUTH RODEHEAVER": null,
+"Rae Eleanor Ball": null,
+"Raez Laezi": null,
+"Raymond C. Ellis": null,
+"Redferne Hollinshead": {
+"qid": "Q55156934",
+"label": "Redferne Hollinshead",
+"description": "Canadian classical singer",
+"born": 1885,
+"died": null,
+"links": 2
+},
+"Reed Miller": {
+"qid": "Q7306677",
+"label": "Reed Miller",
+"description": "American singer (1880–1923)",
+"born": 1880,
+"died": 1923,
+"links": 5
+},
+"Reed Orchestra": null,
+"Regina Pacinir.": null,
+"Regina Pinkert": {
+"qid": "Q26838526",
+"label": "Regina Pinkert",
+"description": "Polish opera singer and soprano",
+"born": 1869,
+"died": 1931,
+"links": 6
+},
+"Reinald Werrenrath": {
+"qid": "Q15998460",
+"label": "Reinald Werrenrath",
+"description": "American singer (1883-1953)",
+"born": 1883,
+"died": 1953,
+"links": 4
+},
+"Renato Zanelli": {
+"qid": "Q7312695",
+"label": "Renato Zanelli",
+"description": "Chilean opera singer (1892–1935)",
+"born": 1892,
+"died": 1935,
+"links": 5
+},
+"Rene Fournets": null,
+"Reneefimovna Radina-Figner": null,
+"Renée Chemet": {
+"qid": "Q16595705",
+"label": "Renée Chemet",
+"description": "French violinist (1887-1977)",
+"born": 1887,
+"died": 1977,
+"links": 4
+},
+"Riccardo Martin": {
+"qid": "Q7322917",
+"label": "Riccardo Martin",
+"description": "American opera singer (1874–1952)",
+"born": 1874,
+"died": 1952,
+"links": 6
+},
+"Riccardo Martinr.": null,
+"Richard Mayr": {
+"qid": "Q688695",
+"label": "Richard Mayr",
+"description": "Austrian opera singer (1877–1935)",
+"born": 1877,
+"died": 1935,
+"links": 8
+},
+"Richard Tauber": {
+"qid": "Q78632",
+"label": "Richard Tauber",
+"description": "Austrian tenor (1891-1948)",
+"born": 1891,
+"died": 1948,
+"links": 21
+},
+"Robert Hutt": null,
+"Roger's Band": null,
+"Rogers": null,
+"Rogers Band": null,
+"Rosa Caligaris": {
+"qid": "Q84838327",
+"label": "Rosa Caligaris Martí",
+"description": "Italian opera singer",
+"born": null,
+"died": null,
+"links": 0
+},
+"Rosa Olitzka": {
+"qid": "Q18027492",
+"label": "Rosa Olitzka",
+"description": "German singer (1873–1949)",
+"born": 1873,
+"died": 1949,
+"links": 4
+},
+"Rosa Ponselle": {
+"qid": "Q260264",
+"label": "Rosa Ponselle",
+"description": "American operatic soprano (1897–1981)",
+"born": 1897,
+"died": 1981,
+"links": 25
+},
+"Rosa Raisa": {
+"qid": "Q731448",
+"label": "Rosa Raisa",
+"description": "Operatic soprano (1893-1963)",
+"born": 1893,
+"died": 1963,
+"links": 12
+},
+"Rosalia Chalia": {
+"qid": "Q5069105",
+"label": "Chalía Herrera",
+"description": "Cuban opera singer",
+"born": 1864,
+"died": 1948,
+"links": 4
+},
+"Rose Caron": {
+"qid": "Q3442367",
+"label": "Rose Caron",
+"description": "French opera singer (1857–1930)",
+"born": 1857,
+"died": 1930,
+"links": 9
+},
+"Rosina Storchio": {
+"qid": "Q2300817",
+"label": "Rosina Storchio",
+"description": "Italian opera singer (1876-1945)",
+"born": 1872,
+"died": 1945,
+"links": 13
+},
+"Royal Dadmun": {
+"qid": "Q37181971",
+"label": "Royal Francis Dadmun",
+"description": "American baritone singer (1884-1964)",
+"born": 1884,
+"died": 1964,
+"links": 1
+},
+"Royal Dadmun Orchestra": null,
+"Royal Dadum": null,
+"Royal Guards Band": null,
+"Ruby Helder": {
+"qid": "Q16023238",
+"label": "Ruby Helder",
+"description": "British singer",
+"born": 1890,
+"died": 1938,
+"links": 1
+},
+"Rudolph Polk": {
+"qid": "Q7377446",
+"label": "Rudolph Polk",
+"description": "American violinist",
+"born": 1892,
+"died": 1957,
+"links": 2
+},
+"Rudy Wiedoeft's Palace Trio": null,
+"Ruhlmann's Symphonic Orch.": null,
+"SALON ORCHESTRA": null,
+"SAM ASH": {
+"qid": "Q15998045",
+"label": "Sam Ash",
+"description": "American musician and actor (1884-1951)",
+"born": 1884,
+"died": 1951,
+"links": 7
+},
+"SAM MELINSON": null,
+"SARA & NELLIE KOUNS": null,
+"SASHA CULBERTSON": null,
+"SELVIN'S NOVELTY ORCHESTRA": null,
+"SERGEANT LEGGETT": null,
+"SERGEI RACHMANINOFF": {
+"qid": "Q131861",
+"label": "Sergei Rachmaninoff",
+"description": "Russian composer, pianist and conductor (1873–1943)",
+"born": 1873,
+"died": 1943,
+"links": 92
+},
+"SIBYL SANDERSON FAGAN": null,
+"SIDNEY HAMILTON": null,
+"SIG. CARUSO": null,
+"SIGNOR CARUSO": {
+"qid": "Q2564506",
+"label": "Caruso",
+"description": "original song written, composed, and performed by Lucio Dalla",
+"born": null,
+"died": null,
+"links": 16
+},
+"SIGNOR E. CARUSO": null,
+"SKUESPILLER HENRY SEEMAN": null,
+"SODERO'S BAND": {
+"qid": "Q4426737",
+"label": "Cesare Sodero",
+"description": "Italian conductor (1886–1947)",
+"born": 1886,
+"died": 1947,
+"links": 6
+},
+"SOPHIE SANINA": null,
+"STAR-ORCHESTER (Blasmusik)": null,
+"STASSIO BERINI": null,
+"STELLA POWER": {
+"qid": "Q21538316",
+"label": "Stella Power",
+"description": "Australian soprano (1896–1977)",
+"born": 1896,
+"died": 1977,
+"links": 2
+},
+"STELLAR MALE QUARTETTE": null,
+"STEWART GARDNER": null,
+"STRAND MALE QUARTETTE": null,
+"Salomea Kruszelnicka": {
+"qid": "Q267058",
+"label": "Solomea Krushelnytska",
+"description": "Ukrainian opera singer (1872–1952)",
+"born": 1872,
+"died": 1952,
+"links": 31
+},
+"Salon Orchestra": null,
+"Sam Lanin's Dance Orchestra": null,
+"Samuel Gardner": {
+"qid": "Q1565115",
+"label": "Samuel Gardner",
+"description": "Russian-American musician (1891–1984)",
+"born": 1891,
+"died": 1984,
+"links": 7
+},
+"Santini Brothers": null,
+"Sasha Culbertson": null,
+"Scalateatrets Orkester, Kobenhavn": null,
+"Schiøler Linck": null,
+"Scipione Guidi": {
+"qid": "Q6993058",
+"label": "Scipione Guidi",
+"description": "Italian violinist (1884–1966)",
+"born": 1884,
+"died": 1966,
+"links": 3
+},
+"Selma Kurz": {
+"qid": "Q78897",
+"label": "Selma Kurz",
+"description": "singer (1874–1933)",
+"born": 1874,
+"died": 1933,
+"links": 15
+},
+"Selma Vomscheidts.": null,
+"Selvin's Orchestra": null,
+"Sembrich": {
+"qid": "Q265698",
+"label": "Marcella Sembrich",
+"description": "Polish coloratura soprano singer (1858–1935)",
+"born": 1858,
+"died": 1935,
+"links": 15
+},
+"Sembrich-Caruso-Scotti-Journet-Severina-Daddi": null,
+"Sergei Rachaminoff": null,
+"Sergei Rachmaninoff": {
+"qid": "Q131861",
+"label": "Sergei Rachmaninoff",
+"description": "Russian composer, pianist and conductor (1873–1943)",
+"born": 1873,
+"died": 1943,
+"links": 92
+},
+"Sergei Rachmanioff": null,
+"Sergeivitalyevich Volgin": null,
+"Shannon Four": {
+"qid": "Q103275172",
+"label": "The Shannon Four",
+"description": "musical quartet",
+"born": null,
+"died": null,
+"links": 0
+},
+"Shannon Quartet": {
+"qid": "Q103275172",
+"label": "The Shannon Four",
+"description": "musical quartet",
+"born": null,
+"died": null,
+"links": 0
+},
+"SiG. ENRICO CARUSO": null,
+"Sibyl Sanderson Fagan": null,
+"Sigrid Onegin": {
+"qid": "Q78364",
+"label": "Sigrid Onégin",
+"description": "Franco-German operatic contralto",
+"born": 1889,
+"died": 1943,
+"links": 12
+},
+"Sircharles Santley": null,
+"Siryl Sanderson Fagan": null,
+"Sodero's Band": {
+"qid": "Q4426737",
+"label": "Cesare Sodero",
+"description": "Italian conductor (1886–1947)",
+"born": 1886,
+"died": 1947,
+"links": 6
+},
+"Sofia Sedlmair": null,
+"Sofie Sedlmair": null,
+"Sohpie Braslau": null,
+"Solo de piano par Mr Jan Cherniavsky": null,
+"Sophie Braslau": {
+"qid": "Q7562967",
+"label": "Sophie Braslau",
+"description": "American singer (1892–1935)",
+"born": 1892,
+"died": 1935,
+"links": 5
+},
+"Sophie Heymann": {
+"qid": "Q56256035",
+"label": "Sophie Heymann",
+"description": "Dutch singer (1874-1943)",
+"born": 1875,
+"died": 1943,
+"links": 3
+},
+"Sophie Sedlmair": null,
+"St. Hilda Colliery Band": null,
+"Standard Band": null,
+"Stanislao Berini": null,
+"Stanislaus Orzelski": null,
+"Stanislaw Gruszczynski": {
+"qid": "Q4843375",
+"label": "Stanisław Gruszczyński",
+"description": "Polish actor, singer and artist",
+"born": 1891,
+"died": 1959,
+"links": 3
+},
+"Stehl": null,
+"Stellar Male Quartette": null,
+"Stellar Mixed Quartette": null,
+"Steven's Trio": null,
+"Strand Male Quartette": null,
+"Susan Strong": {
+"qid": "Q42529532",
+"label": "Susan Strong",
+"description": "American opera singer (1870–1946)",
+"born": 1870,
+"died": 1946,
+"links": 1
+},
+"Suzanne Adams": {
+"qid": "Q3978376",
+"label": "Suzanne Adams",
+"description": "American lyric soprano (1872–1953)",
+"born": 1872,
+"died": 1953,
+"links": 11
+},
+"TAURINO PARVIS": {
+"qid": "Q3981566",
+"label": "Taurino Parvis",
+"description": "Italian singer (1879–1957)",
+"born": 1879,
+"died": 1957,
+"links": 2
+},
+"THADDEUS RICH": null,
+"THE ARCADIAN ORCHESTRA": null,
+"THE BAND OF H.M. COLDSTREAM GUARDS": null,
+"THE BAND OF H.M. ROYAL AIR FORCE": null,
+"THE BAND OF H.M. SCOTS GUARDS": null,
+"THE BAR HARBOR SOCIETY ORCHESTRA": null,
+"THE BLACK DIAMONDS BAND": null,
+"THE DOMINION MILITARY BAND": null,
+"THE ELITE TRIO": null,
+"THE FLEMING TRIO": null,
+"THE GRAND OPERA COMPANY": null,
+"THE GREAT LAKES STRING QUARTET": null,
+"THE GROSVENOR ORCHESTRA": null,
+"THE IMPERIAL SYMPHONY ORCHESTRA": null,
+"THE LEAS DANCE ORCHESTRA": null,
+"THE PRIORY MIXED QUARTETTE": null,
+"THE REGAL ORCHESTRA": null,
+"THE REGENT MILITARY BAND": null,
+"THE REVUE ORCHESTRA": null,
+"THE SAVOY HARMONISTS": null,
+"THE SERENADERS": null,
+"THE SILVER STARS BAND": null,
+"THE THREE VAGRANTS": null,
+"THE YELLOW JACKETS": {
+"qid": "Q1632876",
+"label": "Yellowjackets",
+"description": "American musical group; jazz fusion band",
+"born": null,
+"died": null,
+"links": 18
+},
+"THEODOR CHALIAPINE": null,
+"THOMAS CHALMERS": {
+"qid": "Q3524984",
+"label": "Thomas Hardie Chalmers",
+"description": "American opera singer (1884-1966)",
+"born": 1884,
+"died": 1966,
+"links": 11
+},
+"THOMAS O'BRIEN": null,
+"TITO SCHIPA": {
+"qid": "Q456827",
+"label": "Tito Schipa",
+"description": "Italian tenor (1889-1965)",
+"born": 1888,
+"died": 1965,
+"links": 22
+},
+"TITTA RUFFO": {
+"qid": "Q714574",
+"label": "Titta Ruffo",
+"description": "Italian opera singer (1877-1953)",
+"born": 1877,
+"died": 1953,
+"links": 20
+},
+"TITTO SCHIPA": null,
+"TOM HOWELL": null,
+"TREVOR OWEN": null,
+"TRINITY GLEE SINGERS": null,
+"TURNER ROE": null,
+"TUXEDO SYNCOPATERS": null,
+"Tadeusz Leliva": null,
+"Tanzwalzer": null,
+"Taylor Trio": null,
+"Ted Claire Snappy Bits Band": null,
+"Teodor Borkowski": null,
+"Teresa Arkel": {
+"qid": "Q18221206",
+"label": "Teresa Arkel",
+"description": "Austrian soprano",
+"born": 1861,
+"died": 1929,
+"links": 6
+},
+"Teréz Krammer": {
+"qid": "Q1120815",
+"label": "Teréz Krammer",
+"description": "Hungarian opera singer (soprano) (1868–1934)",
+"born": 1868,
+"died": 1934,
+"links": 4
+},
+"Tetrazzini": null,
+"Thaddeus Rich": null,
+"The AEOLIAN ORCHESTRA": null,
+"The Aeolian Light Orchestra": null,
+"The Aeolian Orchestra": null,
+"The Band of H. M. Coldstream Guards": null,
+"The Band of H. M. Scots Guards": null,
+"The Bar Harbor Society Orchestra": null,
+"The Black Diamonds Band": null,
+"The Castillians": null,
+"The Celestian Trio": null,
+"The Chorus of La Scala Opera House": null,
+"The Fleming Trio": null,
+"The Francini Quartet": null,
+"The Francini Trio": null,
+"The Golden Bird": null,
+"The Great White Way Orchestra": null,
+"The Grosvenor Orchestra": null,
+"The Hawaiian Entertainers": null,
+"The IMPERIAL EMPIRE MILITARY BAND": null,
+"The Imperial Symphony Orchestra": null,
+"The J. H. Squire Celeste Octette": null,
+"The ST. HILDA COLLIERY PRIZE BAND": null,
+"The Saxopators": null,
+"The Three Vagrants": null,
+"Theodore Chaliapine": {
+"qid": "Q189164",
+"label": "Feodor Chaliapin",
+"description": "Russian opera singer and actor (1873-1938)",
+"born": 1873,
+"died": 1938,
+"links": 60
+},
+"Thila Plaichinger": {
+"qid": "Q19609752",
+"label": "Thila Plaichinger",
+"description": "Austrian singer (1868-1939)",
+"born": 1868,
+"died": 1939,
+"links": 4
+},
+"Thomas Hardie": {
+"qid": "Q3524984",
+"label": "Thomas Hardie Chalmers",
+"description": "American opera singer (1884-1966)",
+"born": 1884,
+"died": 1966,
+"links": 11
+},
+"Thomas and West": null,
+"Thyra Larsen og Johannes Fonss": null,
+"Tina Poli-Randacio": null,
+"Tino Pattiera": {
+"qid": "Q3991608",
+"label": "Tino Pattiera",
+"description": "Yugoslav tenor",
+"born": 1890,
+"died": 1966,
+"links": 5
+},
+"Tita Ruffo": null,
+"Titl": {
+"qid": "Q3320743",
+"label": "title of honor",
+"description": "title bestowed upon individuals or organizations as an award in recognition of their merits",
+"born": null,
+"died": null,
+"links": 23
+},
+"Tito Schipa": {
+"qid": "Q456827",
+"label": "Tito Schipa",
+"description": "Italian tenor (1889-1965)",
+"born": 1888,
+"died": 1965,
+"links": 22
+},
+"Titta Ruffo": {
+"qid": "Q714574",
+"label": "Titta Ruffo",
+"description": "Italian opera singer (1877-1953)",
+"born": 1877,
+"died": 1953,
+"links": 20
+},
+"Titta Ruffo and La Scala Chorus": null,
+"Tommaso Medica": null,
+"Toscanini": null,
+"Toscanini and La Scala Orchestra": null,
+"Toti Dal Monte": {
+"qid": "Q180288",
+"label": "Toti Dal Monte",
+"description": "Italian singer and actress",
+"born": 1893,
+"died": 1975,
+"links": 18
+},
+"Tregubova-Monfred": null,
+"Turner Roe": null,
+"U.S.A. SEVENTH REGIMENT BAND": null,
+"UNA BOURNE": null,
+"UNITED STATES MARINE BAND": {
+"qid": "Q3550743",
+"label": "United States Marine Band",
+"description": "musical ensemble of the United States Marine Corps",
+"born": null,
+"died": null,
+"links": 12
+},
+"United States Marine Band": {
+"qid": "Q3550743",
+"label": "United States Marine Band",
+"description": "musical ensemble of the United States Marine Corps",
+"born": null,
+"died": null,
+"links": 12
+},
+"University Dance Orchestra": null,
+"V. Robaudi": null,
+"VARSITY EIGHT": null,
+"VASA PRIHODA": {
+"qid": "Q679555",
+"label": "Váša Příhoda",
+"description": "Czech violinist (1900–1960)",
+"born": 1900,
+"died": 1960,
+"links": 11
+},
+"VENETIAN INSTRUMENTAL QUARTET": null,
+"VENETIAN TRIO": null,
+"VERA BARSTOW": {
+"qid": "Q50825914",
+"label": "Vera Barstow",
+"description": "American violinist (1891–1975)",
+"born": 1891,
+"died": 1975,
+"links": 3
+},
+"VERNON DALHART": {
+"qid": "Q704781",
+"label": "Vernon Dalhart",
+"description": "American country music singer (1883-1948)",
+"born": 1883,
+"died": 1948,
+"links": 13
+},
+"VICTOR YOUNG": {
+"qid": "Q365199",
+"label": "Victor Young",
+"description": "American composer, arranger, violinist and conductor, orchestra leader (1900-1956)",
+"born": 1900,
+"died": 1956,
+"links": 26
+},
+"VINCENT BACH": {
+"qid": "Q2087493",
+"label": "Vincent Bach",
+"description": "Austrian-American musician (1890-1976)",
+"born": 1890,
+"died": 1976,
+"links": 4
+},
+"VINCENT LOPEZ AND HIS HOTEL PENNSYLVANIA ORCHESTRA": null,
+"VIOLA McCOY": {
+"qid": "Q7933028",
+"label": "Viola McCoy",
+"description": "American blues singer (1900–1956)",
+"born": 1900,
+"died": 1956,
+"links": 5
+},
+"VIOLET McGREGOR": null,
+"VIRGILIO LAZZARI": {
+"qid": "Q22680340",
+"label": "Virgilio Lazzari",
+"description": "Italian opera singer (1887-1953)",
+"born": 1887,
+"died": 1953,
+"links": 7
+},
+"VIRGINIA PERRY": null,
+"VIRGINIA REA": {
+"qid": "Q66364883",
+"label": "Virginia Rea",
+"description": "American coloratura soprano",
+"born": 1897,
+"died": 1941,
+"links": 2
+},
+"VLADIMIR DUBINSKY": null,
+"VOCALION MILITARY BAND": null,
+"Vallade": null,
+"Van Eps-Banta Dance Orch.": null,
+"Vasili Damaev": null,
+"Vasilipetrovich Damaev": null,
+"Vasilis. Sharonov": null,
+"Vasily Sevestianov": null,
+"Vassilipetrovich Damaev": null,
+"Vassilipetrovitch Damaev": null,
+"Vassilir. Petrov": null,
+"Vaughn De Leath": {
+"qid": "Q446915",
+"label": "Vaughn De Leath",
+"description": "American jazz singer (1894–1943)",
+"born": 1894,
+"died": 1943,
+"links": 8
+},
+"Venetian Instrumental Quartet": null,
+"Venetian Trio": null,
+"Vera Barstow": {
+"qid": "Q50825914",
+"label": "Vera Barstow",
+"description": "American violinist (1891–1975)",
+"born": 1891,
+"died": 1975,
+"links": 3
+},
+"Vera Delutsa": null,
+"Veran. Petrova-Zvantseva": null,
+"Veranikolayevna Petrova-Zvantseva": null,
+"Veravladimironvna Delutsa": null,
+"Vernon Dalhart": {
+"qid": "Q704781",
+"label": "Vernon Dalhart",
+"description": "American country music singer (1883-1948)",
+"born": 1883,
+"died": 1948,
+"links": 13
+},
+"Vessella's Italian Band": null,
+"Victor Capoul": {
+"qid": "Q3557211",
+"label": "Victor Capoul",
+"description": "French opera singer (1839-1924)",
+"born": 1839,
+"died": 1924,
+"links": 7
+},
+"Victor Herbert": {
+"qid": "Q1275145",
+"label": "Victor Herbert",
+"description": "American composer (1859–1924)",
+"born": 1859,
+"died": 1924,
+"links": 22
+},
+"Victor Light Opera Company": null,
+"Victor Maurel": {
+"qid": "Q258482",
+"label": "Victor Maurel",
+"description": "French opera singer (1848-1923)",
+"born": 1848,
+"died": 1923,
+"links": 14
+},
+"Victor Sorlin": null,
+"Vilh. Herold": null,
+"Vilhelm Herold": {
+"qid": "Q5802954",
+"label": "Vilhelm Herold",
+"description": "Danish opera singer (1865–1937)",
+"born": 1865,
+"died": 1937,
+"links": 9
+},
+"Vincent Lopez and His Hotel Pennsylvania Orchestra": null,
+"Vincenzo Reschiglian": {
+"qid": "Q7932259",
+"label": "Vincenzo Reschiglian",
+"description": "Italian opera singer (1874–1955)",
+"born": 1874,
+"died": 1955,
+"links": 4
+},
+"Violinsolo mit Klavierbegleitung": null,
+"Vladimir Rosing": null,
+"Vladimir de Pachmann": {
+"qid": "Q674861",
+"label": "Vladimir de Pachmann",
+"description": "Ukrainian pianist (1848-1933)",
+"born": 1848,
+"died": 1933,
+"links": 16
+},
+"Vladimirivanovich Kastorsky": null,
+"Vladislav Florjanski": null,
+"Vocalion Concert Band": null,
+"Vocalion International Band": null,
+"VÁŠA PŘÍHODA": {
+"qid": "Q679555",
+"label": "Váša Příhoda",
+"description": "Czech violinist (1900–1960)",
+"born": 1900,
+"died": 1960,
+"links": 11
+},
+"VÁŠA PŘĺHODA": null,
+"WALTER CHAPMAN": null,
+"WALTER E. JENKINS": null,
+"WALTER SCANLAN": {
+"qid": "Q7966330",
+"label": "Walter Van Brunt",
+"description": "American tenor singer (1892-1971)",
+"born": 1892,
+"died": 1971,
+"links": 3
+},
+"WALTER VAN BRUNT": {
+"qid": "Q7966330",
+"label": "Walter Van Brunt",
+"description": "American tenor singer (1892-1971)",
+"born": 1892,
+"died": 1971,
+"links": 3
+},
+"WIEDOFT'S CALIFORNIANS": null,
+"WILFRED GLENN": {
+"qid": "Q21281809",
+"label": "Wilfred Glenn",
+"description": "American singer",
+"born": 1881,
+"died": 1970,
+"links": 1
+},
+"WILHELM BACKHAUS": {
+"qid": "Q60256",
+"label": "Wilhelm Backhaus",
+"description": "German pianist (1884–1969)",
+"born": 1884,
+"died": 1969,
+"links": 28
+},
+"WILHELM HESCH (1860-1908)": null,
+"WILLEM WILLEKE": {
+"qid": "Q4111246",
+"label": "Willem Willeke",
+"description": "Dutch-born American cellist and conductor (1878–1950)",
+"born": 1879,
+"died": 1950,
+"links": 4
+},
+"WILLIAM DAVIDSON": null,
+"WILLIAM ROBYN": {
+"qid": "Q78645624",
+"label": "William Robyn",
+"description": "American tenor (1894-1996)",
+"born": 1894,
+"died": 1996,
+"links": 2
+},
+"WILLIAM SIMMONS": null,
+"WILLIAM THOMAS": {
+"qid": "Q8019844",
+"label": "William W. Thomas Jr.",
+"description": "United States lawyer, politician and U.S. ambassador to Sweden (1839–1927)",
+"born": 1839,
+"died": 1927,
+"links": 4
+},
+"WINGATES TEMPERANCE PRIZE BAND": null,
+"Waikiki Hawaiian Orchestra": null,
+"Waikiki Hawaiian Orchestra with Louise and Ferera": null,
+"Walter Bierdermann and Hans Von Wegern": null,
+"Walter Scanlan": {
+"qid": "Q7966330",
+"label": "Walter Van Brunt",
+"description": "American tenor singer (1892-1971)",
+"born": 1892,
+"died": 1971,
+"links": 3
+},
+"Walter Van Brunt": {
+"qid": "Q7966330",
+"label": "Walter Van Brunt",
+"description": "American tenor singer (1892-1971)",
+"born": 1892,
+"died": 1971,
+"links": 3
+},
+"Wanda Landowska": {
+"qid": "Q160257",
+"label": "Wanda Landowska",
+"description": "Polish-French harpsichordist (1879–1959)",
+"born": 1879,
+"died": 1959,
+"links": 40
+},
+"We Girls Quartet": null,
+"Westell Gordon": null,
+"Weyert A. Moor": null,
+"Wictor Grabczewski": null,
+"Wiedoeft's Californians": null,
+"Wiedoeft's Saxophone Sextette": null,
+"Wiktor Grabczewski": {
+"qid": "Q104538079",
+"label": "Wiktor Grąbczewski",
+"description": "Polish opera singer",
+"born": 1863,
+"died": 1924,
+"links": 2
+},
+"Wilfred Glenn": {
+"qid": "Q21281809",
+"label": "Wilfred Glenn",
+"description": "American singer",
+"born": 1881,
+"died": 1970,
+"links": 1
+},
+"Wilhelm Gruning": null,
+"Wilhelm Hesch": {
+"qid": "Q2581976",
+"label": "Vilém Heš",
+"description": "Czech opera singer (1860–1908)",
+"born": 1860,
+"died": 1908,
+"links": 5
+},
+"Willi Hesch": null,
+"William Pickels": null,
+"William Robyn": {
+"qid": "Q78645624",
+"label": "William Robyn",
+"description": "American tenor (1894-1996)",
+"born": 1894,
+"died": 1996,
+"links": 2
+},
+"Wladyslaw Florjanski": {
+"qid": "Q9381818",
+"label": "Władysław Floriański",
+"description": "Polish singer and director",
+"born": 1854,
+"died": 1911,
+"links": 3
+},
+"Xylo Novelty Orchestra": null,
+"YVONNE GALL": {
+"qid": "Q3574196",
+"label": "Yvonne Gall",
+"description": "French singer (1885–1972)",
+"born": 1885,
+"died": 1972,
+"links": 8
+},
+"Yerke's Metropolitan Dance Players": null,
+"Yerkes Jazarimba Orchestra": null,
+"Yerkes Metropolitan Dance Players": null,
+"Yerkes' S. S. Flotilla Orchestra": null,
+"Yerkes' S.S. Flotilla Orchestra": null,
+"Yvonne Gall": {
+"qid": "Q3574196",
+"label": "Yvonne Gall",
+"description": "French singer (1885–1972)",
+"born": 1885,
+"died": 1972,
+"links": 8
+},
+"ZOELLNER STRING QUARTETTE": null,
+"ZONOPHONE LIGHT OPERA COMPANY": null,
+"ZONOPHONE SALON ORCHESTRA": null,
+"Zelie Delussan": null,
+"Zelie de Lussan": {
+"qid": "Q8076045",
+"label": "Zélie de Lussan",
+"description": "American opera singer (1861–1949)",
+"born": 1861,
+"died": 1949,
+"links": 4
+},
+"Zon-o-phone Concert Band": null,
+"Zon-ophone Concert Band": null,
+"kgl. Kammersanger Vilhelm Herold": null,
+"kgl. Vilhelm Herold": null,
+"kgl. kammersanger Vilhelm Herold": null,
+"på dansk ved Henry Carlsen": null,
+"skuespiller Chr. Gottschalck": null,
+"von Flotow": {
+"qid": "Q155425",
+"label": "Friedrich von Flotow",
+"description": "German composer (1812–1883)",
+"born": 1812,
+"died": 1883,
+"links": 30
+}
+}
