@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "600 more records, fewer double answers",
+  "items": [
+   "The same piece no longer shows up twice in the answer list under two names. Examples: Gipsy Love and Gypsy Love, Amoureuse valse and Amoureuse waltz, Brahms's Lullaby, Cradle Song and Wiegenlied, and Rubinstein's Melody in F.",
+   "Many opera excerpts are now answered by the opera's name, with the excerpt shown as the part that plays: Rigoletto (the Quartet), Lohengrin (the Prelude), Faust (the Jewel Song), Martha, Cavalleria rusticana, Pagliacci and more.",
+   "Mendelssohn's Spring Song is now listed under Songs without Words, Op. 62 (No. 6), like the other pieces in that set.",
+   "Fixed: a record of Chopin's Nocturne in D-flat was listed as \"Nocturne in E flat\". It is now Nocturne Op. 27 No. 2.",
+   "Two sides of one record (\"Rhapsody in Blue, part 1\" and \"part 2\") now share one answer.",
+   "New records from Wikimedia Commons: Emmy Destinn's Song to the Moon from Rusalka (1915), Rachmaninoff playing Chopin's E-flat Waltz (1921), Caruso singing Rossini's La danza (1912), and Dmitry Usatov's \"Di quella pira\" from about 1890, one of the oldest opera recordings there is.",
+   "About 600 more Library of Congress records, listed from its National Jukebox during November, are in the game now."
+  ]
+ },
+ {
   "date": "2026-11-24",
   "title": "French cylinders and discs from Phonobase",
   "items": [

@@ -417,7 +417,7 @@
   "composers": [
    "Charles Gounod"
   ],
-  "title": "O merveille! ... À moi les plaisirs",
+  "title": "A moi les plaisirs",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910",
@@ -930,7 +930,7 @@
   "composers": [
    "Frédéric Chopin"
   ],
-  "title": "Mazurka in C-sharp minor, Op. 63 No. 3",
+  "title": "Mazurka in F sharp minor",
   "year": 1923,
   "yearMax": 1923,
   "date": "1923",
@@ -1298,7 +1298,7 @@
   "composers": [
    "Franz Liszt"
   ],
-  "title": "Liebestraum No. 3 in A-flat major",
+  "title": "Liebestraum no. 3",
   "year": 1923,
   "yearMax": 1924,
   "date": "1923",
@@ -1476,7 +1476,7 @@
   "composers": [
    "Sergei Rachmaninoff"
   ],
-  "title": "Prelude in C-sharp minor, Op. 3 No. 2",
+  "title": "Prelude in C sharp minor",
   "year": 1919,
   "yearMax": 1920,
   "date": "1919",
@@ -1673,5 +1673,121 @@
   ],
   "genreHint": "Opera & stage",
   "artSong": false
+ },
+ {
+  "id": "wmc-e6404d4a8d",
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Emmy_Destinn_-_Antonin_Dvorak_-_Rusalka_-_Song_to_the_Moon_%28restored%29.ogg/Emmy_Destinn_-_Antonin_Dvorak_-_Rusalka_-_Song_to_the_Moon_%28restored%29.ogg.mp3",
+  "performers": [
+   [
+    "Emmy Destinn",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Antonín Dvořák"
+  ],
+  "title": "Song to the Moon",
+  "year": 1915,
+  "yearMax": 1915,
+  "date": "1915",
+  "place": "",
+  "label": "Victor",
+  "catalog": "",
+  "format": "Victor recording",
+  "source": "https://commons.wikimedia.org/wiki/File:Emmy_Destinn_-_Antonin_Dvorak_-_Rusalka_-_Song_to_the_Moon_(restored).ogg",
+  "license": "Public domain",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false
+ },
+ {
+  "id": "wmc-046f669d22",
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Rachmaninoff_-_Chopin_Waltz_E_flat_major_-_Steinway_grand_piano.ogg/Rachmaninoff_-_Chopin_Waltz_E_flat_major_-_Steinway_grand_piano.ogg.mp3",
+  "performers": [
+   [
+    "Sergei Rachmaninoff",
+    "piano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "title": "Waltz in E-flat major, Op. 18",
+  "year": 1921,
+  "yearMax": 1921,
+  "date": "1921",
+  "place": "",
+  "label": "Victor",
+  "catalog": "",
+  "format": "Victor recording",
+  "source": "https://commons.wikimedia.org/wiki/File:Rachmaninoff_-_Chopin_Waltz_E_flat_major_-_Steinway_grand_piano.ogg",
+  "license": "Public domain",
+  "genres": [
+   "Classical music"
+  ],
+  "genreHint": "Piano music",
+  "artSong": false
+ },
+ {
+  "id": "wmc-2788dda562",
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/D._Ousatoff._Trovatore._Di_quella_pira_1890-1891_Cylinder_Bettini.ogg/D._Ousatoff._Trovatore._Di_quella_pira_1890-1891_Cylinder_Bettini.ogg.mp3",
+  "performers": [
+   [
+    "Dmitry Usatov",
+    "tenor"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "title": "Di quella pira",
+  "year": 1890,
+  "yearMax": 1891,
+  "date": "1890",
+  "place": "",
+  "label": "Bettini",
+  "catalog": "",
+  "format": "Bettini recording",
+  "source": "https://commons.wikimedia.org/wiki/File:D._Ousatoff._Trovatore._Di_quella_pira_1890-1891_Cylinder_Bettini.ogg",
+  "license": "Public domain",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false
+ },
+ {
+  "id": "wmc-3b9aba896b",
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/Caruso-Rossini-LaDanza.ogg/Caruso-Rossini-LaDanza.ogg.mp3",
+  "performers": [
+   [
+    "Enrico Caruso",
+    "tenor"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Gioachino Rossini"
+  ],
+  "title": "La danza",
+  "year": 1912,
+  "yearMax": 1912,
+  "date": "1912",
+  "place": "",
+  "label": "Victor",
+  "catalog": "",
+  "format": "Victor recording",
+  "source": "https://commons.wikimedia.org/wiki/File:Caruso-Rossini-LaDanza.ogg",
+  "license": "Public domain",
+  "genres": [
+   "Classical music"
+  ],
+  "genreHint": "Songs",
+  "artSong": true
  }
 ]
