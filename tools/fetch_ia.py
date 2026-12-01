@@ -9,6 +9,9 @@ opera or classical), in sources/ia-78s.json: id, title, performers, writers, dat
 Step 2 (default after step 1, and on every run until done): opens each kept item once to find its playable MP3 (the
 Archive's restored copy when there is one) and its length, in sources/ia-media.json. Resumable: it stops after
 --minutes and carries on next run.
+Step 3 (every run, quick once done): looks up each performer's birth and death years on Wikidata (CC0), in
+sources/ia-people.json, so tools/select_ia.py can drop a side whose date can't be right (the Archive sometimes gives the
+year of a later pressing: a Tamagno record "from 1923", 18 years after he died).
 """
 import json, re, sys, time, urllib.parse, urllib.request, html
 sys.path.insert(0, "tools")
@@ -126,6 +129,39 @@ def find_media(minutes):
     json.dump(media, open("sources/ia-media.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(sum(1 for v in media.values() if v.get("file")), "with an MP3;", len([t for t in todo if t not in media]), "left for the next run", flush=True)
 
+def find_people():
+    items = load("sources/ia-78s.json", [])
+    people = load("sources/ia-people.json", {})
+    names = sorted({p.strip() for it in items for p in it["performers"] if p.strip()} - set(people))
+    names = [n for n in names if 3 < len(n) < 60 and '"' not in n and "\\" not in n]
+    print(len(names), "performers to look up on Wikidata", flush=True)
+    MUSIC = re.compile(r"(?i)sing|soprano|tenor|baritone|bass|contralto|mezzo|castrato|opera|violin|cell|pian|conduct|music|organ|flaut|flute|harp|compos|kapellmeister")
+    for i in range(0, len(names), 40):
+        batch = names[i:i + 40]
+        vals = " ".join('"%s"@en "%s"@de "%s"@fr "%s"@it' % (n, n, n, n) for n in batch)
+        q = ('SELECT ?name ?p ?b ?d ?occLabel ?links WHERE { VALUES ?name { %s } ?p rdfs:label ?name; wdt:P31 wd:Q5. '
+             'OPTIONAL { ?p wdt:P569 ?b } OPTIONAL { ?p wdt:P570 ?d } OPTIONAL { ?p wdt:P106 ?occ } OPTIONAL { ?p wikibase:sitelinks ?links } '
+             'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }') % vals
+        d = get("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q, "format": "json"}), tries=3)
+        if d is None: continue
+        found = {}
+        for b in d.get("results", {}).get("bindings", []):
+            n = b["name"]["value"]; qid = b["p"]["value"].rsplit("/", 1)[-1]
+            e = found.setdefault(n, {}).setdefault(qid, {"qid": qid, "born": None, "died": None, "music": False, "links": 0})
+            if "b" in b: e["born"] = int(b["b"]["value"][:4]) if re.match(r"\d{4}", b["b"]["value"]) else e["born"]
+            if "d" in b: e["died"] = int(b["d"]["value"][:4]) if re.match(r"\d{4}", b["d"]["value"]) else e["died"]
+            if MUSIC.search(b.get("occLabel", {}).get("value", "")): e["music"] = True
+            if "links" in b: e["links"] = int(b["links"]["value"])
+        for n in batch:
+            cands = [e for e in found.get(n, {}).values() if e["music"]]
+            # one musician by that name, or one far better known than the others: otherwise we can't tell who it is
+            cands.sort(key=lambda e: -e["links"])
+            people[n] = cands[0] if cands and (len(cands) == 1 or cands[0]["links"] >= 3 * max(1, cands[1]["links"])) else None
+        time.sleep(1.5)
+    json.dump(people, open("sources/ia-people.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(sum(1 for v in people.values() if v), "performers found on Wikidata of", len(people), flush=True)
+
 if "--list" in sys.argv: list_items()
+find_people()
 minutes = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--minutes=")), 100)
 find_media(minutes)
