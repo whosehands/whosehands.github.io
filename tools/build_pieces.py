@@ -55,6 +55,7 @@ def key_for(comp, s, surname):
     return f"{fold(surname)}|t|" + " ".join(sorted(title_words(s, surname)))
 
 ABBR = re.compile(r"(?:^|[\s,(])(no|nr|op|vol|st|ser|posth|ed|bwv|hob|[a-z])$", re.I)
+GENERIC = {"serenade", "prelude", "overture", "dream", "aria", "song", "intermezzo", "waltz", "march", "romance", "night", "love", "spring", "prayer", "hymn", "barcarolle"}
 INSTR = {"violin", "cello", "violoncello", "flute", "horn", "clarinet", "oboe", "organ", "harp", "guitar", "voice", "choir", "orchestra", "string", "strings", "trio", "quartet", "quintet"}
 def split_movement(uniform):
     """'Sonatas, no. 2, op. 35, B♭ minor. Grave, Doppio movimento' -> (base, movement)."""
@@ -203,6 +204,24 @@ for r in cat["recordings"]:
             k, name = best[1], best[2]
             dn = re.search(r"(?:,\s*|\bNo\.?\s*|\bNr\.?\s*)(\d+)\s*$", base)
             if dn and not re.search(r"\d", name.split(" – ", 1)[1]) and not mov: mov = "No. " + dn.group(1)
+    if not name and r.get("kind") == "record":
+        # a record whose title names one of the composer's operas ("Rigoletto quartet", "Lohengrin : Prelude",
+        # "Serenade from Faust"): the opera is the answer, the rest is the part that plays
+        tw = title_words(base, sn); best = None
+        for ok, on in options.items():
+            if not ok.startswith(fold(sn) + "|t|") or not re.search(r"opera|operetta|ballet|stage|dramatico|singspiel|zarzuela", kind_of_key.get(ok, "")): continue
+            ow = {w for w in title_words(plain_of.get(ok, on.split(" – ", 1)[1]), sn) if len(w) >= 3 and not w.isdigit()}
+            if not ow or len(ow) >= len(tw) or ow <= GENERIC: continue
+            if ow <= tw and (best is None or len(ow) > best[0]): best = (len(ow), ok)
+        if best: k, name, mov = best[1], options[best[1]], mov or base
+    if not name and r.get("kind") == "record":
+        m = re.match(r"^(.*?)[,:;]?\s+part\s*(\d+)$", base, re.I)   # "Rhapsody in blue, part 2": one side of a two-sided record
+        if m:
+            k2 = key_for(r["composer"], m.group(1), sn); k2 = alias.get(k2, k2)
+            if k2 in options: k, name, mov = k2, options[k2], "Part " + m.group(2)
+            elif title_words(m.group(1), sn):
+                k, name, mov = k2, f"{sn} – {m.group(1)}", "Part " + m.group(2)
+                options.setdefault(k, name); unmatched.append(name); r["_unmatched"] = True
     if not name:
         name = f"{sn} – {base if 'work' in r else pretty_uniform(base)}"
         options.setdefault(k, name); unmatched.append(name); r["_unmatched"] = True

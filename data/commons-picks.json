@@ -1167,5 +1167,103 @@
   "yearMax": 1912,
   "label": "Gramophone",
   "genre": "Opera & stage"
+ },
+ {
+  "file": "File:Enrico Caruso - Nellie Melba - La bohème - O soave fanciulla (restored).ogg",
+  "performers": [
+   [
+    "Enrico Caruso",
+    "tenor"
+   ],
+   [
+    "Nellie Melba",
+    "soprano"
+   ]
+  ],
+  "composer": "Giacomo Puccini",
+  "title": "La bohème: O soave fanciulla",
+  "yearMin": 1907,
+  "yearMax": 1907,
+  "label": "Victor",
+  "genre": "Opera & stage"
+ },
+ {
+  "file": "File:Enrico Caruso - Geraldine Farrar - Jules Massenet - Manon - On L'appelle Manon.ogg",
+  "performers": [
+   [
+    "Enrico Caruso",
+    "tenor"
+   ],
+   [
+    "Geraldine Farrar",
+    "soprano"
+   ]
+  ],
+  "composer": "Jules Massenet",
+  "title": "Manon: On l'appelle Manon",
+  "yearMin": 1912,
+  "yearMax": 1912,
+  "label": "Victor",
+  "genre": "Opera & stage"
+ },
+ {
+  "file": "File:Emmy Destinn - Antonin Dvorak - Rusalka - Song to the Moon (restored).ogg",
+  "performers": [
+   [
+    "Emmy Destinn",
+    "soprano"
+   ]
+  ],
+  "composer": "Antonín Dvořák",
+  "title": "Rusalka: Song to the Moon",
+  "yearMin": 1915,
+  "yearMax": 1915,
+  "label": "Victor",
+  "genre": "Opera & stage"
+ },
+ {
+  "file": "File:Rachmaninoff - Chopin Waltz E flat major - Steinway grand piano.ogg",
+  "performers": [
+   [
+    "Sergei Rachmaninoff",
+    "piano"
+   ]
+  ],
+  "composer": "Frédéric Chopin",
+  "title": "Waltz in E-flat major, Op. 18",
+  "yearMin": 1921,
+  "yearMax": 1921,
+  "label": "Victor",
+  "genre": "Piano music"
+ },
+ {
+  "file": "File:D. Ousatoff. Trovatore. Di quella pira 1890-1891 Cylinder Bettini.ogg",
+  "performers": [
+   [
+    "Dmitry Usatov",
+    "tenor"
+   ]
+  ],
+  "composer": "Giuseppe Verdi",
+  "title": "Il trovatore: Di quella pira",
+  "yearMin": 1890,
+  "yearMax": 1891,
+  "label": "Bettini",
+  "genre": "Opera & stage"
+ },
+ {
+  "file": "File:Caruso-Rossini-LaDanza.ogg",
+  "performers": [
+   [
+    "Enrico Caruso",
+    "tenor"
+   ]
+  ],
+  "composer": "Gioachino Rossini",
+  "title": "La danza",
+  "yearMin": 1912,
+  "yearMax": 1912,
+  "label": "Victor",
+  "genre": "Art songs"
  }
 ]
