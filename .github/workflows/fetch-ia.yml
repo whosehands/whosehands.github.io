@@ -1,0 +1,35 @@
+name: Fetch Internet Archive 78s
+# Monthly: list the early classical 78s the Internet Archive digitized (tools/fetch_ia.py --list).
+# Every few hours: open each listed item once to find its MP3, picking up where the last run stopped; once every item
+# has been opened it finishes in seconds. The monthly rebuild adds the new recordings to the game.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 3 24 * *"
+    - cron: "41 */6 * * *"
+  push:
+    branches: [main]
+    paths: [tools/fetch_ia.py, .github/workflows/fetch-ia.yml]
+permissions:
+  contents: write
+concurrency:
+  group: fetch-ia
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: List (monthly, or when there's no list yet) and find MP3s
+        run: |
+          if [ "${{ github.event.schedule }}" = "41 3 24 * *" ] || [ ! -s sources/ia-78s.json ]; then python3 tools/fetch_ia.py --list --minutes=90; else python3 tools/fetch_ia.py --minutes=100; fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "whose-hands-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add sources/ia-78s.json sources/ia-media.json 2>/dev/null || true
+          git commit -m "Internet Archive 78s: listing and MP3s" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push origin HEAD:main
