@@ -7,6 +7,8 @@ try: sel += json.load(open("sources/commons-selected.json", encoding="utf-8"))  
 except FileNotFoundError: pass
 try: sel += json.load(open("sources/europeana-selected.json", encoding="utf-8"))  # Europeana recordings (tools/select_europeana.py)
 except FileNotFoundError: pass
+try: sel += json.load(open("sources/ia-selected.json", encoding="utf-8"))  # Internet Archive 78s (tools/select_ia.py)
+except FileNotFoundError: pass
 cat["recordings"] = [r for r in cat["recordings"] if r.get("kind") != "record"]
 try: wd = json.load(open("sources/wikidata-works.json", encoding="utf-8"))
 except FileNotFoundError: wd = {}

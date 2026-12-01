@@ -1,6 +1,6 @@
 /* Whose Hands — a daily guessing game for historic recordings.
    Rolls: Stanford University Piano Roll Archive (CC BY-NC-SA 4.0).
-   Records: Library of Congress National Jukebox (public domain in the US), Wikimedia Commons (public domain), Europeana (Phonobase CC BY-NC-ND 4.0; National Library of Finland public domain).
+   Records: Library of Congress National Jukebox (public domain in the US), Wikimedia Commons (public domain), Europeana (Phonobase CC BY-NC-ND 4.0; National Library of Finland public domain), Internet Archive Great 78 Project (public domain in the US).
    Piano sound: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). MIDI parsing: @tonejs/midi (MIT). MP3 encoding: LAME via lamejs (LGPL). */
 (function () {
   "use strict";
@@ -646,7 +646,7 @@
     const opt = (v, l, sel) => `<option value="${esc(v)}" ${sel ? "selected" : ""}>${esc(l)}</option>`;
     app.innerHTML = `<header><h1>Whose <em>Hands</em></h1><span class="meta">Library</span></header>
     ${tabsHTML("library")}
-    <p class="how">Every recording in the game. Search by composer, performer, piece or year, and download any of them. Rolls are made into audio in your browser on the game's piano; records come from the Library of Congress, Wikimedia Commons and Europeana.</p>
+    <p class="how">Every recording in the game. Search by composer, performer, piece or year, and download any of them. Rolls are made into audio in your browser on the game's piano; records come from the Library of Congress, Wikimedia Commons, Europeana and the Internet Archive.</p>
     <section class="panel lib">
       <input type="search" id="lib-q" placeholder="Search: Chopin, Caruso, Op. 28, 1912…" value="${esc(LIB.q)}" aria-label="Search recordings">
       <div class="lib-filters">
@@ -659,7 +659,7 @@
       <ul class="lib-list" id="lib-list"></ul>
       <button class="btn" id="lib-more">Show more</button>
     </section>
-    <footer><span>Rolls: Stanford University Piano Roll Archive (CC BY-NC-SA 4.0). Records: Library of Congress National Jukebox and Wikimedia Commons (public domain); Europeana (Phonobase, CC BY-NC-ND 4.0; National Library of Finland, public domain). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0).</span><span><a href="#changelog">What's new</a></span></footer>`;
+    <footer><span>Rolls: Stanford University Piano Roll Archive (CC BY-NC-SA 4.0). Records: Library of Congress National Jukebox and Wikimedia Commons (public domain); Europeana (Phonobase, CC BY-NC-ND 4.0; National Library of Finland, public domain); Internet Archive Great 78 Project (public domain in the US). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0).</span><span><a href="#changelog">What's new</a></span></footer>`;
     const q = document.getElementById("lib-q");
     let t = 0;
     q.oninput = () => { clearTimeout(t); t = setTimeout(() => { LIB.q = q.value; LIB.shown = 50; libList(); }, 150); };
@@ -729,7 +729,7 @@
     ${S.done ? resultHTML() : ""}
 
     <footer>
-      <span>${daily ? "A new recording every day at midnight." : "Practice puzzles are random and don't count toward your daily stats."} Rolls from the <a href="https://supra.stanford.edu" target="_blank" rel="noopener">Stanford University Piano Roll Archive</a> (CC BY-NC-SA 4.0). Records from the <a href="https://www.loc.gov/collections/national-jukebox/" target="_blank" rel="noopener">Library of Congress National Jukebox</a> and <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (public domain), and <a href="https://www.europeana.eu" target="_blank" rel="noopener">Europeana</a>: <a href="https://www.phonobase.org" target="_blank" rel="noopener">Phonobase</a> (CC BY-NC-ND 4.0) and the National Library of Finland (public domain). Piano sound: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0).</span>
+      <span>${daily ? "A new recording every day at midnight." : "Practice puzzles are random and don't count toward your daily stats."} Rolls from the <a href="https://supra.stanford.edu" target="_blank" rel="noopener">Stanford University Piano Roll Archive</a> (CC BY-NC-SA 4.0). Records from the <a href="https://www.loc.gov/collections/national-jukebox/" target="_blank" rel="noopener">Library of Congress National Jukebox</a> and <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (public domain), and <a href="https://www.europeana.eu" target="_blank" rel="noopener">Europeana</a>: <a href="https://www.phonobase.org" target="_blank" rel="noopener">Phonobase</a> (CC BY-NC-ND 4.0) and the National Library of Finland (public domain), and the <a href="https://archive.org/details/georgeblood" target="_blank" rel="noopener">Internet Archive's Great 78 Project</a> (public domain in the US). Piano sound: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0).</span>
       <span><a href="#changelog">What's new</a> · Something wrong with an answer? <a href="https://github.com/${REPO}/issues/new?title=${encodeURIComponent("Problem with " + (daily ? "No. " + (DAY + 1) : "a practice puzzle"))}&body=${encodeURIComponent("Recording id: " + P.id + "\nWhat's wrong:\n")}" target="_blank" rel="noopener">Report it</a>.</span>
     </footer>
 `;
