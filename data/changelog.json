@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "A much better piano",
+  "items": [
+   "The piano for the rolls was rebuilt from the original 24-bit recordings: 13 loudness layers instead of 7, much higher audio quality, and each note's full natural decay.",
+   "Chords are tighter: every note now starts at the same instant, instead of up to 40 thousandths of a second apart. Tuning is more accurate, and loudness and left-right balance no longer jump from one note to the next.",
+   "More realistic pedalling: the other strings ring along while the pedal is down, and quick pedal changes no longer cut the bass notes dead.",
+   "Clips start sooner, because the page loads only the notes it needs.",
+   "Downloads are now 320 kbps MP3 or 24-bit WAV."
+  ]
+ },
+ {
   "date": "2026-12-01",
   "title": "2,250 records from the Internet Archive",
   "items": [

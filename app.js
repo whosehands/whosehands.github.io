@@ -69,14 +69,14 @@
   const allNames = () => S.nameAt.every(Boolean);
 
   /* ---------- audio ---------- */
-  // Clips are scheduled on the audio clock up front, so they stop on time even when the tab is in the background.
+  // A roll clip is rendered in full before it plays, so it stops on time even when the tab is in the background.
   const Player = {
-    forId: null, song: null, notes: null, el: null, start: 0, ctx: null, fx: null, sources: [], samplesLoading: null, loading: null, playing: false, raf: 0,
-    reset() { this.stop(); this.forId = null; this.song = null; this.notes = null; this.loading = null; if (this.el) { this.el.src = ""; this.el = null; } this.start = 0; },
-    audio() { if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)(); return this.ctx; },
-    loadSamples() {                            // the middle velocity layer is enough to start; the others keep loading
-      if (!this.samplesLoading) { const ctx = this.audio(); this.samplesLoading = Piano.loadLayer(ctx, 9); this.samplesLoading.then(() => Piano.loadAll(ctx)).catch(() => {}); }
-      return this.samplesLoading;
+    forId: null, song: null, notes: null, el: null, start: 0, ctx: null, fx: null, sources: [], loading: null, playing: false, raf: 0,
+    reset() { this.stop(); this.forId = null; this.song = null; this.notes = null; this.loading = null; if (this.el) { this.el.src = ""; this.el = null; } this.start = 0; Piano.release(); },
+    audio() { if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: "playback" }); return this.ctx; },
+    async preload(after = 0) {                 // render the next clips ahead of time; each needs only the notes in it
+      const song = this.song; if (!song) return;
+      for (const s of SNIPS.filter(x => x > after).slice(0, after ? 1 : 2)) { if (this.song !== song) return; await Piano.clip(this.audio(), song, this.start, s); }
     },
     load() {                                   // prepare the current recording and pick the segment
       if (this.forId === P.id && this.loading) return this.loading;
@@ -96,6 +96,7 @@
       const target = first + S.frac * (latest - first);
       const onset = notes.find(n => n.time >= target - 0.01);       // start on a real note
       this.start = onset ? onset.time : first;
+      this.preload().catch(() => {});
     },
     async loadRecord() {
       const a = new window.Audio(); a.preload = "auto"; a.src = P.audio; this.el = a;
@@ -120,10 +121,11 @@
         const loop = () => { if (!this.playing) return; onTick && onTick(Math.min(a.currentTime - this.start, secs)); this.raf = requestAnimationFrame(loop); };
         return loop();
       }
-      await Promise.all([resumed, this.loadSamples()]);
-      const ctx = this.ctx, t0 = this.start, at = ctx.currentTime + 0.08;
-      this.fx = Piano.chain(ctx, ctx.destination);
-      this.sources = Piano.schedule(ctx, this.fx.input, this.song, { from: t0, to: t0 + secs, at, cut: t0 + secs + 0.6 });
+      const [, buf] = await Promise.all([resumed, Piano.clip(this.audio(), this.song, this.start, secs)]);
+      const ctx = this.ctx, at = ctx.currentTime + 0.03, src = ctx.createBufferSource(), master = ctx.createGain();
+      src.buffer = buf; src.connect(master); master.connect(ctx.destination); src.start(at);
+      this.fx = { master }; this.sources = [src];
+      this.preload(secs).catch(() => {});
       this.playing = true;
       this.poll = setTimeout(() => this.stop(onEnd), (secs + 1.6) * 1000);   // only tidies up: the notes already end on time
       const loop = () => { if (!this.playing) return; onTick && onTick(Math.max(0, Math.min(ctx.currentTime - at, secs))); this.raf = requestAnimationFrame(loop); };
@@ -147,15 +149,12 @@
   const srcName = r => r.sourceName ? r.sourceName.replace(/\s*\(.*\)$/, "") : (/wikimedia\.org/.test(r.source || "") ? "Wikimedia Commons" : "Library of Congress");
   /* ---------- downloads ---------- */
   const fileBase = (r = P) => `${r.performers.join(", ")} – ${r.piece.split(" – ").slice(1).join(" – ") || r.piece} (${r.yearMin})`.replace(/[\\/:*?"<>|]+/g, "").slice(0, 150);
-  let lameLoading = null;
-  const loadLame = () => (lameLoading = lameLoading || new Promise((res, rej) => { const s = document.createElement("script"); s.src = "vendor/lame-1.2.1.min.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); }));
   async function downloadRoll(rec, fmt, btn) {     // renders the whole roll in the browser, on the game's piano
     const label = btn.textContent; btn.disabled = true;
     try {
-      const ctx = Player.audio();
       btn.textContent = "Loading the piano…";
       const songP = fetch(rec.midi).then(r => r.arrayBuffer()).then(b => Piano.prepare(new Midi(b)));
-      const [song] = await Promise.all([songP, Piano.loadAll(ctx), fmt === "mp3" ? loadLame() : null]);
+      const [song] = await Promise.all([songP, Piano.ready()]);
       const blob = await (fmt === "wav" ? Piano.renderWav : Piano.renderMp3)(song, p => (btn.textContent = `Rendering ${Math.round(p * 100)}%`));
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = fileBase(rec) + "." + fmt;
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
@@ -276,7 +275,6 @@
     }
     render();
     Player.load().then(() => { const c = document.getElementById("roll"); if (c) draw(c, 0); }).catch(() => {});
-    if (P.kind !== "record") Player.loadSamples().catch(() => {});
   }
   function recordStats() {
     const key = MODE === "daily" ? "wh2-stats" : "wh3-practice-stats";
@@ -745,7 +743,7 @@
       let acc = 0; bars.forEach((b, i) => { const len = SNIPS[i] - (i ? SNIPS[i - 1] : 0); b.style.width = Math.max(0, Math.min(1, (el - acc) / len)) * 100 + "%"; acc += len; });
     };
     document.getElementById("play").onclick = async () => {
-      status.textContent = Player.forId === P.id && (Player.notes || Player.el) && (P.kind === "record" || Piano.layerReady(9)) ? "PLAYING" : "LOADING…";
+      status.textContent = Player.forId === P.id && (Player.notes || Player.el) && (P.kind === "record" || Piano.clipReady(Player.ctx, Player.song, Player.start, secs)) ? "PLAYING" : "LOADING…";
       try { await Player.play(secs, tick, () => { status.textContent = ""; }); status.textContent = "PLAYING"; }
       catch (e) { status.textContent = "COULDN'T LOAD AUDIO"; console.error(e); }
     };
@@ -856,7 +854,7 @@
       </dl>
       <div class="dl"><span class="label">Download the whole recording</span><div class="controls">${P.kind === "record"
         ? `<a class="btn small" href="${esc(P.audio)}" target="_blank" rel="noopener" download>Audio (MP3)</a><a class="btn small" href="${esc(P.source)}" target="_blank" rel="noopener">${srcName(P)} page</a>`
-        : `<button class="btn small" data-dl="mp3">Audio (MP3)</button><button class="btn small" data-dl="wav">Audio (WAV, lossless)</button><a class="btn small" href="${esc(P.midi)}" download="${esc(fileBase())}.mid">Roll (MIDI)</a>`}</div>
+        : `<button class="btn small" data-dl="mp3">Audio (MP3)</button><button class="btn small" data-dl="wav">Audio (WAV, 24-bit)</button><a class="btn small" href="${esc(P.midi)}" download="${esc(fileBase())}.mid">Roll (MIDI)</a>`}</div>
         ${P.kind === "record" ? "" : `<span class="pts">The audio is made in your browser from the roll, on the same piano as the game. It takes a little while for long pieces.</span>`}</div>
       <div class="controls"><button class="btn" id="full">▶ Keep listening (60s)</button>${daily ? "" : `<button class="btn primary" onclick="document.getElementById('newp').click()">Next puzzle</button>`}</div>
       ${daily ? `<div class="share">${esc(shareText())}</div><div class="controls"><button class="btn primary" id="copy">Copy result</button><a class="btn" href="#practice">Practice more</a></div>` : ""}
