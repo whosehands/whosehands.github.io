@@ -81945,6 +81945,250 @@
 "query": "Bellini"
 },
 {
+"id": "/2021001/_oai_www_doria_fi_10024_72338",
+"title": "Jos ei Herra huonetta rakenna",
+"titles": [
+"Jos ei Herra huonetta rakenna",
+"If not the Lord room building",
+"Jos ei Herra huonetta rakenna"
+],
+"creators": [
+"Nyberg, Mikael (säv.)",
+"Hammar, William (esitt.)",
+"Nyberg, Mikael",
+"Hammar, William"
+],
+"contributors": [
+"William Hammar (baritoni), urut."
+],
+"year": "1907",
+"rights": "http://creativecommons.org/publicdomain/mark/1.0/",
+"provider": "National Library of Finland",
+"aggregator": "National Library of Finland",
+"media": "https://www.doria.fi/bitstream/10024/72338/1/RAI-GramophoneGC-2-82541-01-1-001.mp3",
+"page": "http://urn.fi/URN:NBN:FI:RAI-GramophoneGC-2-82541-01-1-001",
+"europeana": "https://www.europeana.eu/item/2021001/_oai_www_doria_fi_10024_72338",
+"description": "Myös Gramophone 282740. Soitinnus: lauluääni, urut. Sanat: Raamattu, Psalmi 127: 1,2. Äänitetty: [19.8.1907, Berliini]. Gramophone 282740. Musical instrument: singing voice, organ. Words: Bible, Psalmi 127: 1.2. Recorded: [19.8.1907, Berlin].",
+"subjects": [
+"laulut - Suomi - 1900-1909",
+"hengelliset laulut - Suomi - 1900-1909",
+"Songs - Finland - 1900-1909",
+"Spiritual Songs - Finland - 1900-1909"
+],
+"language": [
+"fi"
+],
+"query": "Berlin"
+},
+{
+"id": "/2059222/data_sounds_http___www_phonobase_org_6200_html",
+"title": "Dans mon pays",
+"titles": [
+"Dans mon pays",
+"In my country",
+"Dans mon pays"
+],
+"creators": [
+"Berlin, Irving (1888-1989)",
+"http://data.europeana.eu/agent/148318",
+"Berlin, Irving (1888-1989)",
+"Snyder",
+"Snyder"
+],
+"contributors": [
+"Fragson, Harry"
+],
+"year": "1913",
+"rights": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"provider": "Rhône-Alpes Laboratory for Historical Research",
+"aggregator": "Europeana Sounds",
+"media": "http://www.phonobase.org/audio/AC-2010/2010-02_2666.mp3",
+"page": "http://www.phonobase.org/6200.html",
+"europeana": "https://www.europeana.eu/item/2059222/data_sounds_http___www_phonobase_org_6200_html",
+"description": "Blue label Etiquette bleue",
+"subjects": [
+"Popular music",
+"http://data.europeana.eu/concept/soundgenres/Music"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
+"id": "/2059222/data_sounds_http___www_phonobase_org_6201_html",
+"title": "Dans mon pays",
+"titles": [
+"Dans mon pays",
+"Dans mon pays",
+"In my country"
+],
+"creators": [
+"Berlin, Irving (1888-1989)",
+"Snyder",
+"http://data.europeana.eu/agent/148318",
+"Berlin, Irving (1888-1989)",
+"Snyder"
+],
+"contributors": [
+"Fragson, Harry"
+],
+"year": "1913",
+"rights": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"provider": "Rhône-Alpes Laboratory for Historical Research",
+"aggregator": "Europeana Sounds",
+"media": "http://www.phonobase.org/audio/AC-2010/2010-02_2058.mp3",
+"page": "http://www.phonobase.org/6201.html",
+"europeana": "https://www.europeana.eu/item/2059222/data_sounds_http___www_phonobase_org_6201_html",
+"description": "Etiquette noire 1",
+"subjects": [
+"Popular music",
+"http://data.europeana.eu/concept/soundgenres/Music"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
+"id": "/2059222/data_sounds_http___www_phonobase_org_6203_html",
+"title": "Dans mon pays",
+"titles": [
+"Dans mon pays",
+"In my country",
+"Dans mon pays"
+],
+"creators": [
+"Berlin, Irving (1888-1989)",
+"http://data.europeana.eu/agent/148318",
+"Berlin, Irving (1888-1989)",
+"Snyder",
+"Snyder"
+],
+"contributors": [
+"Fragson, Harry"
+],
+"year": "1913",
+"rights": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"provider": "Rhône-Alpes Laboratory for Historical Research",
+"aggregator": "Europeana Sounds",
+"media": "http://www.phonobase.org/audio/AC-2010/2010-02_2058.mp3",
+"page": "http://www.phonobase.org/6203.html",
+"europeana": "https://www.europeana.eu/item/2059222/data_sounds_http___www_phonobase_org_6203_html",
+"description": "Etiquette noire 2",
+"subjects": [
+"Popular music",
+"http://data.europeana.eu/concept/soundgenres/Music"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
+"id": "/2059222/data_sounds_http___www_phonobase_org_6205_html",
+"title": "Dans mon pays",
+"titles": [
+"Dans mon pays",
+"In my country",
+"Dans mon pays"
+],
+"creators": [
+"Berlin, Irving (1888-1989)",
+"http://data.europeana.eu/agent/148318",
+"Berlin, Irving (1888-1989)",
+"Snyder",
+"Snyder"
+],
+"contributors": [
+"Fragson, Harry"
+],
+"year": "1913",
+"rights": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+"provider": "Rhône-Alpes Laboratory for Historical Research",
+"aggregator": "Europeana Sounds",
+"media": "http://www.phonobase.org/audio/AC-2010/2010-02_2058.mp3",
+"page": "http://www.phonobase.org/6205.html",
+"europeana": "https://www.europeana.eu/item/2059222/data_sounds_http___www_phonobase_org_6205_html",
+"description": "Etiquette noire 3",
+"subjects": [
+"Popular music",
+"http://data.europeana.eu/concept/soundgenres/Music"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
+"id": "/9200516/ark__12148_bpt6k128815k",
+"title": "Schottische Sage / Oskar von Chelius, comp. ; Paul Knüpfer, B ; mit Orch.",
+"titles": [
+"Schottische Sage / Oskar von Chelius, comp. ; Paul Knüpfer, B ; mit Orch.",
+"Schottische Sage / Oskar von Chelius, comp. ; Paul Knüpfer, B ; mit Orch."
+],
+"creators": [
+"Chelius, Oskar von (1859-1923). Compositeur",
+"Knüpfer, Paul (1866-1920). Basse (voix)",
+"Chelius, Oskar von (1859-1923). Compositeur",
+"Knüpfer, Paul (1866-1920). Basse (voix)",
+"Chelius, Oskar von (1859-1923). Composer",
+"Knüpfer, Paul (1866-1920). Low (voice)"
+],
+"contributors": [],
+"year": "1913",
+"rights": "http://rightsstatements.org/vocab/NoC-OKLR/1.0/",
+"provider": "National Library of France",
+"aggregator": "National Library of France",
+"media": "",
+"page": "http://gallica.bnf.fr/ark:/12148/bpt6k128815k",
+"europeana": "https://www.europeana.eu/item/9200516/ark__12148_bpt6k128815k",
+"description": "Titre uniforme : [Schottische Sage] Titre uniforme : [Schottische Sage]",
+"subjects": [
+"musique vocale soliste",
+"soloist vocal music",
+"musique vocale soliste"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
+"id": "/9200516/ark__12148_bpt6k128804v",
+"title": "Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B",
+"titles": [
+"Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B",
+"Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B"
+],
+"creators": [
+"Loewe, Carl (1796-1869). Compositeur",
+"Knüpfer, Paul (1866-1920). Basse (voix)",
+"Loewe, Carl (1796-1869). Compositeur",
+"Knüpfer, Paul (1866-1920). Basse (voix)",
+"Loewe, Carl (1796-1869). Composer",
+"Knüpfer, Paul (1866-1920). Low (voice)"
+],
+"contributors": [],
+"year": "1913",
+"rights": "http://rightsstatements.org/vocab/NoC-OKLR/1.0/",
+"provider": "National Library of France",
+"aggregator": "National Library of France",
+"media": "",
+"page": "http://gallica.bnf.fr/ark:/12148/bpt6k128804v",
+"europeana": "https://www.europeana.eu/item/9200516/ark__12148_bpt6k128804v",
+"description": "Titre uniforme : [Prinz Eugen, der edle Ritter. Op. 92] Diffusé grâce à la générosité d'un donateur anonyme Diffusé grâce à la générosité d'un donateur anonyme Uniform title: [Prinz Eugen, der edle Ritter. Op. 92] Broadcasted thanks to the generosity of an anonymous donor Titre uniforme : [Prinz Eugen, der edle Ritter. Op. 92] Diffusé grâce à la générosité d'un donateur anonyme",
+"subjects": [
+"musique vocale soliste",
+"soloist vocal music",
+"musique vocale soliste"
+],
+"language": [
+"fr"
+],
+"query": "Berlin"
+},
+{
 "id": "/2059222/data_sounds_http___www_phonobase_org_10830_html",
 "title": "Carmen ; couplets du toréador",
 "titles": [
@@ -85224,40 +85468,6 @@
 "fr"
 ],
 "query": "Lincke"
-},
-{
-"id": "/9200516/ark__12148_bpt6k128804v",
-"title": "Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B",
-"titles": [
-"Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B",
-"Prinz Eugen, der edle Ritter : Ballad / Carl Löwe, comp. ; Paul Knüpfer, B"
-],
-"creators": [
-"Loewe, Carl (1796-1869). Compositeur",
-"Knüpfer, Paul (1866-1920). Basse (voix)",
-"Loewe, Carl (1796-1869). Compositeur",
-"Knüpfer, Paul (1866-1920). Basse (voix)",
-"Loewe, Carl (1796-1869). Composer",
-"Knüpfer, Paul (1866-1920). Low (voice)"
-],
-"contributors": [],
-"year": "1913",
-"rights": "http://rightsstatements.org/vocab/NoC-OKLR/1.0/",
-"provider": "National Library of France",
-"aggregator": "National Library of France",
-"media": "",
-"page": "http://gallica.bnf.fr/ark:/12148/bpt6k128804v",
-"europeana": "https://www.europeana.eu/item/9200516/ark__12148_bpt6k128804v",
-"description": "Titre uniforme : [Prinz Eugen, der edle Ritter. Op. 92] Diffusé grâce à la générosité d'un donateur anonyme Diffusé grâce à la générosité d'un donateur anonyme Uniform title: [Prinz Eugen, der edle Ritter. Op. 92] Broadcasted thanks to the generosity of an anonymous donor Titre uniforme : [Prinz Eugen, der edle Ritter. Op. 92] Diffusé grâce à la générosité d'un donateur anonyme",
-"subjects": [
-"musique vocale soliste",
-"soloist vocal music",
-"musique vocale soliste"
-],
-"language": [
-"fr"
-],
-"query": "Loewe"
 },
 {
 "id": "/9200516/ark__12148_bpt6k127567v",
