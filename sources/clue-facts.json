@@ -32286,5 +32286,5651 @@
 ],
 "_description": "opéra comique by François-Adrien Boieldieu",
 "_enwiki": "La dame blanche"
+},
+"Q1046495": {
+"_label": "Alceste",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Christoph Willibald von Gluck"
+],
+"P87": [
+"Ranieri de' Calzabigi"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Alcestis"
+],
+"P407": [
+"French",
+"Italian"
+],
+"P571": [
+"1767-01-01T00:00:00Z"
+],
+"P674": [
+"Apollo",
+"Admetus"
+],
+"P840": [
+"Thessaly"
+],
+"P1191": [
+"1767-12-26T00:00:00Z"
+],
+"P1476": [
+"Alceste"
+],
+"P4647": [
+"Vienna",
+"Burgtheater"
+],
+"_description": "opera by Christoph Willibald Gluck from 1767",
+"_enwiki": "Alceste (Gluck)"
+},
+"Q106518418": {
+"_label": "Charles Albert Baker",
+"P19": [
+"Akron"
+],
+"P20": [
+"Woodbury"
+],
+"P27": [
+"United States"
+],
+"P31": [
+"human"
+],
+"P569": [
+"1883-12-27T00:00:00Z"
+],
+"P570": [
+"1972-04-25T00:00:00Z"
+],
+"P1303": [
+"organ",
+"piano"
+],
+"_description": "American organist and accompanist (1883-1972)",
+"_relatives": []
+},
+"Q10757660": {
+"_label": "Ständchen",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1826-01-01T00:00:00Z"
+],
+"P676": [
+"Abraham Voß"
+],
+"P826": [
+"C major"
+],
+"P1476": [
+"Ständchen, D. 889"
+],
+"_description": "lied for solo voice and piano by Franz Schubert, known in English by its first line Hark, hark, the lark or Serenade",
+"_enwiki": "Ständchen, D 889 (Schubert)"
+},
+"Q108794842": {
+"_label": "Please Don't Go",
+"P31": [
+"song"
+],
+"P136": [
+"pop music"
+],
+"_description": "1968 single by Donald Peers",
+"_enwiki": "Please Don't Go (Donald Peers song)"
+},
+"Q108846778": {
+"_label": "Mondnacht",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Robert Schumann"
+],
+"P361": [
+"Liederkreis, Op. 39"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1840-01-01T00:00:00Z"
+],
+"P676": [
+"Joseph von Eichendorff"
+],
+"P1476": [
+"Mondnacht"
+],
+"_description": "song composed by Robert Schumann; musical setting of a poem by Joseph von Eichendorff"
+},
+"Q109242051": {
+"_label": "Raymond",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Ambroise Thomas"
+],
+"P87": [
+"Adolphe de Leuven",
+"Joseph-Bernard Rosier"
+],
+"P136": [
+"opera"
+],
+"P1191": [
+"1851-06-05T00:00:00Z"
+],
+"P1476": [
+"Raymond"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "comedy in 3 acts composed by Ambroise ThomaS. Libretto by Adolphe De Leuven and Joseph Bernard Rosier. First representation in 1851 at Opéra-Comique, Salle Favart, Paris"
+},
+"Q110029311": {
+"_label": "Mörike Lieder",
+"P31": [
+"musical work/composition",
+"lyrico-musical work"
+],
+"P86": [
+"Hugo Wolf"
+],
+"P407": [
+"German"
+],
+"P676": [
+"Eduard Mörike"
+],
+"P1476": [
+"Mörike Lieder"
+],
+"_description": "Lieder cycle by Hugo Wolf"
+},
+"Q111439201": {
+"_label": "4 Lieder",
+"P31": [
+"musical work/composition",
+"lyrico-musical work"
+],
+"P86": [
+"Richard Strauss"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1894-01-01T00:00:00Z"
+],
+"P676": [
+"John Henry Mackay",
+"Heinrich Hart",
+"Karl Friedrich Henckell"
+],
+"_description": "Lieder cycle by Richard Strauss"
+},
+"Q114133526": {
+"_label": "Mignon",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Robert Schumann"
+],
+"P144": [
+"Mignon"
+],
+"P361": [
+"Liederalbum für die Jugend"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1849-01-01T00:00:00Z"
+],
+"P676": [
+"Johann Wolfgang von Goethe"
+],
+"P1476": [
+"Lieder für die Jugend. Mignon"
+],
+"_description": "song by Robert Schumann"
+},
+"Q1143501": {
+"_label": "A Shot in the Dark",
+"P31": [
+"film"
+],
+"P86": [
+"Henry Mancini"
+],
+"P136": [
+"comedy film",
+"crime film",
+"mystery film"
+],
+"P144": [
+"L'Idiote"
+],
+"P840": [
+"Paris"
+],
+"P921": [
+"serial killer"
+],
+"P1476": [
+"A Shot in the Dark"
+],
+"P1877": [
+"Marcel Achard"
+],
+"_description": "1964 film by Blake Edwards",
+"_enwiki": "A Shot in the Dark (1964 film)"
+},
+"Q114640": {
+"_label": "The Flying Dutchman",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Richard Wagner"
+],
+"P87": [
+"Richard Wagner"
+],
+"P136": [
+"opera"
+],
+"P407": [
+"German"
+],
+"P674": [
+"Senta",
+"Daland",
+"Erik",
+"Mary",
+"Daland's steersman",
+"The Dutchman",
+"Norwegian sailors"
+],
+"P676": [
+"Richard Wagner"
+],
+"P840": [
+"Norway"
+],
+"P1191": [
+"1843-01-02T00:00:00Z"
+],
+"P1476": [
+"Der Fliegende Holländer",
+"Der fliegende Holländer"
+],
+"P4647": [
+"Semperoper"
+],
+"_description": "opera by Richard Wagner",
+"_enwiki": "Der fliegende Holländer"
+},
+"Q114830353": {
+"_label": "5 Lieder, Op. 48",
+"P31": [
+"lyrico-musical work"
+],
+"P86": [
+"Richard Strauss"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P676": [
+"Otto Julius Bierbaum",
+"Karl Friedrich Henckell"
+],
+"_description": "Lieder cycle by Richard Strauss"
+},
+"Q11625494": {
+"_label": "The Song of the Flea",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Modest Petrovich Mussorgsky"
+],
+"_description": "song by Modest Mussorgsky",
+"_enwiki": "Song of the Flea"
+},
+"Q1164860": {
+"_label": "Danse macabre",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Camille Saint-Saëns"
+],
+"P87": [
+"Henri Cazalis"
+],
+"P407": [
+"French"
+],
+"P571": [
+"1874-01-01T00:00:00Z"
+],
+"P676": [
+"Henri Cazalis"
+],
+"P826": [
+"G minor"
+],
+"P921": [
+"danse macabre"
+],
+"P1191": [
+"1875-01-24T00:00:00Z"
+],
+"P1476": [
+"Danse macabre"
+],
+"_description": "tone poem written by Camille Saint-Saëns",
+"_enwiki": "Danse macabre (Saint-Saëns)"
+},
+"Q11662871": {
+"_label": "Ridente la calma",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"_description": "Aria for voice and piano by Mozart"
+},
+"Q1170659": {
+"_label": "Das Veilchen",
+"P31": [
+"musical work/composition",
+"lyrico-musical work"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P144": [
+"Das Veilchen"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1785-06-08T00:00:00Z"
+],
+"P676": [
+"Johann Wolfgang von Goethe"
+],
+"P826": [
+"G major"
+],
+"P1476": [
+"Das Veilchen"
+],
+"_description": "song by W. A. Mozart set to a poem by Goethe",
+"_enwiki": "Das Veilchen"
+},
+"Q118905980": {
+"_label": "list of vocal compositions by Robert Schumann",
+"P31": [
+"Wikimedia list article"
+],
+"_description": "Wikimedia list article",
+"_enwiki": "List of vocal compositions by Robert Schumann"
+},
+"Q1190278": {
+"_label": "Orchestral Suites",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Sebastian Bach"
+],
+"_description": "compositions for orchestra by Johann Sebastian Bach",
+"_enwiki": "Orchestral suites (Bach)"
+},
+"Q119164109": {
+"_label": "Bach Concerto V",
+"P31": [
+"ballet"
+],
+"P86": [
+"Johann Sebastian Bach"
+],
+"_description": "ballet by Peter Martins"
+},
+"Q1194515": {
+"_label": "Der Hölle Rache kocht in meinem Herzen",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P87": [
+"Emanuel Schikaneder"
+],
+"P136": [
+"Rage aria"
+],
+"P361": [
+"The Magic Flute"
+],
+"P407": [
+"German"
+],
+"P674": [
+"The Queen of the Night"
+],
+"P826": [
+"D minor"
+],
+"P1476": [
+"Der Hölle Rache kocht in meinem Herzen"
+],
+"_description": "aria from The Magic Flute",
+"_enwiki": "Queen of the Night aria"
+},
+"Q1200447": {
+"_label": "Der Wanderer",
+"P31": [
+"literary work"
+],
+"P50": [
+"Georg Philipp Schmidt von Lübeck"
+],
+"P407": [
+"German"
+],
+"_description": "German poem by Georg Philipp Schmidt, 1821, used for a song composed by Franz Schubert",
+"_enwiki": "Der Wanderer"
+},
+"Q120438801": {
+"_label": "Q120438801",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Cécile Chaminade"
+],
+"P136": [
+"Post-romanticism"
+],
+"P825": [
+"Joseph Baume"
+],
+"P1476": [
+"Au pays dévasté"
+],
+"_description": null
+},
+"Q1215785": {
+"_label": "Die Rheinnixen",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Jacques Offenbach"
+],
+"P87": [
+"Charles Nuitter"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1864-02-04T00:00:00Z"
+],
+"P1476": [
+"Die Rheinnixen",
+"Les Fées du Rhin"
+],
+"_description": "opera by Jacques Offenbach",
+"_enwiki": "Die Rheinnixen"
+},
+"Q1216808": {
+"_label": "Polichinelle",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Polichinelle (disambiguation)"
+},
+"Q1219611": {
+"_label": "Die tote Stadt",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Erich Wolfgang Korngold"
+],
+"P407": [
+"German"
+],
+"P674": [
+"Paul",
+"Frank",
+"Brigitta",
+"Juliette",
+"Lucienne",
+"Gaston",
+"Victorin",
+"Fritz",
+"Albert",
+"Marie",
+"Marietta",
+"Compagnons de fête"
+],
+"P1191": [
+"1920-12-04T00:00:00Z"
+],
+"P1476": [
+"Die tote Stadt"
+],
+"_description": "opera by Erich Wolfgang Korngold",
+"_enwiki": "Die tote Stadt"
+},
+"Q122943263": {
+"_label": "Q122943263",
+"P31": [
+"musical work/composition",
+"lyrico-musical work"
+],
+"P86": [
+"Claude Debussy"
+],
+"P407": [
+"French"
+],
+"P676": [
+"Paul Verlaine"
+],
+"_description": null
+},
+"Q123164362": {
+"_label": "Q123164362",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Claude Debussy"
+],
+"P407": [
+"French"
+],
+"P676": [
+"Paul Verlaine"
+],
+"P1476": [
+"En sourdine"
+],
+"_description": null
+},
+"Q1232797": {
+"_label": "La Danza",
+"P31": [
+"tarantella",
+"musical work/composition"
+],
+"P86": [
+"Gioachino Rossini"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1835-01-01T00:00:00Z"
+],
+"P676": [
+"Carlo Pepoli"
+],
+"P1476": [
+"La danza"
+],
+"_description": "song by Gioachino Rossini",
+"_enwiki": "La Danza"
+},
+"Q123853848": {
+"_label": "Mazurka in F-sharp minor, op. 59 no. 3",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P136": [
+"mazurka"
+],
+"P361": [
+"Mazurkas",
+"Mazurkas, Op. 59"
+],
+"P571": [
+"1845-01-01T00:00:00Z"
+],
+"P826": [
+"F-sharp minor"
+],
+"P1476": [
+"Mazurkas, op. 59: No. 3 in F-sharp minor. Vivace"
+],
+"_description": "Mazurka composed by Frédéric Chopin."
+},
+"Q1241763": {
+"_label": "Donna Juanita",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Franz von Suppè"
+],
+"P87": [
+"Camillo Walzel",
+"Richard Genée"
+],
+"P136": [
+"operetta"
+],
+"P1191": [
+"1880-02-21T00:00:00Z"
+],
+"P1476": [
+"Donna Juanita"
+],
+"P4647": [
+"Carltheater"
+],
+"_description": "operetta by Franz von Suppé",
+"_enwiki": "Donna Juanita"
+},
+"Q124621888": {
+"_label": "Sérénade",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Charles Gounod"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"French"
+],
+"P676": [
+"Victor Hugo"
+],
+"P1476": [
+"Sérénade"
+],
+"_description": "song composed by Charles Gounod"
+},
+"Q125517156": {
+"_label": "La zingara",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P136": [
+"romance"
+],
+"P361": [
+"Sei romanze"
+],
+"P407": [
+"Italian"
+],
+"P676": [
+"Manfredo Maggioni"
+],
+"P1476": [
+"La zingara"
+],
+"_description": "song by Giuseppe Verdi"
+},
+"Q1257134": {
+"_label": "Three Romances for Oboe and Piano",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Robert Schumann"
+],
+"P136": [
+"romance"
+],
+"P571": [
+"1849-01-01T00:00:00Z"
+],
+"P826": [
+"A major",
+"A minor"
+],
+"_description": "musical composition by Robert Schumann",
+"_enwiki": "Three Romances for Oboe and Piano (Schumann)"
+},
+"Q1257344": {
+"_label": "Six moments musicaux",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P571": [
+"1820-01-01T00:00:00Z"
+],
+"P1476": [
+"Moments musicaux"
+],
+"_description": "collection of six short pieces for solo piano by Franz Schubert",
+"_enwiki": "Six moments musicaux (Schubert)"
+},
+"Q1265757": {
+"_label": "Gaetano Braga",
+"P19": [
+"Giulianova"
+],
+"P20": [
+"Milan"
+],
+"P27": [
+"Kingdom of Italy"
+],
+"P31": [
+"human"
+],
+"P136": [
+"opera"
+],
+"P569": [
+"1829-06-09T00:00:00Z"
+],
+"P570": [
+"1907-11-21T00:00:00Z"
+],
+"P1066": [
+"Saverio Mercadante"
+],
+"P1303": [
+"cello"
+],
+"_description": "Italian musician (1829–1907)",
+"_enwiki": "Gaetano Braga",
+"_relatives": []
+},
+"Q127592535": {
+"_label": "Le nozze di Figaro",
+"P31": [
+"album"
+],
+"_description": "1955 studio album by Erich Kleiber",
+"_enwiki": "Le nozze di Figaro (Kleiber recording)"
+},
+"Q1284403": {
+"_label": "Semele",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"George Frideric Handel"
+],
+"P87": [
+"William Congreve"
+],
+"P144": [
+"Semele"
+],
+"P407": [
+"English"
+],
+"P921": [
+"Jupiter and Semele"
+],
+"P1191": [
+"1744-02-10T00:00:00Z"
+],
+"P4647": [
+"Theatre Royal, Covent Garden"
+],
+"_description": "oratorio by Georg Friedrich Händel",
+"_enwiki": "Semele (Handel)"
+},
+"Q128746": {
+"_label": "Irving Berlin",
+"P19": [
+"Tyumen",
+"Talachyn"
+],
+"P20": [
+"New York City"
+],
+"P22": [
+"Moses Beilin"
+],
+"P25": [
+"Lena Jarchin"
+],
+"P26": [
+"Dorothy Goetz",
+"Ellin Berlin"
+],
+"P27": [
+"United States",
+"Russian Empire"
+],
+"P31": [
+"human"
+],
+"P40": [
+"Mary Ellin Barrett"
+],
+"P108": [
+"Ted Snyder Company"
+],
+"P119": [
+"Woodlawn Cemetery"
+],
+"P136": [
+"musical play",
+"vaudeville"
+],
+"P166": [
+"Presidential Medal of Freedom",
+"Academy Award for Best Original Song",
+"Congressional Gold Medal",
+"Grammy Lifetime Achievement Award",
+"Tony Award for Best Original Score",
+"Medal of Liberty",
+"star on Hollywood Walk of Fame"
+],
+"P463": [
+"American Society of Composers, Authors and Publishers",
+"SACEM"
+],
+"P551": [
+"New York City"
+],
+"P569": [
+"1888-05-11T00:00:00Z"
+],
+"P570": [
+"1989-09-22T00:00:00Z"
+],
+"P800": [
+"Blue Skies",
+"White Christmas",
+"Alexander's Ragtime Band",
+"Always",
+"Remember"
+],
+"P1303": [
+"piano"
+],
+"_description": "American composer and lyricist (1888–1989)",
+"_enwiki": "Irving Berlin",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Dorothy Goetz",
+"occupations": [
+"singer"
+],
+"marriedTo": []
+},
+{
+"prop": "P40",
+"name": "Mary Ellin Barrett",
+"occupations": [
+"critic"
+],
+"marriedTo": []
+}
+]
+},
+"Q136085967": {
+"_label": "Einkehr",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Richard Strauss"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1871-01-01T00:00:00Z"
+],
+"P676": [
+"Ludwig Uhland"
+],
+"P1476": [
+"Einkehr"
+],
+"_description": "song composed by Richard Strauss"
+},
+"Q136905120": {
+"_label": "Lass with the delicate air",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Michael Arne"
+],
+"P571": [
+"1762-01-01T00:00:00Z"
+],
+"P1476": [
+"The lass with the delicate air"
+],
+"_description": "composition by Michael Arne"
+},
+"Q136905554": {
+"_label": "Humoresque",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P361": [
+"Morceaux, op. 10"
+],
+"P571": [
+"1871-01-01T00:00:00Z"
+],
+"P826": [
+"E minor"
+],
+"_description": "piano piece composed by Peter Ilich Tchaikovsky"
+},
+"Q136907284": {
+"_label": "Sylvains",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Cécile Chaminade"
+],
+"_description": "composition by Cécile Chaminade"
+},
+"Q136996468": {
+"_label": "Melody in F",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Anton Rubinstein"
+],
+"P361": [
+"Melodies, op. 3"
+],
+"P571": [
+"1852-01-01T00:00:00Z"
+],
+"_description": "piano piece composed by Anton Rubinstein"
+},
+"Q137359253": {
+"_label": "The Dance of Anitra",
+"P31": [
+"bronze sculpture"
+],
+"P136": [
+"statue"
+],
+"P571": [
+"1909-01-01T00:00:00Z"
+],
+"_description": "1909 bronze statuette by Edith Maryon",
+"_enwiki": "The Dance of Anitra"
+},
+"Q1379094": {
+"_label": "Eva",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Franz Lehár"
+],
+"P87": [
+"Alfred Maria Willner"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1911-01-01T00:00:00Z"
+],
+"P674": [
+"Eva",
+"Pepita Paquerette",
+"Desirée",
+"Octave Flaubert",
+"Prunelles",
+"Dagobert Millefleurs",
+"Mathieu",
+"Fredy und Teddy"
+],
+"P1191": [
+"1911-11-24T00:00:00Z"
+],
+"P1476": [
+"Eva"
+],
+"_description": "operetta by Franz Lehár",
+"_enwiki": "Eva (operetta)"
+},
+"Q138680012": {
+"_label": "Hell's Army",
+"P31": [
+"film"
+],
+"_description": "2026 American documentary film",
+"_enwiki": "Hell's Army"
+},
+"Q1400824": {
+"_label": "Fedora",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Umberto Giordano"
+],
+"P87": [
+"Arturo Colautti"
+],
+"P144": [
+"Fédora"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1898-01-01T00:00:00Z"
+],
+"P674": [
+"Princess Fedora Romazov",
+"Count Loris Ipanov",
+"De Siriex",
+"Grech",
+"Lorek",
+"Countess Olga Sukarev",
+"Cirillo",
+"Boleslao Lazinski",
+"Peasant Boy",
+"Baron Rouvel",
+"Borov",
+"Desirè"
+],
+"P840": [
+"Switzerland",
+"Paris",
+"Saint Petersburg"
+],
+"P1191": [
+"1898-11-17T00:00:00Z"
+],
+"P1476": [
+"Fedora"
+],
+"P4647": [
+"Teatro Lirico"
+],
+"_description": "opera by Umberto Giordano",
+"_enwiki": "Fedora (opera)"
+},
+"Q141983503": {
+"_label": "Q141983503",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Georges Bizet"
+],
+"P87": [
+"Eugène Cormon"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1863-09-30T00:00:00Z"
+],
+"_description": null
+},
+"Q1440309": {
+"_label": "Fra Diavolo",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Daniel François Esprit Auber"
+],
+"P87": [
+"Eugène Scribe"
+],
+"P136": [
+"opera",
+"opéra comique"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1830-01-20T00:00:00Z",
+"1830-01-28T00:00:00Z"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "opéra comique by Daniel-François-Esprit Auber",
+"_enwiki": "Fra Diavolo (opera)"
+},
+"Q1468901": {
+"_label": "Slavonic Dances",
+"P31": [
+"creative work",
+"musical work/composition"
+],
+"P86": [
+"Antonín Dvořák"
+],
+"P571": [
+"1886-01-01T00:00:00Z"
+],
+"P1476": [
+"Slovanské tance"
+],
+"_description": "cycle of 16 piano pieces by Antonín Dvořák",
+"_enwiki": "Slavonic Dances"
+},
+"Q147383": {
+"_label": "Étude Op. 25, No. 4",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P361": [
+"Études, Op. 25"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1830-01-01T00:00:00Z"
+],
+"P826": [
+"A minor"
+],
+"P1476": [
+"Étude in A minor, op. 25 no. 4: Agitato"
+],
+"_description": "étude composed by Chopin",
+"_enwiki": "Étude Op. 25, No. 4 (Chopin)"
+},
+"Q147445": {
+"_label": "Étude Op. 25, No. 6",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P361": [
+"Études, Op. 25"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1830-01-01T00:00:00Z"
+],
+"P826": [
+"G-sharp minor"
+],
+"_description": "étude written by Chopin",
+"_enwiki": "Étude Op. 25, No. 6 (Chopin)"
+},
+"Q147619": {
+"_label": "Fantaisie-impromptu in C-sharp minor, op. 66",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P136": [
+"fantasia",
+"impromptu"
+],
+"P361": [
+"Impromptus"
+],
+"P571": [
+"1835-01-01T00:00:00Z"
+],
+"P826": [
+"C-sharp minor"
+],
+"P1476": [
+"Fantaisie Impromptu, en do dièse mineur, pour piano"
+],
+"_description": "impromptu written by Chopin",
+"_enwiki": "Fantaisie-Impromptu"
+},
+"Q1478200": {
+"_label": "L'éclair",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Fromental Halévy"
+],
+"P87": [
+"Jules-Henri Vernoy de Saint-Georges",
+"Eugène de Planard"
+],
+"P136": [
+"opera",
+"opéra comique"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1835-12-16T00:00:00Z",
+"1835-12-30T00:00:00Z"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "Comic opera by Fromental Halévy",
+"_enwiki": "L'Éclair"
+},
+"Q1483969": {
+"_label": "Tales from the Vienna Woods",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Strauss II"
+],
+"P136": [
+"Viennese waltz"
+],
+"P407": [
+"no linguistic content"
+],
+"P840": [
+"Vienna"
+],
+"P1476": [
+"Geschichten aus dem Wienerwald"
+],
+"_description": "Viennese waltz by Johann Strauss II",
+"_enwiki": "Tales from the Vienna Woods"
+},
+"Q14932220": {
+"_label": "Kissing Is No Sin",
+"P31": [
+"film"
+],
+"P86": [
+"Edmund Eysler"
+],
+"P136": [
+"comedy film",
+"musical film"
+],
+"P1476": [
+"Küssen ist keine Sünd"
+],
+"_description": "1950 film by Hubert Marischka",
+"_enwiki": "Kissing Is No Sin (1950 film)"
+},
+"Q163493": {
+"_label": "Symphony No. 1",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Ludwig van Beethoven"
+],
+"P361": [
+"list of symphonies by Ludwig van Beethoven",
+"list of compositions by Ludwig van Beethoven by opus number"
+],
+"P571": [
+"1799-01-01T00:00:00Z"
+],
+"P825": [
+"Gottfried van Swieten"
+],
+"P826": [
+"C major"
+],
+"P1191": [
+"1800-04-08T00:00:00Z"
+],
+"P1476": [
+"1. Sinfonie in C-Dur"
+],
+"_description": "symphony by Ludwig van Beethoven",
+"_enwiki": "Symphony No. 1 (Beethoven)"
+},
+"Q163606": {
+"_label": "Symphony No. 1",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P361": [
+"list of compositions by Pyotr Ilyich Tchaikovsky",
+"list of symphonies by Pyotr Ilyich Tchaikovsky"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1866-01-01T00:00:00Z"
+],
+"P826": [
+"G minor"
+],
+"_description": "symphony by Pyotr Ilyich Tchaikovsky",
+"_enwiki": "Symphony No. 1 (Tchaikovsky)"
+},
+"Q16575649": {
+"_label": "Marcella (Giordano)",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Umberto Giordano"
+],
+"P407": [
+"Italian"
+],
+"P1191": [
+"1907-11-09T00:00:00Z"
+],
+"_description": "opera by Umberto Giordano",
+"_enwiki": "Marcella (Giordano)"
+},
+"Q167914": {
+"_label": "Zazà",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Ruggero Leoncavallo"
+],
+"P87": [
+"Ruggero Leoncavallo"
+],
+"P407": [
+"Italian"
+],
+"P1191": [
+"1900-11-10T00:00:00Z"
+],
+"P1476": [
+"Zazà"
+],
+"P4647": [
+"Teatro Lirico"
+],
+"_description": "opera by Ruggero Leoncavallo",
+"_enwiki": "Zazà"
+},
+"Q16865609": {
+"_label": "Mostly Martha",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Mostly Martha"
+},
+"Q1749643": {
+"_label": "Polka de W.R.",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Behr"
+],
+"P826": [
+"A-flat major"
+],
+"P1476": [
+"Polka de W.R."
+],
+"_description": "piano arrangement of Franz Behr's Lachtäubchen (Scherzpolka) by Sergei Rachmaninoff",
+"_enwiki": "Polka de W.R."
+},
+"Q17583614": {
+"_label": "Piosnka litewska",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P136": [
+"Romantic music",
+"Lied"
+],
+"P361": [
+"Pieśni, Op. posth. 74"
+],
+"P407": [
+"Polish"
+],
+"P571": [
+"1831-01-01T00:00:00Z"
+],
+"P676": [
+"Ludwik Osiński"
+],
+"P826": [
+"F major"
+],
+"P1476": [
+"Piosenka litewska, op. 74 n. 16"
+],
+"_description": "Lied composed by Frédéric Chopin"
+},
+"Q179631": {
+"_label": "Edward Elgar",
+"P19": [
+"Lower Broadheath",
+"Broadheath"
+],
+"P20": [
+"Worcester"
+],
+"P26": [
+"Caroline Alice Elgar"
+],
+"P27": [
+"United Kingdom"
+],
+"P31": [
+"human"
+],
+"P69": [
+"New College Worcester"
+],
+"P108": [
+"University of Birmingham"
+],
+"P119": [
+"St Wulstan's Roman Catholic Church"
+],
+"P136": [
+"classical music",
+"symphony"
+],
+"P166": [
+"Order of Merit",
+"baronet",
+"Knight Grand Cross of the Royal Victorian Order",
+"Royal Philharmonic Society Gold Medal",
+"Walter Willson Cobbett Medal"
+],
+"P569": [
+"1857-06-02T00:00:00Z"
+],
+"P570": [
+"1934-02-23T00:00:00Z"
+],
+"P800": [
+"Symphony No. 1",
+"Symphony No. 2",
+"Enigma Variations",
+"Pomp and Circumstance Marches",
+"The Dream of Gerontius",
+"Cello Concerto",
+"Salut d'Amour",
+"Introduction and Allegro",
+"Violin Concerto",
+"Falstaff",
+"Concert Allegro",
+"Dream Children"
+],
+"P1066": [
+"Adolf Pollitzer"
+],
+"P1303": [
+"organ"
+],
+"_description": "English composer (1857-1934)",
+"_enwiki": "Edward Elgar",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Caroline Alice Elgar",
+"occupations": [
+"composer"
+],
+"marriedTo": []
+}
+]
+},
+"Q18014874": {
+"_label": "Traum durch die Dämmerung",
+"P31": [
+"musical work/composition"
+],
+"P50": [
+"Otto Julius Bierbaum"
+],
+"P86": [
+"Richard Strauss"
+],
+"P407": [
+"German"
+],
+"P1476": [
+"Traum durch die Dämmerung"
+],
+"_description": "poem by Otto Julius Bierbaum",
+"_enwiki": "Traum durch die Dämmerung"
+},
+"Q1805270": {
+"_label": "Pique Dame",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Franz von Suppè"
+],
+"P144": [
+"The Queen of Spades"
+],
+"P407": [
+"German"
+],
+"P674": [
+"Judith",
+"Emil",
+"Felix",
+"Gebhardt",
+"Bertha",
+"Clara",
+"Emma",
+"Fanni",
+"Henriette",
+"Fabian Muker",
+"Madame Duplesis",
+"Hedwig"
+],
+"P1191": [
+"1864-06-20T00:00:00Z"
+],
+"_description": "opera by Franz von Suppé",
+"_enwiki": "Pique Dame (Suppé)"
+},
+"Q1810129": {
+"_label": "Le roi d'Ys",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Edouard Lalo"
+],
+"P87": [
+"Édouard Blau"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1888-05-07T00:00:00Z"
+],
+"P1476": [
+"Le Roi d'Ys"
+],
+"_description": "opera by Édouard Lalo",
+"_enwiki": "Le roi d'Ys"
+},
+"Q18205433": {
+"_label": "Bella figlia dell’amore",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P361": [
+"Rigoletto"
+],
+"P674": [
+"Duke of Mantua",
+"Rigoletto"
+],
+"P1476": [
+"Bella figlia dell’amore"
+],
+"_description": "vocal quartet from act 3 (No. 16) of Verdi's 1851 opera Rigoletto",
+"_enwiki": "Bella figlia dell'amore"
+},
+"Q183087": {
+"_label": "Alessandro Scarlatti",
+"P19": [
+"Palermo"
+],
+"P20": [
+"Naples"
+],
+"P31": [
+"human"
+],
+"P40": [
+"Domenico Scarlatti",
+"Pietro Filippo Scarlatti"
+],
+"P136": [
+"opera",
+"classical music",
+"liturgical music"
+],
+"P463": [
+"Arcadian Academy"
+],
+"P569": [
+"1660-05-02T00:00:00Z"
+],
+"P570": [
+"1725-10-22T00:00:00Z"
+],
+"P800": [
+"Griselda",
+"Stabat Mater",
+"Il Sedecia",
+"La Santissima Annunziata",
+"Mitridate Eupatore"
+],
+"P802": [
+"Francesco Geminiani",
+"Francesco Durante",
+"Nicola Fago"
+],
+"P1066": [
+"Giacomo Carissimi",
+"Vincenzo Amato",
+"Marc'Antonio Sportonio"
+],
+"P1303": [
+"harpsichord"
+],
+"P1449": [
+"L’Orphée italien"
+],
+"P3373": [
+"Francesco Scarlatti"
+],
+"_description": "Italian composer (1660–1725)",
+"_enwiki": "Alessandro Scarlatti",
+"_relatives": [
+{
+"prop": "P40",
+"name": "Domenico Scarlatti",
+"occupations": [
+"composer",
+"pianist",
+"organist"
+],
+"marriedTo": []
+},
+{
+"prop": "P40",
+"name": "Pietro Filippo Scarlatti",
+"occupations": [
+"composer",
+"organist"
+],
+"marriedTo": []
+},
+{
+"prop": "P1038",
+"name": "Giuseppe Scarlatti",
+"occupations": [
+"composer"
+],
+"marriedTo": []
+},
+{
+"prop": "P3373",
+"name": "Francesco Scarlatti",
+"occupations": [
+"composer"
+],
+"marriedTo": []
+}
+]
+},
+"Q189766": {
+"_label": "Luigi Boccherini",
+"P19": [
+"Lucca"
+],
+"P20": [
+"Madrid"
+],
+"P27": [
+"Republic of Lucca"
+],
+"P31": [
+"human"
+],
+"P119": [
+"Church of San Francesco"
+],
+"P136": [
+"classical music"
+],
+"P569": [
+"1743-02-19T00:00:00Z"
+],
+"P570": [
+"1805-05-28T00:00:00Z"
+],
+"P800": [
+"Symphony Op. 12 No. 4 (Boccherini)",
+"String Quintet in E major"
+],
+"P1066": [
+"Giovanni Battista Costanzi"
+],
+"P1303": [
+"cello"
+],
+"P3373": [
+"Giovanni Gastone Boccherini"
+],
+"_description": "Italian composer and cellist (1743–1805)",
+"_enwiki": "Luigi Boccherini",
+"_relatives": [
+{
+"prop": "P3373",
+"name": "Giovanni Gastone Boccherini",
+"occupations": [
+"librettist"
+],
+"marriedTo": []
+}
+]
+},
+"Q2059350": {
+"_label": "Le jongleur de Notre-Dame",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Jules Massenet"
+],
+"P87": [
+"Maurice Léna"
+],
+"P407": [
+"French"
+],
+"P674": [
+"1st angel",
+"2nd angel",
+"A drunkard",
+"A fellow",
+"A knight",
+"A musician monk",
+"A painter monk",
+"A poet monk",
+"A sculptor monk",
+"A voice",
+"Apparition of the virgin",
+"Boniface"
+],
+"P1191": [
+"1902-02-18T00:00:00Z"
+],
+"P4647": [
+"Opéra de Monte-Carlo"
+],
+"_description": "opera by Jules Massenet",
+"_enwiki": "Le jongleur de Notre-Dame (opera)"
+},
+"Q2065855": {
+"_label": "Chatterton",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Ruggero Leoncavallo"
+],
+"P87": [
+"Ruggero Leoncavallo"
+],
+"P144": [
+"Chatterton"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Giorgio",
+"Jenny Clark",
+"John Clark",
+"Lord Klifford",
+"Skirner",
+"Thomas Chatterton",
+"Young Henry"
+],
+"P840": [
+"London"
+],
+"P1191": [
+"1896-03-10T00:00:00Z"
+],
+"P4647": [
+"Teatro Drammatico Nazionale"
+],
+"_description": "opera by Ruggero Leoncavallo",
+"_enwiki": "Chatterton (opera)"
+},
+"Q20856831": {
+"_label": "Ave Maria – En Plein Air",
+"P31": [
+"album"
+],
+"P136": [
+"classical music"
+],
+"P175": [
+"Tarja Turunen"
+],
+"P407": [
+"English"
+],
+"_description": "album by Tarja Turunen",
+"_enwiki": "Ave Maria – En Plein Air"
+},
+"Q210711": {
+"_label": "Die Entführung aus dem Serail",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P87": [
+"Gottlieb Stephanie",
+"Christoph Friedrich Bretzner"
+],
+"P136": [
+"opera",
+"singspiel"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1781-01-01T00:00:00Z"
+],
+"P674": [
+"Osmin",
+"Bassa Selim",
+"Konstanze",
+"Blonde",
+"Belmonte",
+"Pedrillo",
+"Klaas",
+"Janissaires"
+],
+"P1191": [
+"1782-07-16T00:00:00Z"
+],
+"P1476": [
+"Die Entführung aus dem Serail",
+"El rapte en el serrall"
+],
+"P4647": [
+"Burgtheater"
+],
+"_description": "opera by Wolfgang Amadeus Mozart",
+"_enwiki": "Die Entführung aus dem Serail"
+},
+"Q21152465": {
+"_label": "Florence Hinkle",
+"P19": [
+"Columbia"
+],
+"P20": [
+"Cincinnati"
+],
+"P26": [
+"Herbert Witherspoon"
+],
+"P27": [
+"United States"
+],
+"P31": [
+"human"
+],
+"P412": [
+"soprano"
+],
+"P569": [
+"1885-06-22T00:00:00Z"
+],
+"P570": [
+"1933-04-19T00:00:00Z"
+],
+"P1066": [
+"Oscar Saenger"
+],
+"P1303": [
+"voice"
+],
+"_description": "American operatic soprano",
+"_enwiki": "Florence Hinkle",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Herbert Witherspoon",
+"occupations": [
+"opera singer"
+],
+"marriedTo": []
+}
+]
+},
+"Q215729": {
+"_label": "Rule, Britannia!",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Thomas Arne"
+],
+"P136": [
+"patriotic song"
+],
+"P138": [
+"authority"
+],
+"P407": [
+"English"
+],
+"P676": [
+"James Thomson"
+],
+"P1191": [
+"1740-01-01T00:00:00Z"
+],
+"P1476": [
+"Rule, Britannia!"
+],
+"P4647": [
+"Amphitheatre, Cliveden Estate"
+],
+"_description": "British patriotic song",
+"_enwiki": "Rule, Britannia!"
+},
+"Q2187379": {
+"_label": "An die Musik",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1817-03-01T00:00:00Z"
+],
+"P676": [
+"Franz von Schober"
+],
+"P826": [
+"D major"
+],
+"P921": [
+"music"
+],
+"P1476": [
+"An die Musik"
+],
+"_description": "1827 song composed by Franz Schubert",
+"_enwiki": "An die Musik"
+},
+"Q22043393": {
+"_label": "Zueignung",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Richard Strauss"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"_description": "Lied composed by Richard Strauss",
+"_enwiki": "Zueignung"
+},
+"Q2252451": {
+"_label": "String Quartet No. 15",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P826": [
+"D minor"
+],
+"_description": "composition for string quartet by W. A. Mozart",
+"_enwiki": "String Quartet No. 15 (Mozart)"
+},
+"Q228732": {
+"_label": "Symphony No. 39",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P361": [
+"list of symphonies by Wolfgang Amadeus Mozart",
+"list of compositions by Wolfgang Amadeus Mozart"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1788-06-26T00:00:00Z"
+],
+"P826": [
+"E-flat major"
+],
+"_description": "symphony in four movements by Wolfgang Amadeus Mozart",
+"_enwiki": "Symphony No. 39 (Mozart)"
+},
+"Q2289136": {
+"_label": "Loreley",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Alfredo Catalani"
+],
+"P87": [
+"Carlo d'Ormeville",
+"Angelo Zanardini"
+],
+"P136": [
+"opera"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Anna di Rehberg",
+"Hermann",
+"Loreley",
+"Rodolfo",
+"Walter"
+],
+"P1191": [
+"1890-02-16T00:00:00Z",
+"1890-02-17T00:00:00Z"
+],
+"P4647": [
+"Teatro Regio"
+],
+"_description": "1890 opera composed by Alfredo Catalani",
+"_enwiki": "Loreley (opera)"
+},
+"Q2292268": {
+"_label": "Siberia",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Umberto Giordano"
+],
+"P87": [
+"Luigi Illica"
+],
+"P136": [
+"verismo"
+],
+"P144": [
+"Resurrection"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1903-01-01T00:00:00Z"
+],
+"P674": [
+"Stephana",
+"Nikona",
+"Ivan",
+"Gleby",
+"Vassili",
+"Walitzin",
+"Prince Alexis",
+"Miskinski",
+"Ipranivick",
+"Walinoff",
+"Commissario"
+],
+"P840": [
+"Russia"
+],
+"P1191": [
+"1903-12-19T00:00:00Z"
+],
+"P1476": [
+"Siberia"
+],
+"P4647": [
+"La Scala"
+],
+"_description": "opera by Umberto Giordano",
+"_enwiki": "Siberia (opera)"
+},
+"Q231390": {
+"_label": "Symphony No. 40",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P136": [
+"symphony"
+],
+"P361": [
+"list of symphonies by Wolfgang Amadeus Mozart",
+"list of compositions by Wolfgang Amadeus Mozart"
+],
+"P571": [
+"1788-07-01T00:00:00Z"
+],
+"P826": [
+"G minor"
+],
+"P1476": [
+"40. Sinfonie"
+],
+"_description": "symphony in four movements by Wolfgang Amadeus Mozart",
+"_enwiki": "Symphony No. 40 (Mozart)"
+},
+"Q239700": {
+"_label": "Piano Concerto No. 5",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Ludwig van Beethoven"
+],
+"P136": [
+"concerto"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1809-01-01T00:00:00Z"
+],
+"P825": [
+"Archduke Rudolf of Austria"
+],
+"P826": [
+"E-flat major"
+],
+"P1191": [
+"1811-11-28T00:00:00Z"
+],
+"P1476": [
+"5. Klavierkonzert"
+],
+"_description": "piano concerto by Ludwig van Beethoven",
+"_enwiki": "Piano Concerto No. 5 (Beethoven)"
+},
+"Q2404223": {
+"_label": "Mattinata",
+"P31": [
+"musical work/composition",
+"lyrico-musical work"
+],
+"P86": [
+"Ruggero Leoncavallo"
+],
+"P136": [
+"classical music"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1904-01-01T00:00:00Z"
+],
+"P676": [
+"Ruggero Leoncavallo"
+],
+"P1476": [
+"Mattinata"
+],
+"_description": "song by Ruggero Leoncavallo",
+"_enwiki": "Mattinata (Leoncavallo)"
+},
+"Q2412053": {
+"_label": "Morning Mood",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Edvard Grieg"
+],
+"P826": [
+"E major"
+],
+"P1476": [
+"Morgenstemning"
+],
+"_description": "Orchestral piece by Edvard Grieg",
+"_enwiki": "Morning Mood"
+},
+"Q2456112": {
+"_label": "Le roi de Lahore",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Jules Massenet"
+],
+"P87": [
+"Louis Gallet"
+],
+"P136": [
+"opera"
+],
+"P407": [
+"French"
+],
+"P674": [
+"A chief",
+"Indra",
+"Timour",
+"Alim",
+"Scindia",
+"Sitâ",
+"Kaled"
+],
+"P1191": [
+"1877-04-27T00:00:00Z"
+],
+"P1476": [
+"Le Roi de Lahore"
+],
+"P4647": [
+"Palais Garnier",
+"Paris Opera"
+],
+"_description": "opera by Jules Massenet",
+"_enwiki": "Le roi de Lahore"
+},
+"Q25217586": {
+"_label": "Die Nacht",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Richard Strauss"
+],
+"P407": [
+"German"
+],
+"P676": [
+"Hermann von Gilm zu Rosenegg"
+],
+"P825": [
+"Heinrich Vogl"
+],
+"_description": "art song composed by Richard Strauss",
+"_enwiki": "Die Nacht (Strauss)"
+},
+"Q2525801": {
+"_label": "William Robyn",
+"P19": [
+"Emmerich am Rhein"
+],
+"P27": [
+"United States"
+],
+"P31": [
+"human"
+],
+"P119": [
+"Calvary Cemetery"
+],
+"P569": [
+"1814-02-16T00:00:00Z"
+],
+"P570": [
+"1905-03-02T00:00:00Z"
+],
+"P1303": [
+"organ"
+],
+"P3373": [
+"Henry Robyn"
+],
+"_description": "German-American conductor, composer and musicologist (1814-1905)",
+"_relatives": [
+{
+"prop": "P3373",
+"name": "Henry Robyn",
+"occupations": [
+"composer",
+"conductor",
+"pianist"
+],
+"marriedTo": []
+}
+]
+},
+"Q2562710": {
+"_label": "Waves of the Danube",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Ioan Ivanovici"
+],
+"P1476": [
+"Valurile Dunării"
+],
+"_description": "waltz composed by Iosif Ivanovici in 1880",
+"_enwiki": "Waves of the Danube"
+},
+"Q26001327": {
+"_label": "list of compositions by Franz Liszt",
+"P31": [
+"Wikimedia list of musical works by composer"
+],
+"_description": "Wikimedia list of musical works by composer",
+"_enwiki": "List of compositions by Franz Liszt"
+},
+"Q2603520": {
+"_label": "Libiamo ne' lieti calici",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P87": [
+"Francesco Maria Piave"
+],
+"P136": [
+"opera"
+],
+"P674": [
+"Violetta Valéry",
+"Alfredo Germont"
+],
+"P826": [
+"B-flat major"
+],
+"_description": "duet from Act I of Giuseppe Verdi's opera La Traviata",
+"_enwiki": "Libiamo ne' lieti calici"
+},
+"Q2603975": {
+"_label": "Twelve Variations on \"Ah vous dirai-je, Maman\"",
+"P31": [
+"instrumental composition"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P144": [
+"Ah! vous dirais-je, Maman"
+],
+"P571": [
+"1781-01-01T00:00:00Z"
+],
+"P826": [
+"C major"
+],
+"P1476": [
+"Twelve Variations on \"Ah vous dirai-je, Maman\""
+],
+"_description": "variations on a French folk song by Mozart for piano",
+"_enwiki": "Twelve Variations on \"Ah vous dirai-je, Maman\""
+},
+"Q2612039": {
+"_label": "String Quartet No. 1",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P136": [
+"classical music"
+],
+"P571": [
+"1871-02-01T00:00:00Z"
+],
+"P825": [
+"Sergey Rachinsky"
+],
+"P826": [
+"D major"
+],
+"P1191": [
+"1871-03-28T00:00:00Z"
+],
+"P4647": [
+"Moscow"
+],
+"_description": "composition for string quartet by Pyotr Ilyich Tchaikovsky",
+"_enwiki": "String Quartet No. 1 (Tchaikovsky)"
+},
+"Q2635267": {
+"_label": "Wedding March",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Felix Mendelssohn"
+],
+"P136": [
+"march",
+"wedding march"
+],
+"P361": [
+"A Midsummer Night's Dream"
+],
+"P826": [
+"C major"
+],
+"_description": "composition by German of Jewish birth Felix Mendelssohn",
+"_enwiki": "Wedding March (Mendelssohn)"
+},
+"Q268909": {
+"_label": "Vittoria Puccini",
+"P19": [
+"Florence"
+],
+"P27": [
+"Italy"
+],
+"P31": [
+"human"
+],
+"P569": [
+"1979-11-18T00:00:00Z",
+"1981-11-18T00:00:00Z"
+],
+"_description": "Italian actress",
+"_enwiki": "Vittoria Puccini",
+"_relatives": []
+},
+"Q275354": {
+"_label": "Prince Igor",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Alexander Borodin"
+],
+"P87": [
+"Alexander Borodin",
+"Vladimir Stasov"
+],
+"P144": [
+"The Tale of Igor's Campaign"
+],
+"P407": [
+"Russian"
+],
+"P674": [
+"Igor Svyatoslavich",
+"Yaroslavna",
+"Vladimir Igorevich",
+"Galitsky (Vladimir Yaroslavich)",
+"Konchak",
+"Konchakovna",
+"Gzak",
+"Ovlur",
+"Skula",
+"Yeroshka",
+"A Polovtsian maiden",
+"Yaroslavna's nurse"
+],
+"P1191": [
+"1890-01-01T00:00:00Z",
+"1890-11-04T00:00:00Z"
+],
+"P1476": [
+"Князь Игорь"
+],
+"P4647": [
+"Mariinsky Theatre"
+],
+"_description": "opera by Alexander Borodin",
+"_enwiki": "Prince Igor"
+},
+"Q28407694": {
+"_label": "Adele's Laughing Song",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Strauss II"
+],
+"P361": [
+"Die Fledermaus"
+],
+"P1476": [
+"Mein Herr Marquis"
+],
+"_description": "aria from the operetta Die Fledermaus by Johann Strauss Jr.",
+"_enwiki": "Adele's Laughing Song"
+},
+"Q2878195": {
+"_label": "bacchanale",
+"P31": [
+"type of musical work/composition"
+],
+"_description": "orgiastic musical composition",
+"_enwiki": "Bacchanale"
+},
+"Q2918663": {
+"_label": "Don César de Bazan",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Jules Massenet"
+],
+"P87": [
+"Adolphe d'Ennery",
+"Dumanoir",
+"Jules-Gustave-Adolphe Chantepie"
+],
+"P136": [
+"opéra comique"
+],
+"P144": [
+"Ruy Blas"
+],
+"P407": [
+"French"
+],
+"P674": [
+"Captain of the guard",
+"Charles II of Spain",
+"Don César de Bazan",
+"Don José de Santarém",
+"Maritana",
+"Lazarille",
+"Un juge",
+"Un soldat",
+"Hommes et femmes du peuple"
+],
+"P1191": [
+"1872-11-30T00:00:00Z"
+],
+"P1476": [
+"Don César de Bazan"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "opera by Jules Massenet",
+"_enwiki": "Don César de Bazan"
+},
+"Q2918877": {
+"_label": "Grande valse brillante in E-flat major",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P361": [
+"Waltzes"
+],
+"P571": [
+"1833-01-01T00:00:00Z"
+],
+"P826": [
+"E-flat major"
+],
+"P1476": [
+"Grande valse brillante"
+],
+"_description": "composition for solo piano by Frédéric Chopin",
+"_enwiki": "Grande valse brillante in E-flat major (Chopin)"
+},
+"Q30034539": {
+"_label": "Die Uhr",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Carl Loewe"
+],
+"P87": [
+"Johann Gabriel Seidl"
+],
+"P407": [
+"German"
+],
+"P1476": [
+"Die Uhr"
+],
+"_description": "Op. 123/2"
+},
+"Q3058385": {
+"_label": "España, rhapsody for orchestra",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Emmanuel Chabrier"
+],
+"P136": [
+"rhapsody"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1883-01-01T00:00:00Z"
+],
+"P825": [
+"Charles Lamoureux"
+],
+"P1191": [
+"1883-11-04T00:00:00Z"
+],
+"P1476": [
+"España, rapsodie pour orchestre"
+],
+"_description": "orchestral composition by the French composer Emmanuel Chabrier",
+"_enwiki": "España (Chabrier)"
+},
+"Q3059085": {
+"_label": "Estudiantina",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Émile Waldteufel"
+],
+"_description": "waltz by Émile Waldteufel",
+"_enwiki": "Estudiantina"
+},
+"Q30931316": {
+"_label": "Feldeinsamkeit",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johannes Brahms"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1879-01-01T00:00:00Z"
+],
+"P676": [
+"Hermann Allmers"
+],
+"_description": "lied composed by Johannes Brahms"
+},
+"Q3094809": {
+"_label": "Gallia",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Charles Gounod"
+],
+"P136": [
+"classical music"
+],
+"_description": "Composition by Charles Gounod",
+"_enwiki": "Gallia (Gounod)"
+},
+"Q3136446": {
+"_label": "Madame Sans-Gêne",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Umberto Giordano"
+],
+"P87": [
+"Renato Simoni"
+],
+"P136": [
+"commedia per musica"
+],
+"P144": [
+"Madame Sans-Gêne (play)"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Toniotta",
+"Giulia",
+"Count Neipperg",
+"Queen Carolina",
+"Princess Elisa",
+"Despréaux",
+"Napoléon",
+"De Brigode",
+"Madame de Bülow",
+"Roustan",
+"Gelsomino",
+"Vinaigre"
+],
+"P840": [
+"Paris",
+"Compiègne"
+],
+"P1191": [
+"1915-01-15T00:00:00Z"
+],
+"P4647": [
+"The Metropolitan Opera"
+],
+"_description": "opera by Umberto Giordano",
+"_enwiki": "Madame Sans-Gêne (opera)"
+},
+"Q3149502": {
+"_label": "Impromptus",
+"P31": [
+"group of musical works"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P361": [
+"list of compositions by Frédéric Chopin by genre"
+],
+"_description": "by Chopin",
+"_enwiki": "Impromptus (Chopin)"
+},
+"Q3153199": {
+"_label": "6 Intermezzi",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Robert Schumann"
+],
+"P571": [
+"1832-01-01T00:00:00Z"
+],
+"P1476": [
+"6 Intermezzos"
+],
+"_description": "set of piano pieces by Robert Schumann"
+},
+"Q320363": {
+"_label": "Macbeth",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P87": [
+"Francesco Maria Piave"
+],
+"P136": [
+"opera",
+"tragedy",
+"opera seria"
+],
+"P144": [
+"Macbeth"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Duncano",
+"Macbeth",
+"Banco",
+"Lady-in-waiting",
+"Malcolm",
+"Fleanzio",
+"Doctor",
+"Servant to Macbeth",
+"Assassin",
+"Herald",
+"Ecate/Hécate",
+"Lady Macbeth"
+],
+"P1191": [
+"1847-03-14T00:00:00Z"
+],
+"P1476": [
+"Macbeth"
+],
+"P4647": [
+"Teatro della Pergola"
+],
+"_description": "opera by Giuseppe Verdi",
+"_enwiki": "Macbeth (Verdi)"
+},
+"Q323589": {
+"_label": "Xavier Leroux",
+"P19": [
+"Velletri"
+],
+"P20": [
+"Paris"
+],
+"P26": [
+"Meyrianne Héglon"
+],
+"P27": [
+"France"
+],
+"P31": [
+"human"
+],
+"P69": [
+"Conservatoire de Paris"
+],
+"P108": [
+"Conservatoire de Paris"
+],
+"P119": [
+"Père Lachaise Cemetery",
+"Grave of Leroux"
+],
+"P136": [
+"opera"
+],
+"P166": [
+"Prix de Rome",
+"Knight of the Legion of Honour"
+],
+"P569": [
+"1863-10-11T00:00:00Z"
+],
+"P570": [
+"1919-02-02T00:00:00Z"
+],
+"P802": [
+"Jules Mouquet",
+"Robert Casadesus",
+"Albert Louis Wolff"
+],
+"P1066": [
+"Jules Massenet",
+"Théodore Dubois"
+],
+"_description": "French composer",
+"_enwiki": "Xavier Leroux",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Meyrianne Héglon",
+"occupations": [
+"musician",
+"opera vocal coach",
+"opera singer"
+],
+"marriedTo": []
+}
+]
+},
+"Q3440999": {
+"_label": "Romance in F minor",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P571": [
+"1868-11-01T00:00:00Z"
+],
+"P826": [
+"F minor"
+],
+"P1476": [
+"Romance in F minor"
+],
+"_description": "composition by Pyotr Ilyich Tchaikovsky"
+},
+"Q354976": {
+"_label": "Humoresque",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Humoresque (disambiguation)"
+},
+"Q35728223": {
+"_label": "Arthur Bransby Burnand",
+"P19": [
+"Edmonton"
+],
+"P20": [
+"Lambeth"
+],
+"P27": [
+"United Kingdom of Great Britain and Ireland"
+],
+"P31": [
+"human"
+],
+"P69": [
+"University of Music and Theatre Leipzig"
+],
+"P569": [
+"1859-12-05T00:00:00Z"
+],
+"P570": [
+"1906-02-25T00:00:00Z"
+],
+"P937": [
+"Leipzig"
+],
+"_description": "English pianist and composer",
+"_enwiki": "Arthur Bransby Burnand",
+"_relatives": []
+},
+"Q362798": {
+"_label": "Adolf Jensen",
+"P19": [
+"Königsberg"
+],
+"P20": [
+"Baden-Baden"
+],
+"P22": [
+"Eduard Jensen"
+],
+"P27": [
+"Kingdom of Prussia"
+],
+"P31": [
+"human"
+],
+"P569": [
+"1837-01-12T00:00:00Z"
+],
+"P570": [
+"1879-01-23T00:00:00Z"
+],
+"P1303": [
+"piano"
+],
+"P3373": [
+"Gustav Jensen"
+],
+"_description": "German pianist, composer and music teacher (1837–1879)",
+"_enwiki": "Adolf Jensen",
+"_relatives": [
+{
+"prop": "P22",
+"name": "Eduard Jensen",
+"occupations": [
+"singer"
+],
+"marriedTo": []
+},
+{
+"prop": "P3373",
+"name": "Gustav Jensen",
+"occupations": [
+"composer",
+"violinist",
+"music teacher"
+],
+"marriedTo": []
+}
+]
+},
+"Q369453": {
+"_label": "Funiculì, Funiculà",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Luigi Denza"
+],
+"P136": [
+"canzone napoletana"
+],
+"P175": [
+"Andrea Bocelli",
+"Joseph Schmidt",
+"Mario Lanza",
+"Giuseppe Di Stefano",
+"Sergio Bruni",
+"Frédéric François"
+],
+"P407": [
+"Neapolitan"
+],
+"P676": [
+"Peppino Turco"
+],
+"P1476": [
+"Funiculì, Funiculà"
+],
+"_description": "Neapolitan song by Luigi Denza written in 1880",
+"_enwiki": "Funiculì, Funiculà"
+},
+"Q376605": {
+"_label": "Hungarian Rhapsody No. 19",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Liszt"
+],
+"P361": [
+"Hungarian Rhapsodies"
+],
+"P826": [
+"D minor"
+],
+"_description": "composition by Franz Liszt",
+"_enwiki": "Hungarian Rhapsody No. 19"
+},
+"Q3772913": {
+"_label": "Gold und Silber",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Lehár"
+],
+"P407": [
+"no linguistic content"
+],
+"P1476": [
+"Gold und Silber"
+],
+"_description": "Famous waltz by Ferenc Lehár."
+},
+"Q385217": {
+"_label": "Charles Auguste de Bériot",
+"P19": [
+"Leuven"
+],
+"P20": [
+"Brussels"
+],
+"P26": [
+"Maria Malibran"
+],
+"P27": [
+"Belgium"
+],
+"P31": [
+"human"
+],
+"P40": [
+"Charles-Wilfrid de Bériot"
+],
+"P108": [
+"Royal Conservatory of Brussels"
+],
+"P119": [
+"Laeken Cemetery"
+],
+"P569": [
+"1802-02-20T00:00:00Z"
+],
+"P570": [
+"1870-04-08T00:00:00Z"
+],
+"P802": [
+"Jesús de Monasterio",
+"Julius Eichberg",
+"Édouard Ignace Andlauer"
+],
+"P937": [
+"Leuven"
+],
+"P1066": [
+"Andre Robberechts",
+"Jean-François Tiby"
+],
+"P1303": [
+"violin"
+],
+"_description": "Belgian composer and violinist (1802–1870)",
+"_enwiki": "Charles Auguste de Bériot",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Maria Malibran",
+"occupations": [
+"composer",
+"singer",
+"musician"
+],
+"marriedTo": []
+},
+{
+"prop": "P40",
+"name": "Charles-Wilfrid de Bériot",
+"occupations": [
+"composer",
+"pianist",
+"music educator"
+],
+"marriedTo": []
+}
+]
+},
+"Q3874826": {
+"_label": "Nerone",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Arturo Toscanini",
+"Arrigo Boito",
+"Antonio Smareglia",
+"Vincenzo Tommasini"
+],
+"P87": [
+"Arrigo Boito"
+],
+"P136": [
+"opera"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1862-01-01T00:00:00Z"
+],
+"P674": [
+"Nerone"
+],
+"P840": [
+"Rome"
+],
+"P1191": [
+"1924-05-01T00:00:00Z"
+],
+"P4647": [
+"La Scala"
+],
+"_description": "opera in four acts by Arrigo Boito",
+"_enwiki": "Nerone (Boito)"
+},
+"Q4018795": {
+"_label": "Wein, Weib und Gesang",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Strauss II"
+],
+"_description": "Viennese Waltz by Johann Strauss II. (Op. 333)",
+"_enwiki": "Wein, Weib und Gesang"
+},
+"Q460319": {
+"_label": "La fanciulla del West",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Giacomo Puccini"
+],
+"P87": [
+"Carlo Zangarini",
+"Guelfo Civinini"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"The Girl of the Golden West"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1909-01-01T00:00:00Z"
+],
+"P674": [
+"Minnie",
+"Jack Rance",
+"Dick Johnson alias Ramerrez",
+"Nick",
+"Ashby",
+"Sonora",
+"Trin",
+"Sid",
+"Bello",
+"Harry",
+"Joe",
+"Happy"
+],
+"P1191": [
+"1910-12-10T00:00:00Z"
+],
+"P1476": [
+"La fanciulla del West"
+],
+"P4647": [
+"Metropolitan Opera House"
+],
+"_description": "opera by Giacomo Puccini",
+"_enwiki": "La fanciulla del West"
+},
+"Q467605": {
+"_label": "Il piccolo Marat",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Pietro Mascagni"
+],
+"P87": [
+"Giovacchino Forzano"
+],
+"P407": [
+"Italian"
+],
+"P1191": [
+"1921-05-02T00:00:00Z"
+],
+"_description": "opera by Pietro Mascagni",
+"_enwiki": "Il piccolo Marat"
+},
+"Q468161": {
+"_label": "The Haunted Manor",
+"P31": [
+"dramatico-musical work",
+"musical work/composition"
+],
+"P86": [
+"Stanisław Moniuszko"
+],
+"P87": [
+"Jan Chęciński"
+],
+"P407": [
+"Polish"
+],
+"P674": [
+"Miecznik",
+"Hanna",
+"Jadwiga",
+"Pan Damazy",
+"Stefan",
+"Zbigniew",
+"Maciej",
+"Skołuba",
+"Marta",
+"Grześ",
+"Old woman",
+"Chłopiec"
+],
+"P840": [
+"Polish–Lithuanian Commonwealth"
+],
+"P1191": [
+"1865-09-28T00:00:00Z"
+],
+"P1476": [
+"Straszny dwór"
+],
+"P4647": [
+"Grand Theatre"
+],
+"_description": "opera by Stanisław Moniuszko",
+"_enwiki": "The Haunted Manor (opera)"
+},
+"Q4685389": {
+"_label": "Adrian Tchaikovsky",
+"P19": [
+"Woodhall Spa"
+],
+"P27": [
+"United Kingdom"
+],
+"P31": [
+"human"
+],
+"P69": [
+"University of Reading"
+],
+"P166": [
+"Arthur C. Clarke Award",
+"BSFA Award for Best Novel",
+"Hugo Award for Best Series",
+"BSFA Award for Best Shorter Fiction",
+"Robert Holdstock Award for Best Fantasy Novel"
+],
+"P569": [
+"1972-06-14T00:00:00Z"
+],
+"P937": [
+"Leeds"
+],
+"_description": "British fantasy and science fiction author",
+"_enwiki": "Adrian Tchaikovsky",
+"_relatives": []
+},
+"Q470886": {
+"_label": "I puritani",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Vincenzo Bellini"
+],
+"P87": [
+"Carlo Pepoli"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Têtes rondes et Cavaliers"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Elvira",
+"Lord Arturo Talbo",
+"Sir Bruno Robertson",
+"Lord Gualtiero Valton",
+"Sir Giorgio Valton",
+"Sir Riccardo Forth",
+"Enrichetta di Francia"
+],
+"P1191": [
+"1835-01-24T00:00:00Z"
+],
+"P1476": [
+"I puritani"
+],
+"P4647": [
+"Comédie-Italienne"
+],
+"_description": "opera by Vincenzo Bellini",
+"_enwiki": "I puritani"
+},
+"Q470899": {
+"_label": "Il re pastore",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Wolfgang Amadeus Mozart"
+],
+"P87": [
+"Pietro Metastasio"
+],
+"P144": [
+"Il re pastore"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Alessandro",
+"Elisa",
+"Tamiri",
+"Aminta",
+"Agenore"
+],
+"P1191": [
+"1775-04-23T00:00:00Z"
+],
+"P1476": [
+"Il re pastore"
+],
+"P4647": [
+"Salzburg"
+],
+"_description": "opera by Wolfgang Amadeus Mozart",
+"_enwiki": "Il re pastore"
+},
+"Q4783730": {
+"_label": "Aragonaise",
+"P31": [
+"type of dance"
+],
+"_description": "type of dance",
+"_enwiki": "Aragonaise"
+},
+"Q4820311": {
+"_label": "Auf dem Wasser zu singen",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1823-01-01T00:00:00Z"
+],
+"P676": [
+"Friedrich Leopold zu Stolberg-Stolberg"
+],
+"P826": [
+"A-flat minor"
+],
+"P1476": [
+"Auf dem Wasser zu singen"
+],
+"_description": "song composed by Franz Schubert",
+"_enwiki": "Auf dem Wasser zu singen"
+},
+"Q48835523": {
+"_label": "On Wings of Song",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Felix Mendelssohn"
+],
+"P144": [
+"On Wings of Song"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1835-10-01T00:00:00Z"
+],
+"P676": [
+"Heinrich Heine"
+],
+"P1476": [
+"Auf Flügeln des Gesanges"
+],
+"_description": "song composed by Felix Mendelssohn",
+"_enwiki": "On Wings of Song (Mendelssohn)"
+},
+"Q4894938": {
+"_label": "Lorenzo Silva",
+"P19": [
+"Carabanchel"
+],
+"P26": [
+"Noemí Trujillo"
+],
+"P27": [
+"Spain"
+],
+"P31": [
+"human"
+],
+"P69": [
+"Complutense University of Madrid"
+],
+"P108": [
+"Unión Fenosa"
+],
+"P166": [
+"Premio Nadal",
+"Premio Planeta de Novela",
+"Antonio de Sancha Award",
+"Grand Cross of the Order of the Second of May"
+],
+"P569": [
+"1966-06-07T00:00:00Z"
+],
+"P737": [
+"Marcel Proust",
+"Jane Austen",
+"Virginia Woolf",
+"Joseph Conrad",
+"T. E. Lawrence",
+"Raymond Chandler",
+"Ramón J. Sender"
+],
+"_description": "Spanish lawyer and novelist (born 1966)",
+"_enwiki": "Lorenzo Silva",
+"_relatives": []
+},
+"Q500337": {
+"_label": "Onward, Christian Soldiers",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Arthur Sullivan"
+],
+"P136": [
+"Christian hymn"
+],
+"P175": [
+"Arthur Sullivan"
+],
+"P407": [
+"English"
+],
+"P676": [
+"Sabine Baring-Gould"
+],
+"P1476": [
+"Onward, Christian Soldiers"
+],
+"_description": "19th-century English hymn",
+"_enwiki": "Onward, Christian Soldiers"
+},
+"Q5278296": {
+"_label": "Dinh Gilly",
+"P19": [
+"Algiers"
+],
+"P20": [
+"London"
+],
+"P26": [
+"Cécile Gilly",
+"Edith Furmedge"
+],
+"P27": [
+"France"
+],
+"P31": [
+"human"
+],
+"P40": [
+"Renée Gilly"
+],
+"P69": [
+"Conservatoire de Paris"
+],
+"P412": [
+"baritone"
+],
+"P569": [
+"1877-07-19T00:00:00Z"
+],
+"P570": [
+"1940-05-19T00:00:00Z"
+],
+"P1303": [
+"voice"
+],
+"_description": "French opera singer (1877–1940)",
+"_enwiki": "Dinh Gilly",
+"_relatives": [
+{
+"prop": "P26",
+"name": "Cécile Gilly",
+"occupations": [
+"opera singer",
+"music educator"
+],
+"marriedTo": []
+},
+{
+"prop": "P26",
+"name": "Edith Furmedge",
+"occupations": [
+"singer",
+"musician",
+"opera singer"
+],
+"marriedTo": []
+},
+{
+"prop": "P40",
+"name": "Renée Gilly",
+"occupations": [
+"singer",
+"musician",
+"opera singer"
+],
+"marriedTo": []
+}
+]
+},
+"Q5436660": {
+"_label": "Fascination",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Fermo Dante Marchetti"
+],
+"P175": [
+"Nat King Cole"
+],
+"P676": [
+"Maurice de Féraudy"
+],
+"_description": "popular waltz song with music (1904) by Fermo Dante Marchetti and lyrics (1905) by Maurice de Féraudy",
+"_enwiki": "Fascination (1905 song)"
+},
+"Q545642": {
+"_label": "Ancora",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Ancora (disambiguation)"
+},
+"Q548161": {
+"_label": "Simon Boccanegra",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P87": [
+"Arrigo Boito",
+"Francesco Maria Piave"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Simon Boccanegra"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Simon Boccanegra",
+"Jacopo Fiesco",
+"Gabriele Adorno",
+"Paolo Albiani",
+"Pietro",
+"Captain of the Crossbowmen",
+"Amelia's maid",
+"Maria Boccanegra"
+],
+"P1191": [
+"1857-03-12T00:00:00Z"
+],
+"P1476": [
+"Simon Boccanegra"
+],
+"P4647": [
+"La Scala",
+"Teatro La Fenice"
+],
+"_description": "opera by Giuseppe Verdi",
+"_enwiki": "Simon Boccanegra"
+},
+"Q54960017": {
+"_label": "Hjertets Melodier",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Edvard Grieg"
+],
+"P407": [
+"Danish"
+],
+"P676": [
+"Hans Christian Andersen"
+],
+"P1476": [
+"Melodies of the Heart",
+"Hjertets Melodier",
+"Melodien des Herzens"
+],
+"_description": "song cycle composed by Edvard Grieg"
+},
+"Q54975635": {
+"_label": "Q54975635",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Charles Gounod"
+],
+"P361": [
+"Die Königin von Saba"
+],
+"P407": [
+"French"
+],
+"P1476": [
+"Inspirez-moi, race divine!"
+],
+"_description": "aria from the opera La reine de Saba by Charles Gounod"
+},
+"Q54989105": {
+"_label": "Q54989105",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Richard Wagner"
+],
+"P407": [
+"German"
+],
+"P1476": [
+"Seit er von dir geschieden"
+],
+"_description": "aria from the opera Die Götterdämmerung by Richard Wagner"
+},
+"Q54989108": {
+"_label": "Q54989108",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Richard Wagner"
+],
+"P407": [
+"German"
+],
+"P1476": [
+"Fliegt heim, ihr Raben"
+],
+"_description": "aria from the opera Die Götterdämmerung by Richard Wagner"
+},
+"Q55179605": {
+"_label": "Divertissement - Pizzicato (from the ballet Sylvia)",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Léo Delibes"
+],
+"P136": [
+"classical music"
+],
+"P175": [
+"Kevin MacLeod"
+],
+"P407": [
+"no linguistic content"
+],
+"_description": "composition from the ballet Sylvia performed by Kevin MacLeod"
+},
+"Q55643006": {
+"_label": "Ella giammai m'amò",
+"P31": [
+"musical work/composition"
+],
+"P361": [
+"Don Carlos"
+],
+"_description": null,
+"_enwiki": "Ella giammai m'amò"
+},
+"Q557467": {
+"_label": "Invitation to the Dance",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Carl Maria von Weber"
+],
+"P136": [
+"piano piece in one movement"
+],
+"P571": [
+"1819-01-01T00:00:00Z"
+],
+"P825": [
+"Caroline Weber"
+],
+"P826": [
+"D-flat major"
+],
+"P1476": [
+"Aufforderung zum Tanz"
+],
+"_description": "1819 piano piece by Carl Maria von Weber",
+"_enwiki": "Invitation to the Dance (Weber)"
+},
+"Q56097441": {
+"_label": "Der Musensohn",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"Lied"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1822-12-01T00:00:00Z"
+],
+"P676": [
+"Johann Wolfgang von Goethe"
+],
+"P1476": [
+"Der Musensohn"
+],
+"_description": "song by Franz Schubert"
+},
+"Q5616235": {
+"_label": "Guillermo Posadas",
+"P27": [
+"Mexico"
+],
+"P31": [
+"human"
+],
+"P569": [
+"1886-01-01T00:00:00Z"
+],
+"P570": [
+"1937-01-01T00:00:00Z"
+],
+"_description": "Mexican composer (1886–1937)",
+"_enwiki": "Guillermo Posadas",
+"_relatives": []
+},
+"Q576230": {
+"_label": "Le duc d'Albe",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Gaetano Donizetti"
+],
+"P87": [
+"Eugène Scribe",
+"Charles Duveyrier"
+],
+"P136": [
+"opera",
+"grand opera"
+],
+"P407": [
+"French",
+"Italian"
+],
+"P674": [
+"Daniel Brauer",
+"Un Tavernier",
+"Henri de Bruges",
+"Carlos",
+"Sandoval",
+"Le Duc d'Albe",
+"Hélène d'Egmont"
+],
+"P1191": [
+"1882-03-22T00:00:00Z"
+],
+"P1476": [
+"Il duca d'Alba"
+],
+"P4647": [
+"Teatro Tordinona"
+],
+"_description": "opera by Gaetano Donizetti",
+"_enwiki": "Le Duc d'Albe"
+},
+"Q578706": {
+"_label": "L'amico Fritz",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Pietro Mascagni"
+],
+"P87": [
+"Nicola Daspuro"
+],
+"P136": [
+"opera",
+"commedia lirica"
+],
+"P144": [
+"L'ami Fritz"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Fritz Kobus",
+"Suzel",
+"Beppe",
+"Hanezò",
+"Federico",
+"David",
+"Caterina"
+],
+"P1191": [
+"1891-10-31T00:00:00Z"
+],
+"P1476": [
+"L’amico Fritz"
+],
+"P4647": [
+"Teatro dell'Opera di Roma"
+],
+"_description": "opera by Pietro Mascagni",
+"_enwiki": "L'amico Fritz"
+},
+"Q579026": {
+"_label": "The Golden Cockerel",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Nikolai Rimsky-Korsakov"
+],
+"P87": [
+"Vladimir Belski"
+],
+"P136": [
+"fairy tale"
+],
+"P144": [
+"The Tale of the Golden Cockerel"
+],
+"P407": [
+"Russian"
+],
+"P571": [
+"1908-01-01T00:00:00Z"
+],
+"P674": [
+"Amelfa",
+"Astrologer",
+"Tsaritsa of Shemakha (Шемаханская царица)",
+"Golden Cockerel (Золотой петушок)",
+"Tsar Dodon (Царь Додон)",
+"Tsarevich Gvidon (Царевич Гвидон)",
+"Tsarevich Afron (Царевич Афрон)",
+"General Polkan"
+],
+"P1191": [
+"1909-10-07T00:00:00Z"
+],
+"P1476": [
+"Золотой петушок"
+],
+"P4647": [
+"Private Opera"
+],
+"_description": "opera by Nikolai Rimsky-Korsakov",
+"_enwiki": "The Golden Cockerel"
+},
+"Q5826328": {
+"_label": "El puñao de rosas",
+"P31": [
+"literary work",
+"dramatico-musical work",
+"musical work/composition"
+],
+"P86": [
+"Ruperto Chapí"
+],
+"P87": [
+"Carlos Arniches",
+"Ramón Asensio Mas"
+],
+"P136": [
+"zarzuela"
+],
+"P407": [
+"Spanish"
+],
+"P4647": [
+"Teatro Apolo"
+],
+"_description": "zarzuela by Ruperto Chapí (1902)",
+"_enwiki": "El puñao de rosas"
+},
+"Q5996065": {
+"_label": "Funeral March of a Marionette",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Charles Gounod"
+],
+"P571": [
+"1872-01-01T00:00:00Z"
+],
+"P826": [
+"D minor"
+],
+"_description": "composition for solo piano by Charles Gounod",
+"_enwiki": "Funeral March of a Marionette"
+},
+"Q6011428": {
+"_label": "In a Monastery Garden",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Albert Ketèlbey"
+],
+"P407": [
+"English"
+],
+"_description": "song composed by Albert Ketèlbey",
+"_enwiki": "In a Monastery Garden"
+},
+"Q6021703": {
+"_label": "Indian Summer",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Victor Herbert"
+],
+"P175": [
+"Tommy Dorsey"
+],
+"P407": [
+"English"
+],
+"P676": [
+"Al Dubin"
+],
+"P1476": [
+"Indian Summer"
+],
+"_description": "original song composed by Victor Herbert, lyrics by Al Dubin",
+"_enwiki": "Indian Summer (Victor Herbert song)"
+},
+"Q61422097": {
+"_label": "Trepak (disambiguation)",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Trepak (disambiguation)"
+},
+"Q6149758": {
+"_label": "Tarantelle in A-flat major, Op. 43",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P144": [
+"La Danza"
+],
+"P361": [
+"Miscellaneous compositions by Chopin"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1841-06-01T00:00:00Z"
+],
+"P826": [
+"A-flat major"
+],
+"P1476": [
+"Tarantelle in A-flat major, op. 43"
+],
+"_description": "short piano piece in tarantella form, composed by Frédéric Chopin",
+"_enwiki": "Tarantelle (Chopin)"
+},
+"Q6150784": {
+"_label": "Toreador Song",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Georges Bizet"
+],
+"P87": [
+"Ludovic Halévy",
+"Henri Meilhac"
+],
+"P361": [
+"Carmen"
+],
+"P407": [
+"French"
+],
+"P826": [
+"A-flat major"
+],
+"P1476": [
+"Votre toast, je peux vous le rendre"
+],
+"_description": "aria from from the opera Carmen by Georges Bizet; popular name for \"Votre toast, je peux vous le rendre\"",
+"_enwiki": "Toreador Song"
+},
+"Q6461139": {
+"_label": "La Basoche",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"André Messager"
+],
+"P87": [
+"Albert Carré"
+],
+"P136": [
+"opera",
+"opéra comique"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1890-05-30T00:00:00Z"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "opera",
+"_enwiki": "La Basoche"
+},
+"Q64710957": {
+"_label": "Q64710957",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Strauss II"
+],
+"P136": [
+"quadrille"
+],
+"_description": null
+},
+"Q6508079": {
+"_label": "Le petit duc",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Charles Lecocq"
+],
+"P87": [
+"Ludovic Halévy",
+"Henri Meilhac"
+],
+"P136": [
+"opéra comique"
+],
+"P407": [
+"French"
+],
+"P1191": [
+"1878-01-25T00:00:00Z"
+],
+"P4647": [
+"Théâtre de la Renaissance"
+],
+"_description": "opéra comique by Charles Lecocq",
+"_enwiki": "Le Petit Duc"
+},
+"Q6529845": {
+"_label": "Les Patineurs",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Émile Waldteufel"
+],
+"P407": [
+"no linguistic content"
+],
+"P571": [
+"1882-01-01T00:00:00Z"
+],
+"P1476": [
+"Les patineurs"
+],
+"_description": "waltz by Émile Waldteufel",
+"_enwiki": "Les Patineurs (waltz)"
+},
+"Q66311909": {
+"_label": "O Holy Night",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Adolphe Adam"
+],
+"P144": [
+"O Holy Night"
+],
+"P407": [
+"English"
+],
+"P676": [
+"Placide Cappeau"
+],
+"P1476": [
+"O Holy Night"
+],
+"_description": "musical arrangement by John Milford Rutter"
+},
+"Q6631712": {
+"_label": "list of operas by Alessandro Scarlatti",
+"P31": [
+"Wikimedia music-related list"
+],
+"_description": "Wikimedia list article",
+"_enwiki": "List of operas by Alessandro Scarlatti"
+},
+"Q663761": {
+"_label": "Les préludes",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Liszt"
+],
+"P136": [
+"symphonic poem"
+],
+"_description": "musical composition",
+"_enwiki": "Les Préludes"
+},
+"Q669382": {
+"_label": "Linda di Chamounix",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Gaetano Donizetti"
+],
+"P87": [
+"Gaetano Rossi"
+],
+"P136": [
+"opera",
+"opera semiseria"
+],
+"P407": [
+"Italian"
+],
+"P674": [
+"Linda",
+"Carlo",
+"Pierotto",
+"Prefect",
+"Marquis de Boisfleury",
+"Maddalena",
+"Intendant",
+"Antonio"
+],
+"P1191": [
+"1842-05-19T00:00:00Z"
+],
+"P1476": [
+"Linda di Chamounix"
+],
+"P4647": [
+"Theater am Kärntnertor"
+],
+"_description": "opera by Gaetano Donizetti and Gaetano Rossi",
+"_enwiki": "Linda di Chamounix"
+},
+"Q674477": {
+"_label": "Gretchen am Spinnrade",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1814-10-19T00:00:00Z"
+],
+"P676": [
+"Johann Wolfgang von Goethe"
+],
+"_description": "song composed by Franz Schubert",
+"_enwiki": "Gretchen am Spinnrade"
+},
+"Q6799062": {
+"_label": "Mazurkas, Op. 7",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P136": [
+"mazurka"
+],
+"P361": [
+"Mazurkas"
+],
+"P571": [
+"1830-01-01T00:00:00Z"
+],
+"P1476": [
+"Mazurkas, piano, op. 7"
+],
+"_description": "Set of Polish musical compositions by Frederic Chopin",
+"_enwiki": "Mazurkas, Op. 7 (Chopin)"
+},
+"Q6821045": {
+"_label": "Mes amis, écoutez l'histoire",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Adolphe Adam"
+],
+"_description": "a tenor aria in Adolphe Adam's 1836 opera \"Le postillon de Lonjumeau\"",
+"_enwiki": "Mes amis, écoutez l'histoire"
+},
+"Q690835": {
+"_label": "Oberon",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Carl Maria von Weber"
+],
+"P87": [
+"James Planché"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Oberon"
+],
+"P407": [
+"English"
+],
+"P674": [
+"Oberon",
+"Titania",
+"Sir Huon of Bordeaux",
+"Sherasmin",
+"Haroun al Rachid",
+"Reiza",
+"Fatima",
+"Two mermaids",
+"Babekan",
+"Almanzor",
+"Roshana",
+"Abdallah"
+],
+"P921": [
+"Oberon"
+],
+"P1191": [
+"1826-04-12T00:00:00Z"
+],
+"P1476": [
+"Oberon"
+],
+"P4647": [
+"Royal Opera House",
+"Theatre Royal, Covent Garden"
+],
+"_description": "opera by Carl Maria von Weber",
+"_enwiki": "Oberon (Weber)"
+},
+"Q6957204": {
+"_label": "Nacht und Träume",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"Romantic music"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1823-01-01T00:00:00Z"
+],
+"P676": [
+"Matthäus Casimir von Collin"
+],
+"P826": [
+"B major"
+],
+"P1476": [
+"Nacht und Träume, D. 827"
+],
+"_description": "Lied composed by Franz Schubert",
+"_enwiki": "Nacht und Träume"
+},
+"Q7070017": {
+"_label": "Nur wer die Sehnsucht kennt",
+"P31": [
+"literary work"
+],
+"P50": [
+"Johann Wolfgang von Goethe"
+],
+"P407": [
+"German"
+],
+"P1476": [
+"Nur wer die Sehnsucht kennt"
+],
+"_description": "poem written by Johann Wolfgang von Goethe",
+"_enwiki": "Nur wer die Sehnsucht kennt"
+},
+"Q71383": {
+"_label": "Q71383",
+"P19": [
+"Copenhagen"
+],
+"P20": [
+"Weimar"
+],
+"P27": [
+"Belgium",
+"Kingdom of Denmark"
+],
+"P31": [
+"human"
+],
+"P69": [
+"Royal Conservatory of Brussels"
+],
+"P136": [
+"opera"
+],
+"P166": [
+"Prix de Rome"
+],
+"P569": [
+"1830-04-13T00:00:00Z"
+],
+"P570": [
+"1904-01-15T00:00:00Z"
+],
+"_description": "composer, conductor (1830-1904)",
+"_enwiki": "Eduard Lassen",
+"_relatives": []
+},
+"Q722599": {
+"_label": "Rhapsody in Blue",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"George Gershwin"
+],
+"P136": [
+"classical music",
+"rhapsody"
+],
+"P175": [
+"George Gershwin",
+"Eumir Deodato"
+],
+"P407": [
+"no linguistic content"
+],
+"P1191": [
+"1924-02-12T00:00:00Z"
+],
+"P1476": [
+"Rhapsody in Blue"
+],
+"P4647": [
+"Aeolian Hall"
+],
+"_description": "1924 composition by George Gershwin",
+"_enwiki": "Rhapsody in Blue"
+},
+"Q723407": {
+"_label": "Salome",
+"P31": [
+"literary work",
+"dramatico-musical work"
+],
+"P86": [
+"Richard Strauss"
+],
+"P87": [
+"Richard Strauss",
+"Hedwig Lachmann"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Salome"
+],
+"P407": [
+"German"
+],
+"P674": [
+"Herodes",
+"Herodias",
+"Salome",
+"Jochanaan (John the Baptist)",
+"Narraboth",
+"The Page of Herodias",
+"5 Jews",
+"2 Nazarene",
+"2 soldier",
+"A Cappadocian",
+"A slave"
+],
+"P1191": [
+"1905-12-09T00:00:00Z"
+],
+"P1476": [
+"Salomé",
+"Salome"
+],
+"P4647": [
+"Semperoper"
+],
+"_description": "opera by Richard Strauss",
+"_enwiki": "Salome (opera)"
+},
+"Q723941": {
+"_label": "Don Pasquale",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Gaetano Donizetti"
+],
+"P87": [
+"Giovanni Ruffini",
+"Michele Accursi"
+],
+"P136": [
+"opera",
+"opera buffa"
+],
+"P144": [
+"Ser Marcantonio"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1842-01-01T00:00:00Z"
+],
+"P674": [
+"Don Pasquale",
+"Ernesto",
+"Norina",
+"Dr Malatesta",
+"Carlino",
+"Un notaire"
+],
+"P840": [
+"Rome"
+],
+"P1191": [
+"1843-01-03T00:00:00Z"
+],
+"P1476": [
+"Don Pasquale"
+],
+"P4647": [
+"Comédie-Italienne"
+],
+"_description": "opera by Gaetano Donizetti",
+"_enwiki": "Don Pasquale"
+},
+"Q729709": {
+"_label": "Rusalka",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Alexander Dargomyzhsky"
+],
+"P87": [
+"Alexander Dargomyzhsky"
+],
+"P144": [
+"Rusalka"
+],
+"P407": [
+"Russian"
+],
+"P571": [
+"1848-01-01T00:00:00Z"
+],
+"P1191": [
+"1856-05-15T00:00:00Z"
+],
+"P1476": [
+"Русалка"
+],
+"P1877": [
+"Alexander Pushkin"
+],
+"P4647": [
+"Mariinsky Theatre"
+],
+"_description": "opera by Alexander Dargomyzhsky",
+"_enwiki": "Rusalka (Dargomyzhsky)"
+},
+"Q7382488": {
+"_label": "Rustic Wedding Symphony",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Karl Goldmark"
+],
+"P826": [
+"E-flat major"
+],
+"_description": "musical work composed by Karl Goldmark",
+"_enwiki": "Rustic Wedding Symphony"
+},
+"Q740077": {
+"_label": "Halfdan Kjerulf",
+"P19": [
+"Christiania"
+],
+"P20": [
+"Christiania"
+],
+"P22": [
+"Peder Kjerulf"
+],
+"P27": [
+"Norway"
+],
+"P31": [
+"human"
+],
+"P69": [
+"University of Oslo"
+],
+"P119": [
+"Vår Frelsers gravlund"
+],
+"P136": [
+"classical music"
+],
+"P569": [
+"1815-09-17T00:00:00Z"
+],
+"P570": [
+"1868-08-11T00:00:00Z"
+],
+"P800": [
+"Troubadouren",
+"Vejviseren synger"
+],
+"P802": [
+"Erika Nissen",
+"Marie Dührendahl",
+"Gina Sandberg",
+"Ida Lie"
+],
+"P1303": [
+"piano"
+],
+"P3373": [
+"Theodor Kjerulf",
+"Hjalmar Kjerulf",
+"Ida Kjerulf",
+"Axel Kjerulf"
+],
+"_description": "Norwegian composer (1815–1868)",
+"_enwiki": "Halfdan Kjerulf",
+"_relatives": []
+},
+"Q751371": {
+"_label": "Manon Lescaut",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Daniel François Esprit Auber"
+],
+"P87": [
+"Eugène Scribe"
+],
+"P136": [
+"opéra comique"
+],
+"P144": [
+"Manon Lescaut"
+],
+"P407": [
+"French"
+],
+"P571": [
+"1830-01-01T00:00:00Z"
+],
+"P1191": [
+"1856-02-23T00:00:00Z"
+],
+"P4647": [
+"Opéra-Comique"
+],
+"_description": "opéra comique by Daniel-François-Esprit Auber",
+"_enwiki": "Manon Lescaut (Auber)"
+},
+"Q7559327": {
+"_label": "Sombre forêt",
+"P31": [
+"musical work/composition"
+],
+"P361": [
+"William Tell"
+],
+"_description": "aria",
+"_enwiki": "Sombre forêt"
+},
+"Q7561126": {
+"_label": "Song of India",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "Song of India"
+},
+"Q7561359": {
+"_label": "Songs My Mother Taught Me",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Antonín Dvořák"
+],
+"P676": [
+"Adolf Heyduk"
+],
+"_description": "art song composed by Antonín Dvořák",
+"_enwiki": "Songs My Mother Taught Me (Dvořák)"
+},
+"Q7591878": {
+"_label": "St. Thomas' Peace Garden",
+"P31": [
+"park",
+"square",
+"public space",
+"peace garden"
+],
+"_description": "public park in Birmingham, England",
+"_enwiki": "St Thomas' Peace Garden"
+},
+"Q7623961": {
+"_label": "String Quintet in E major",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Luigi Boccherini"
+],
+"P826": [
+"E major"
+],
+"P1476": [
+"Quintette à cordes opus 11 n°5"
+],
+"_description": "1775 quintet by Luigi Boccherini",
+"_enwiki": "String Quintet No. 5 (Boccherini)"
+},
+"Q769763": {
+"_label": "Nocturnes",
+"P31": [
+"group of musical works"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P361": [
+"list of compositions by Frédéric Chopin by genre"
+],
+"_description": "by Chopin",
+"_enwiki": "Nocturnes (Chopin)"
+},
+"Q7754171": {
+"_label": "The Nightingale and the Rose",
+"P31": [
+"Wikimedia disambiguation page"
+],
+"_description": "Wikimedia disambiguation page",
+"_enwiki": "The Nightingale and the Rose"
+},
+"Q7759898": {
+"_label": "The Red Mill",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Victor Herbert"
+],
+"P87": [
+"Henry Blossom"
+],
+"P676": [
+"Henry Blossom"
+],
+"_description": "opera by Victor Herbert",
+"_enwiki": "The Red Mill"
+},
+"Q7764510": {
+"_label": "The Siren",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Leo Fall"
+],
+"P87": [
+"Leo Stein"
+],
+"P674": [
+"Armand, Marquis de Ravaillac",
+"Lolotte",
+"Baron Siegfried Bazilos",
+"Robertine",
+"Pepi",
+"Grion",
+"Alberta",
+"Freda",
+"Magda",
+"Clarisse",
+"Mimi",
+"Toni"
+],
+"P676": [
+"Harry B. Smith"
+],
+"_description": "musical",
+"_enwiki": "The Siren (musical)"
+},
+"Q77901176": {
+"_label": "Love Me, Alfredo!",
+"P31": [
+"film"
+],
+"P86": [
+"Giuseppe Verdi"
+],
+"P136": [
+"drama film",
+"musical film"
+],
+"P840": [
+"Milan"
+],
+"_description": "1940 film directed by Carmine Gallone",
+"_enwiki": "Love Me, Alfredo!"
+},
+"Q779631": {
+"_label": "Louis Ganne",
+"P19": [
+"Buxières-les-Mines"
+],
+"P20": [
+"rue Brochant"
+],
+"P27": [
+"France"
+],
+"P31": [
+"human"
+],
+"P69": [
+"Conservatoire de Paris"
+],
+"P119": [
+"Saint-Ouen Cemetery"
+],
+"P136": [
+"opera"
+],
+"P166": [
+"Knight of the Legion of Honour",
+"Knight of the Order of Saint-Charles",
+"Officier de l'Instruction publique",
+"Knight's Cross of the Order of Franz Joseph"
+],
+"P551": [
+"Monte Carlo"
+],
+"P569": [
+"1862-04-05T00:00:00Z"
+],
+"P570": [
+"1923-07-13T00:00:00Z"
+],
+"P1066": [
+"Jules Massenet",
+"Théodore Dubois"
+],
+"_description": "French composer (1862-1923)",
+"_enwiki": "Louis Ganne",
+"_relatives": []
+},
+"Q792443": {
+"_label": "Belisario",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Gaetano Donizetti"
+],
+"P87": [
+"Salvadore Cammarano"
+],
+"P136": [
+"opera",
+"opera seria"
+],
+"P144": [
+"Bélisaire"
+],
+"P407": [
+"Italian"
+],
+"P840": [
+"Byzantium"
+],
+"P1191": [
+"1836-02-04T00:00:00Z"
+],
+"P1476": [
+"Belisario"
+],
+"P4647": [
+"Teatro La Fenice"
+],
+"_description": "opera seria in three acts by Gaetano Donizetti",
+"_enwiki": "Belisario"
+},
+"Q794233": {
+"_label": "Betly, o sia La capanna svizzera",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Gaetano Donizetti"
+],
+"P87": [
+"Gaetano Donizetti"
+],
+"P136": [
+"opera",
+"dramma giocoso"
+],
+"P144": [
+"Le chalet"
+],
+"P407": [
+"Italian"
+],
+"P840": [
+"Switzerland"
+],
+"P1191": [
+"1836-08-24T00:00:00Z"
+],
+"P4647": [
+"Teatro Nuovo"
+],
+"_description": "opera giocosa by Gaetano Donizetti",
+"_enwiki": "Betly"
+},
+"Q7998912": {
+"_label": "Wiegenlied, D. 498",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Franz Schubert"
+],
+"P136": [
+"lullaby"
+],
+"P407": [
+"German"
+],
+"P571": [
+"1816-11-01T00:00:00Z"
+],
+"_description": "song composed by Franz Schubert",
+"_enwiki": "Wiegenlied, D 498 (Schubert)"
+},
+"Q8078499": {
+"_label": "Étincelles",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Moritz Moszkowski"
+],
+"P136": [
+"piano piece in one movement"
+],
+"P571": [
+"1886-01-01T00:00:00Z"
+],
+"P826": [
+"B-flat major"
+],
+"P1476": [
+"Étincelles"
+],
+"_description": "1886 piano piece composed by Moritz Moszkowski",
+"_enwiki": "Étincelles (Moszkowski)"
+},
+"Q831255": {
+"_label": "Rusalka",
+"P31": [
+"dramatico-musical work"
+],
+"P50": [
+"Antonín Dvořák",
+"Jaroslav Kvapil"
+],
+"P86": [
+"Antonín Dvořák"
+],
+"P87": [
+"Jaroslav Kvapil"
+],
+"P407": [
+"Czech"
+],
+"P571": [
+"1900-01-01T00:00:00Z"
+],
+"P674": [
+"3 wood sprites",
+"Vodník",
+"Rusalka",
+"Ježibaba",
+"Hunter",
+"The prince",
+"Gamekeeper",
+"Turnspit/Kitchen boy",
+"The foreign princess",
+"Premier esprit des bois",
+"Second esprit des bois",
+"Troisième esprit des bois"
+],
+"P1191": [
+"1901-03-31T00:00:00Z"
+],
+"P1476": [
+"Rusalka"
+],
+"P4647": [
+"main building of the National Theatre in Prague"
+],
+"_description": "opera by Antonín Dvořák",
+"_enwiki": "Rusalka (opera)"
+},
+"Q831564": {
+"_label": "Rákóczi March",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"http://www.wikidata.org/.well-known/genid/c2e788598be5a6c0d416002a6e4fcb25"
+],
+"P136": [
+"march"
+],
+"_description": "musical composition",
+"_enwiki": "Rákóczi March"
+},
+"Q831852": {
+"_label": "Coppélia",
+"P31": [
+"ballet"
+],
+"P86": [
+"Léo Delibes"
+],
+"P87": [
+"Charles Nuitter"
+],
+"P136": [
+"comic ballet"
+],
+"P144": [
+"The Sandman"
+],
+"P1191": [
+"1870-05-25T00:00:00Z"
+],
+"P1476": [
+"Coppélia"
+],
+"_description": "comic ballet by Léo Delibes",
+"_enwiki": "Coppélia"
+},
+"Q85231671": {
+"_label": "Chanson triste",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P136": [
+"classical music"
+],
+"P361": [
+"12 Pieces, Op. 40"
+],
+"P407": [
+"no linguistic content"
+],
+"P826": [
+"G minor"
+],
+"P1476": [
+"Chanson triste"
+],
+"_description": "composition by Pyotr Ilyich Tchaikovsky, part of Twelve Pieces for Piano"
+},
+"Q85233247": {
+"_label": "Chant sans paroles",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P136": [
+"classical music"
+],
+"P361": [
+"12 Pieces, Op. 40"
+],
+"P407": [
+"no linguistic content"
+],
+"P826": [
+"A minor"
+],
+"P1476": [
+"Chant sans paroles"
+],
+"_description": "composition by Pyotr Ilyich Tchaikovsky, part of Twelve Pieces for Piano"
+},
+"Q85756843": {
+"_label": "Die Himmel rühmen des Ewigen Ehre",
+"P31": [
+"musical work/composition"
+],
+"_description": "religious musical composition by Beethoven",
+"_enwiki": "Die Himmel rühmen des Ewigen Ehre"
+},
+"Q85776191": {
+"_label": "Legend",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P144": [
+"Roses and Thorns"
+],
+"P361": [
+"Sixteen Songs for Children"
+],
+"P407": [
+"Russian"
+],
+"P571": [
+"1883-01-01T00:00:00Z"
+],
+"P676": [
+"Aleksey Pleshcheyev"
+],
+"P1476": [
+"Legenda"
+],
+"_description": "song by Pyotr Ilyich Tchaikovsky",
+"_enwiki": "Legend (Tchaikovsky)"
+},
+"Q864665": {
+"_label": "Annie Laurie",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Alicia Ann Spottiswoode"
+],
+"P138": [
+"Annie Laurie"
+],
+"P407": [
+"English"
+],
+"P676": [
+"Alicia Ann Spottiswoode",
+"William Douglas"
+],
+"P1476": [
+"Annie Laurie"
+],
+"_description": "Scottish song",
+"_enwiki": "Annie Laurie"
+},
+"Q881398": {
+"_label": "Blanche Arral",
+"P19": [
+"Liège"
+],
+"P20": [
+"Palisades Park"
+],
+"P27": [
+"Belgium"
+],
+"P31": [
+"human"
+],
+"P412": [
+"soprano"
+],
+"P569": [
+"1864-10-10T00:00:00Z"
+],
+"P570": [
+"1945-03-03T00:00:00Z"
+],
+"P1303": [
+"voice"
+],
+"_description": "singer (1864–1945)",
+"_enwiki": "Blanche Arral",
+"_relatives": []
+},
+"Q899738": {
+"_label": "Il trittico",
+"P31": [
+"opera cycle"
+],
+"P86": [
+"Giacomo Puccini"
+],
+"P87": [
+"Giuseppe Adami"
+],
+"P407": [
+"Italian"
+],
+"P571": [
+"1918-01-01T00:00:00Z"
+],
+"P1191": [
+"1918-12-14T00:00:00Z"
+],
+"P1476": [
+"Il trittico"
+],
+"P4647": [
+"Metropolitan Opera House"
+],
+"_description": "operas by Giacomo Puccini",
+"_enwiki": "Il trittico"
+},
+"Q907976": {
+"_label": "Der Corregidor",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Hugo Wolf"
+],
+"P87": [
+"Rosa Mayreder"
+],
+"P407": [
+"German"
+],
+"P674": [
+"Don Eugenio de Zuniga",
+"Donna Mercedes",
+"Juan Lopez",
+"Pedro",
+"Tonuelo",
+"Tio Lukas",
+"Frasquita",
+"A neighbour",
+"Repela",
+"Manuela",
+"Duenna"
+],
+"P1191": [
+"1896-06-07T00:00:00Z"
+],
+"P4647": [
+"National Theatre Mannheim"
+],
+"_description": "opera by Hugo Wolf",
+"_enwiki": "Der Corregidor"
+},
+"Q910567": {
+"_label": "Sadko",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Nikolai Rimsky-Korsakov"
+],
+"P87": [
+"Nikolai Rimsky-Korsakov"
+],
+"P144": [
+"Sadko"
+],
+"P407": [
+"Russian"
+],
+"P674": [
+"Sadko",
+"Foma Nazarich",
+"Luka Zinovich",
+"Lyubava Buslayevna",
+"Nezhata",
+"Duda",
+"Sopel",
+"The Varangian",
+"The Indian",
+"The Venetian",
+"Ocean-Sea",
+"The Apparition"
+],
+"P1191": [
+"1898-01-19T00:00:00Z"
+],
+"P1476": [
+"Садко"
+],
+"P4647": [
+"Private Opera"
+],
+"_description": "opera by Nikolai Rimsky-Korsakov",
+"_enwiki": "Sadko (opera)"
+},
+"Q922953": {
+"_label": "Marche Slave",
+"P31": [
+"programme music",
+"musical work/composition"
+],
+"P86": [
+"Pyotr Ilyich Tchaikovsky"
+],
+"P144": [
+"First Serbian–Ottoman War"
+],
+"P571": [
+"1876-09-01T00:00:00Z"
+],
+"P826": [
+"B-flat minor"
+],
+"P1191": [
+"1876-11-17T00:00:00Z"
+],
+"_description": "orchestral Tone poem by Pyotr Ilyich Tchaikovsky",
+"_enwiki": "Marche slave"
+},
+"Q927503": {
+"_label": "Aleko",
+"P31": [
+"dramatico-musical work",
+"musical work/composition"
+],
+"P86": [
+"Sergei Rachmaninoff"
+],
+"P87": [
+"Vladimir Nemirovich-Danchenko"
+],
+"P136": [
+"verguismo"
+],
+"P144": [
+"The Gypsies"
+],
+"P407": [
+"Russian"
+],
+"P571": [
+"1892-01-01T00:00:00Z"
+],
+"P1191": [
+"1893-04-27T00:00:00Z"
+],
+"P1476": [
+"Алеко"
+],
+"P4647": [
+"Bolshoi Theatre"
+],
+"_description": "opera by Sergei Rachmaninoff",
+"_enwiki": "Aleko (Rachmaninoff)"
+},
+"Q935151": {
+"_label": "Air on the G String",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Johann Sebastian Bach",
+"August Wilhelmj"
+],
+"P144": [
+"Suite No. 3"
+],
+"P571": [
+"1871-01-01T00:00:00Z"
+],
+"_description": "musical composition",
+"_enwiki": "Air on the G String"
+},
+"Q935669": {
+"_label": "Mefistofele",
+"P31": [
+"dramatico-musical work"
+],
+"P86": [
+"Arrigo Boito"
+],
+"P87": [
+"Arrigo Boito"
+],
+"P136": [
+"opera"
+],
+"P144": [
+"Faust"
+],
+"P407": [
+"Italian"
+],
+"P1191": [
+"1868-03-05T00:00:00Z"
+],
+"P1476": [
+"Mefistofele"
+],
+"P4647": [
+"Milan",
+"La Scala"
+],
+"_description": "opera by Arrigo Boito",
+"_enwiki": "Mefistofele"
+},
+"Q9397723": {
+"_label": "Życzenie",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Frédéric Chopin"
+],
+"P136": [
+"Romantic music",
+"Lied"
+],
+"P361": [
+"Pieśni, Op. posth. 74"
+],
+"P407": [
+"Polish"
+],
+"P571": [
+"1829-01-01T00:00:00Z"
+],
+"P676": [
+"Stefan Witwicki"
+],
+"P826": [
+"G major"
+],
+"P1476": [
+"Życzenie, op. 74 n. 1"
+],
+"_description": "Lied composed by Frédéric Chopin with lyrics by Stefan Witwicki"
+},
+"Q952481": {
+"_label": "Valse triste",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Jean Sibelius"
+],
+"P407": [
+"no linguistic content"
+],
+"P1476": [
+"Valse triste"
+],
+"_description": "short orchestral work composed by Jean Sibelius",
+"_enwiki": "Valse triste"
+},
+"Q960366": {
+"_label": "list of compositions by Wolfgang Amadeus Mozart",
+"P31": [
+"Wikimedia list of musical works by composer"
+],
+"_description": "Wikimedia list of musical works by composer",
+"_enwiki": "List of compositions by Wolfgang Amadeus Mozart"
+},
+"Q960617": {
+"_label": "Flower Duet",
+"P31": [
+"musical work/composition"
+],
+"P86": [
+"Léo Delibes"
+],
+"P87": [
+"Edmond Gondinet"
+],
+"P361": [
+"Lakmé"
+],
+"P407": [
+"French"
+],
+"P826": [
+"B major"
+],
+"_description": "aria from Léo Delibes's opera Lakmé",
+"_enwiki": "Dôme épais le jasmin"
 }
 }
