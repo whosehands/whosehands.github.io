@@ -2654,6 +2654,42 @@
 "lvl": 3
 }
 ],
+"Blanche Arral": [
+{
+"t": "{Who} was born in Liège",
+"lvl": 3
+}
+],
+"Florence Hinkle": [
+{
+"t": "{Who} was married to Herbert Witherspoon, an opera singer",
+"lvl": 1
+},
+{
+"t": "{Who} studied with Oscar Saenger",
+"lvl": 1
+},
+{
+"t": "{Who} was born in Columbia",
+"lvl": 3
+}
+],
+"William Robyn": [
+{
+"t": "{Who}'s sibling was Henry, a composer and conductor",
+"lvl": 1
+},
+{
+"t": "{Who} was born in Emmerich am Rhein",
+"lvl": 3
+}
+],
+"Charles Albert Baker": [
+{
+"t": "{Who} was born in Akron",
+"lvl": 3
+}
+],
 "Sergei Rachmaninoff": [
 {
 "t": "{Who} was married to Natalya Satina, a pianist",
@@ -2681,6 +2717,28 @@
 },
 {
 "t": "{Who} was born in Semenovo",
+"lvl": 3
+}
+],
+"Dinh Gilly": [
+{
+"t": "{Who} was married to Cécile, an opera singer and music educator",
+"lvl": 1
+},
+{
+"t": "{Who} was married to Edith Furmedge, a singer and musician",
+"lvl": 1
+},
+{
+"t": "{Who} was the parent of Renée, a singer and musician",
+"lvl": 1
+},
+{
+"t": "{Who} studied at the Conservatoire de Paris",
+"lvl": 2
+},
+{
+"t": "{Who} was born in Algiers",
 "lvl": 3
 }
 ]
@@ -6652,6 +6710,108 @@
 "lvl": 3
 }
 ],
+"Alessandro Scarlatti": [
+{
+"t": "{Composer} was the parent of Domenico, a composer and pianist",
+"lvl": 1
+},
+{
+"t": "{Composer} was the parent of Pietro Filippo, a composer and organist",
+"lvl": 1
+},
+{
+"t": "{Composer}'s sibling was Francesco, a composer",
+"lvl": 1
+},
+{
+"t": "{Composer} taught Francesco Geminiani and Francesco Durante",
+"lvl": 1
+},
+{
+"t": "{Composer} studied with Giacomo Carissimi and Vincenzo Amato",
+"lvl": 1
+},
+{
+"t": "{Composer} is known for Griselda and Stabat Mater",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Palermo",
+"lvl": 3
+}
+],
+"Louis Ganne": [
+{
+"t": "{Composer} studied with Jules Massenet and Théodore Dubois",
+"lvl": 1
+},
+{
+"t": "{Composer} studied at the Conservatoire de Paris",
+"lvl": 2
+},
+{
+"t": "{Composer} worked in Monte Carlo",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Buxières-les-Mines",
+"lvl": 3
+}
+],
+"Irving Berlin": [
+{
+"t": "{Composer} was married to Dorothy Goetz, a singer",
+"lvl": 1
+},
+{
+"t": "{Composer} was the parent of Mary Ellin Barrett, a critic",
+"lvl": 1
+},
+{
+"t": "{Composer} received the Grammy Lifetime Achievement Award",
+"lvl": 1
+},
+{
+"t": "{Composer} was a member of the American Society of Composers, Authors and Publishers",
+"lvl": 2
+},
+{
+"t": "{Composer} worked in New York City",
+"lvl": 2
+},
+{
+"t": "{Composer} is known for Blue Skies and White Christmas",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Tyumen",
+"lvl": 3
+}
+],
+"Gaetano Braga": [
+{
+"t": "{Composer} studied with Saverio Mercadante",
+"lvl": 1
+},
+{
+"t": "{Composer} was born in Giulianova",
+"lvl": 3
+}
+],
+"Eduard Lassen": [
+{
+"t": "{Composer} received the Prix de Rome",
+"lvl": 1
+},
+{
+"t": "{Composer} studied at the Royal Conservatory of Brussels",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Copenhagen",
+"lvl": 3
+}
+],
 "Landon Ronald": [
 {
 "t": "{Composer}'s father was Henry Russell, a composer and singer",
@@ -6663,6 +6823,134 @@
 },
 {
 "t": "{Composer} was born in London",
+"lvl": 3
+}
+],
+"Xavier Leroux": [
+{
+"t": "{Composer} was married to Meyrianne Héglon, a musician and opera vocal coach",
+"lvl": 1
+},
+{
+"t": "{Composer} taught Jules Mouquet and Robert Casadesus",
+"lvl": 1
+},
+{
+"t": "{Composer} received the Prix de Rome",
+"lvl": 1
+},
+{
+"t": "{Composer} studied with Jules Massenet and Théodore Dubois",
+"lvl": 1
+},
+{
+"t": "{Composer} studied at the Conservatoire de Paris",
+"lvl": 2
+},
+{
+"t": "{Composer} worked at the Conservatoire de Paris",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Velletri",
+"lvl": 3
+}
+],
+"Halfdan Kjerulf": [
+{
+"t": "{Composer} taught Erika Nissen and Marie Dührendahl",
+"lvl": 1
+},
+{
+"t": "{Composer} is known for Troubadouren and Vejviseren synger",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Christiania",
+"lvl": 3
+}
+],
+"Edward Elgar": [
+{
+"t": "{Composer} was married to Caroline Alice, a composer",
+"lvl": 1
+},
+{
+"t": "{Composer} received the Royal Philharmonic Society Gold Medal",
+"lvl": 1
+},
+{
+"t": "{Composer} studied with Adolf Pollitzer",
+"lvl": 1
+},
+{
+"t": "{Composer} is known for Enigma Variations and Pomp and Circumstance Marches",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Lower Broadheath",
+"lvl": 3
+}
+],
+"Luigi Boccherini": [
+{
+"t": "{Composer}'s sibling was Giovanni Gastone, a librettist",
+"lvl": 1
+},
+{
+"t": "{Composer} studied with Giovanni Battista Costanzi",
+"lvl": 1
+},
+{
+"t": "{Composer} is known for String Quintet in E major",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Lucca",
+"lvl": 3
+}
+],
+"Adolf Jensen": [
+{
+"t": "{Composer}'s father was Eduard, a singer",
+"lvl": 1
+},
+{
+"t": "{Composer}'s sibling was Gustav, a composer and violinist",
+"lvl": 1
+},
+{
+"t": "{Composer} was born in Königsberg",
+"lvl": 3
+}
+],
+"Ch. de Bériot": [
+{
+"t": "{Composer} was married to Maria Malibran, a composer and singer",
+"lvl": 1
+},
+{
+"t": "{Composer} was the parent of de, a composer and pianist",
+"lvl": 1
+},
+{
+"t": "{Composer} taught Jesús de Monasterio and Julius Eichberg",
+"lvl": 1
+},
+{
+"t": "{Composer} studied with Andre Robberechts and Jean-François Tiby",
+"lvl": 1
+},
+{
+"t": "{Composer} worked at the Royal Conservatory of Brussels",
+"lvl": 2
+},
+{
+"t": "{Composer} worked in Leuven",
+"lvl": 2
+},
+{
+"t": "{Composer} was born in Leuven",
 "lvl": 3
 }
 ]
@@ -8008,6 +8296,12 @@
 "lvl": 3
 }
 ],
+"rubinstein|t|melody": [
+{
+"t": "{It} was written in 1852",
+"lvl": 2
+}
+],
 "beethoven|t|lost over penny rage": [
 {
 "t": "{It} was written in 1795",
@@ -8594,6 +8888,12 @@
 "lvl": 3
 }
 ],
+"herbert|t|mill red": [
+{
+"t": "{It} has words by Henry Blossom and Henry Blossom",
+"lvl": 1
+}
+],
 "mendelssohn-bartholdy|t|dream midsummer night": [
 {
 "t": "{It} was first performed in 1962, at David H. Koch Theater",
@@ -8692,6 +8992,24 @@
 "lvl": 3
 }
 ],
+"lehar|t|eva": [
+{
+"t": "Its characters include Pepita Paquerette and Desirée",
+"lvl": 1
+},
+{
+"t": "{It} has words by Alfred Maria Willner",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1911",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
 "granados|t|goyesca": [
 {
 "t": "{It} was first performed in 1911",
@@ -8701,6 +9019,24 @@
 "puccini|t|lucevan stelle": [
 {
 "t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"borodin|t|igor prince": [
+{
+"t": "Its characters include Yaroslavna and Vladimir Igorevich",
+"lvl": 1
+},
+{
+"t": "{It} has words by Vladimir Stasov",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1890, at Mariinsky Theatre",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
 "lvl": 3
 }
 ],
@@ -9196,6 +9532,46 @@
 "lvl": 3
 }
 ],
+"donizetti|t|don pasquale": [
+{
+"t": "Its characters include Ernesto and Norina",
+"lvl": 1
+},
+{
+"t": "{It} has words by Giovanni Ruffini and Michele Accursi",
+"lvl": 1
+},
+{
+"t": "{It} is based on Ser Marcantonio",
+"lvl": 2
+},
+{
+"t": "{It} is set in Rome",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1843, at Comédie-Italienne",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1842",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"leoncavallo|t|zaza": [
+{
+"t": "{It} was first performed in 1900, at Teatro Lirico",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
 "gomes|t|dice mamma": [
 {
 "t": "{It} was first performed in 1882",
@@ -9514,6 +9890,16 @@
 "lvl": 2
 }
 ],
+"fall|t|siren": [
+{
+"t": "Its characters include Armand, Marquis de Ravaillac and Lolotte",
+"lvl": 1
+},
+{
+"t": "{It} has words by Harry B. Smith",
+"lvl": 1
+}
+],
 "suppe|t|peasant poet": [
 {
 "t": "{It} has words by Karl Swiedack and K. Elmar",
@@ -9554,6 +9940,16 @@
 {
 "t": "{It} is in Italian",
 "lvl": 3
+}
+],
+"thomas|t|raymond": [
+{
+"t": "{It} has words by Adolphe de Leuven and Joseph-Bernard Rosier",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1851, at Opéra-Comique",
+"lvl": 2
 }
 ],
 "auber|t|muette portici": [
@@ -9672,6 +10068,126 @@
 "lvl": 3
 }
 ],
+"suppe|t|donna juanita": [
+{
+"t": "{It} has words by Camillo Walzel and Richard Genée",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1880, at Carltheater",
+"lvl": 2
+}
+],
+"verdi|t|zingara": [
+{
+"t": "{It} has words by Manfredo Maggioni",
+"lvl": 1
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"bellini|t|puritani": [
+{
+"t": "Its characters include Elvira and Lord Arturo Talbo",
+"lvl": 1
+},
+{
+"t": "{It} has words by Carlo Pepoli",
+"lvl": 1
+},
+{
+"t": "{It} is based on Têtes rondes et Cavaliers",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1835, at Comédie-Italienne",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"dargomyzhski|t|rusalka": [
+{
+"t": "{It} has words by Alexander Dargomyzhsky",
+"lvl": 1
+},
+{
+"t": "{It} is based on Alexander Pushkin",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1856, at Mariinsky Theatre",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1848",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
+"lvl": 3
+}
+],
+"chapi|t|el punao rosa": [
+{
+"t": "{It} has words by Carlos Arniches and Ramón Asensio Mas",
+"lvl": 1
+},
+{
+"t": "{It} was first performed at Teatro Apolo",
+"lvl": 2
+},
+{
+"t": "{It} is in Spanish",
+"lvl": 3
+}
+],
+"saint-saens|t|danse macabre": [
+{
+"t": "{It} has words by Henri Cazalis and Henri Cazalis",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1875",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1874",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"waldteufel|t|patineur": [
+{
+"t": "{It} was written in 1882",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"mendelssohn-bartholdy|t|song wing": [
+{
+"t": "{It} has words by Heinrich Heine",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1835",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
 "beethoven|t|5 symphony": [
 {
 "t": "{It} is dedicated to Andrii Rozumovskyi and Joseph Francis, 7th Prince of Lobkowicz",
@@ -9686,6 +10202,32 @@
 "lvl": 2
 }
 ],
+"delibes|t|coppelia": [
+{
+"t": "{It} has words by Charles Nuitter",
+"lvl": 1
+},
+{
+"t": "{It} is based on The Sandman",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1870",
+"lvl": 2
+}
+],
+"sibelius|t|triste valse": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"mozart|t|40 symphony": [
+{
+"t": "{It} was written in 1788",
+"lvl": 2
+}
+],
 "rachmaninoff|t|keycsharpmin prelude": [
 {
 "t": "{It} is dedicated to Anton Arensky",
@@ -9693,6 +10235,84 @@
 },
 {
 "t": "{It} was first performed in 1892",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"marchetti|t|fascination waltz": [
+{
+"t": "{It} has words by Maurice de Féraudy",
+"lvl": 1
+}
+],
+"bach|t|air string": [
+{
+"t": "{It} is based on Suite No. 3",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1871",
+"lvl": 2
+}
+],
+"tchaikovsky|t|keyfmin romance": [
+{
+"t": "{It} was written in 1868",
+"lvl": 2
+}
+],
+"gounod|t|funeral march marionette": [
+{
+"t": "{It} was written in 1872",
+"lvl": 2
+}
+],
+"delibes|t|ballet divertissement pizzicato sylvia": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"chabrier|t|espana rapsodie": [
+{
+"t": "{It} is dedicated to Charles Lamoureux",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1883",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"schubert|t|standchen": [
+{
+"t": "{It} has words by Abraham Voß",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1826",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"herbert|t|indian summer": [
+{
+"t": "{It} has words by Al Dubin",
+"lvl": 1
+}
+],
+"gershwin|t|blue rhapsody": [
+{
+"t": "{It} was first performed in 1924, at Aeolian Hall",
 "lvl": 2
 },
 {
@@ -9730,10 +10350,116 @@
 "lvl": 3
 }
 ],
+"chopin|t|keyfsharpmin mazurka": [
+{
+"t": "{It} was written in 1845",
+"lvl": 2
+}
+],
+"boito|t|mefistofele": [
+{
+"t": "{It} is based on Faust",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1868, at Milan",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"strauss|t|4 lieder": [
+{
+"t": "{It} has words by John Henry Mackay and Heinrich Hart",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1894",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"loewe|t|die uhr": [
+{
+"t": "{It} has words by Johann Gabriel Seidl",
+"lvl": 1
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"schubert|t|der wanderer": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"tchaikovsky|t|marche slave": [
+{
+"t": "{It} is based on First Serbian–Ottoman War",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1876",
+"lvl": 2
+}
+],
 "gounod|t|ave maria": [
 {
 "t": "{It} is based on Hail Mary",
 "lvl": 2
+}
+],
+"dvorak|t|me mother my song taught": [
+{
+"t": "{It} has words by Adolf Heyduk",
+"lvl": 1
+}
+],
+"rossini|t|danza": [
+{
+"t": "{It} has words by Carlo Pepoli",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1835",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"schubert|t|wiegenlied": [
+{
+"t": "{It} was written in 1816",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"tchaikovsky|t|die kennt nur sehnsucht wer": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"gounod|t|serenade": [
+{
+"t": "{It} has words by Victor Hugo",
+"lvl": 1
+},
+{
+"t": "{It} is in French",
+"lvl": 3
 }
 ],
 "debussy|t|beau soir": [
@@ -9816,6 +10542,34 @@
 {
 "t": "{It} is in Italian",
 "lvl": 3
+}
+],
+"dvorak|t|rusalka": [
+{
+"t": "Its characters include 3 wood sprites and Vodník",
+"lvl": 1
+},
+{
+"t": "{It} has words by Jaroslav Kvapil",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1901, at main building of the National Theatre in Prague",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1900",
+"lvl": 2
+},
+{
+"t": "{It} is in Czech",
+"lvl": 3
+}
+],
+"chopin|t|brillante grande keyeflatmaj valse": [
+{
+"t": "{It} was written in 1833",
+"lvl": 2
 }
 ],
 "masse|t|jeannette noce": [
@@ -10414,10 +11168,570 @@
 "lvl": 3
 }
 ],
+"herbert|t|dark kiss": [
+{
+"t": "{It} is based on L'Idiote",
+"lvl": 2
+},
+{
+"t": "{It} is set in Paris",
+"lvl": 2
+}
+],
+"mozart|t|dem die entfuhrung serail": [
+{
+"t": "Its characters include Osmin and Bassa Selim",
+"lvl": 1
+},
+{
+"t": "{It} has words by Gottlieb Stephanie and Christoph Friedrich Bretzner",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1782, at Burgtheater",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1781",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"tchaikovsky|t|1 quartet string": [
+{
+"t": "{It} is dedicated to Sergey Rachinsky",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1871, at Moscow",
+"lvl": 2
+}
+],
+"mozart|t|ah dirai je maman twelve variation vous": [
+{
+"t": "{It} was written in 1781",
+"lvl": 2
+}
+],
+"gluck|t|alceste": [
+{
+"t": "Its characters include Apollo and Admetus",
+"lvl": 1
+},
+{
+"t": "{It} has words by Ranieri de' Calzabigi",
+"lvl": 1
+},
+{
+"t": "{It} is based on Alcestis",
+"lvl": 2
+},
+{
+"t": "{It} is set in Thessaly",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1767, at Vienna",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"verdi|t|alfredo amami": [
+{
+"t": "{It} is set in Milan",
+"lvl": 2
+}
+],
+"donizetti|t|chamounix di linda": [
+{
+"t": "Its characters include Carlo and Pierotto",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1842, at Theater am Kärntnertor",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"schubert|t|die musik": [
+{
+"t": "{It} was written in 1817",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"donizetti|t|albe duc": [
+{
+"t": "Its characters include Daniel Brauer and Un Tavernier",
+"lvl": 1
+},
+{
+"t": "{It} has words by Eugène Scribe and Charles Duveyrier",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1882, at Teatro Tordinona",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"grieg|t|anitra dance": [
+{
+"t": "{It} was written in 1909",
+"lvl": 2
+}
+],
+"scott|t|annie laurie": [
+{
+"t": "{It} has words by Alicia Ann Spottiswoode and William Douglas",
+"lvl": 1
+}
+],
+"schubert|t|auf dem singen wasser zu": [
+{
+"t": "{It} has words by Friedrich Leopold zu Stolberg-Stolberg",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1823",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"chaminade|t|au devaste pays": [
+{
+"t": "{It} is dedicated to Joseph Baume",
+"lvl": 1
+}
+],
+"bach|t|ave maria": [
+{
+"t": "{It} is based on Hail Mary",
+"lvl": 2
+}
+],
+"offenbach|t|die rheinnixen": [
+{
+"t": "{It} has words by Charles Nuitter",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1864",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"tchaikovsky|t|chant parole sans": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"tchaikovsky|t|chanson triste": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"puccini|t|del fanciulla west": [
+{
+"t": "Its characters include Minnie and Jack Rance",
+"lvl": 1
+},
+{
+"t": "{It} has words by Carlo Zangarini and Guelfo Civinini",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1910, at Metropolitan Opera House",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1909",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"mozart|t|das veilchen": [
+{
+"t": "{It} was written in 1785",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"schubert|t|der musensohn": [
+{
+"t": "{It} has words by Johann Wolfgang von Goethe",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1822",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"korngold|t|die stadt tote": [
+{
+"t": "Its characters include Paul and Frank",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1920",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"strauss|t|die nacht": [
+{
+"t": "{It} is dedicated to Heinrich Vogl",
+"lvl": 1
+},
+{
+"t": "{It} has words by Hermann von Gilm zu Rosenegg",
+"lvl": 1
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"massenet|t|bazan cesar don": [
+{
+"t": "Its characters include Captain of the guard and Charles II of Spain",
+"lvl": 1
+},
+{
+"t": "{It} has words by Adolphe d'Ennery and Dumanoir",
+"lvl": 1
+},
+{
+"t": "{It} is based on Ruy Blas",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1872, at Opéra-Comique",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"donizetti|t|betly capanna sia svizzera": [
+{
+"t": "{It} is based on Le chalet",
+"lvl": 2
+},
+{
+"t": "{It} is set in Switzerland",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1836, at Teatro Nuovo",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"debussy|t|sourdine": [
+{
+"t": "{It} has words by Paul Verlaine",
+"lvl": 1
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"chopin|op25|6": [
+{
+"t": "{It} was written in 1830",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"chopin|op66|": [
+{
+"t": "{It} was written in 1835",
+"lvl": 2
+}
+],
+"giordano|t|fedora": [
+{
+"t": "Its characters include Count Loris Ipanov and De Siriex",
+"lvl": 1
+},
+{
+"t": "{It} has words by Arturo Colautti",
+"lvl": 1
+},
+{
+"t": "{It} is set in Switzerland and Paris",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1898, at Teatro Lirico",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"brahms|t|feldeinsamkeit": [
+{
+"t": "{It} has words by Hermann Allmers",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1879",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"wagner|t|fliegt heim ihr raben": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"wagner|t|dutchman flying": [
+{
+"t": "Its characters include Senta and Daland",
+"lvl": 1
+},
+{
+"t": "{It} is set in Norway",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1843, at Semperoper",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"tchaikovsky|t|1 symphony": [
+{
+"t": "{It} was written in 1866",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"strauss|op48|": [
+{
+"t": "{It} has words by Otto Julius Bierbaum and Karl Friedrich Henckell",
+"lvl": 1
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
 "strauss|t|fruhlingsstimmen": [
 {
 "t": "{It} is dedicated to Alfred Grünfeld",
 "lvl": 1
+}
+],
+"denza|t|funicula funiculi": [
+{
+"t": "{It} has words by Peppino Turco",
+"lvl": 1
+},
+{
+"t": "{It} is in Neapolitan",
+"lvl": 3
+}
+],
+"puccini|t|il trittico": [
+{
+"t": "{It} has words by Giuseppe Adami",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1918, at Metropolitan Opera House",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"lehar|t|gold silber und": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"schubert|t|am gretchen spinnrade": [
+{
+"t": "{It} has words by Johann Wolfgang von Goethe",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1814",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"strauss|trv3|": [
+{
+"t": "{It} has words by Ludwig Uhland",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1871",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"adam|t|holy night": [
+{
+"t": "{It} has words by Placide Cappeau",
+"lvl": 1
+}
+],
+"tchaikovsky|t|humoresque": [
+{
+"t": "{It} was written in 1871",
+"lvl": 2
+}
+],
+"mascagni|t|il marat piccolo": [
+{
+"t": "{It} has words by Giovacchino Forzano",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1921",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"verdi|t|boccanegra simon": [
+{
+"t": "Its characters include Jacopo Fiesco and Gabriele Adorno",
+"lvl": 1
+},
+{
+"t": "{It} has words by Arrigo Boito and Francesco Maria Piave",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1857, at La Scala",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"wolf|t|corregidor der": [
+{
+"t": "Its characters include Don Eugenio de Zuniga and Donna Mercedes",
+"lvl": 1
+},
+{
+"t": "{It} has words by Rosa Mayreder",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1896, at National Theatre Mannheim",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"gounod|t|divine inspirez moi race": [
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"schumann|t|6 intermezzi": [
+{
+"t": "{It} was written in 1832",
+"lvl": 2
+}
+],
+"weber|t|invitation valse": [
+{
+"t": "{It} was written in 1819",
+"lvl": 2
+}
+],
+"weber|t|dance invitation": [
+{
+"t": "{It} was written in 1819",
+"lvl": 2
+}
+],
+"grieg|t|hjertet melodier": [
+{
+"t": "{It} has words by Hans Christian Andersen",
+"lvl": 1
+},
+{
+"t": "{It} is in Danish",
+"lvl": 3
 }
 ],
 "strauss|t|die fledermau": [
@@ -10442,10 +11756,664 @@
 "lvl": 3
 }
 ],
+"mozart|t|il pastore re": [
+{
+"t": "Its characters include Alessandro and Elisa",
+"lvl": 1
+},
+{
+"t": "{It} has words by Pietro Metastasio",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1775, at Salzburg",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"mascagni|t|amico fritz": [
+{
+"t": "Its characters include Suzel and Beppe",
+"lvl": 1
+},
+{
+"t": "{It} has words by Nicola Daspuro",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1891, at Teatro dell'Opera di Roma",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"arne|t|air delicate lass with": [
+{
+"t": "{It} was written in 1762",
+"lvl": 2
+}
+],
+"rimsky-korsakov|t|cockerel golden": [
+{
+"t": "Its characters include Amelfa and Astrologer",
+"lvl": 1
+},
+{
+"t": "{It} has words by Vladimir Belski",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1909, at Private Opera",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1908",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
+"lvl": 3
+}
+],
+"lecocq|t|duc petit": [
+{
+"t": "{It} has words by Ludovic Halévy and Henri Meilhac",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1878, at Théâtre de la Renaissance",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"lalo|t|roi ys": [
+{
+"t": "{It} was first performed in 1888",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"massenet|t|dame jongleur notre": [
+{
+"t": "Its characters include 1st angel and 2nd angel",
+"lvl": 1
+},
+{
+"t": "{It} has words by Maurice Léna",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1902, at Opéra de Monte-Carlo",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"bizet|t|pecheur perle": [
+{
+"t": "{It} has words by Eugène Cormon",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1863",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"verdi|t|libiamo": [
+{
+"t": "Its characters include Violetta Valéry and Alfredo Germont",
+"lvl": 1
+},
+{
+"t": "{It} has words by Francesco Maria Piave",
+"lvl": 1
+}
+],
+"schumann|t|mignon": [
+{
+"t": "{It} has words by Johann Wolfgang von Goethe",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1849",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"chopin|t|litewska piosnka": [
+{
+"t": "{It} has words by Ludwik Osiński",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1831",
+"lvl": 2
+},
+{
+"t": "{It} is in Polish",
+"lvl": 3
+}
+],
+"catalani|t|loreley": [
+{
+"t": "Its characters include Anna di Rehberg and Hermann",
+"lvl": 1
+},
+{
+"t": "{It} has words by Carlo d'Ormeville and Angelo Zanardini",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1890, at Teatro Regio",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"giordano|t|gene madame sans": [
+{
+"t": "Its characters include Toniotta and Giulia",
+"lvl": 1
+},
+{
+"t": "{It} has words by Renato Simoni",
+"lvl": 1
+},
+{
+"t": "{It} is set in Paris and Compiègne",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1915, at The Metropolitan Opera",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"debussy|t|mandoline": [
+{
+"t": "{It} has words by Paul Verlaine",
+"lvl": 1
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"auber|t|lescaut manon": [
+{
+"t": "{It} has words by Eugène Scribe",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1856, at Opéra-Comique",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1830",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"leoncavallo|t|mattinata": [
+{
+"t": "{It} was written in 1904",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"chopin|op7|": [
+{
+"t": "{It} was written in 1830",
+"lvl": 2
+}
+],
 "chopin|t|keycsharpmin mazurka": [
 {
 "t": "{It} was written in 1846",
 "lvl": 2
+}
+],
+"schubert|t|moment musicaux six": [
+{
+"t": "{It} was written in 1820",
+"lvl": 2
+}
+],
+"schumann|t|mondnacht": [
+{
+"t": "{It} has words by Joseph von Eichendorff",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1840",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"schubert|t|nacht traume und": [
+{
+"t": "{It} has words by Matthäus Casimir von Collin",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1823",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"leoncavallo|t|chatterton": [
+{
+"t": "Its characters include Giorgio and Jenny Clark",
+"lvl": 1
+},
+{
+"t": "{It} is set in London",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1896, at Teatro Drammatico Nazionale",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"boito|t|nerone": [
+{
+"t": "{It} is set in Rome",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1924, at La Scala",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1862",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"adam|t|christma holy night song": [
+{
+"t": "{It} has words by Placide Cappeau",
+"lvl": 1
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"giordano|t|marcella": [
+{
+"t": "{It} was first performed in 1907",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"sullivan|t|christian onward soldier": [
+{
+"t": "{It} has words by Sabine Baring-Gould",
+"lvl": 1
+}
+],
+"giordano|t|siberia": [
+{
+"t": "Its characters include Stephana and Nikona",
+"lvl": 1
+},
+{
+"t": "{It} has words by Luigi Illica",
+"lvl": 1
+},
+{
+"t": "{It} is based on Resurrection",
+"lvl": 2
+},
+{
+"t": "{It} is set in Russia",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1903, at La Scala",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"donizetti|t|belisario": [
+{
+"t": "{It} has words by Salvadore Cammarano",
+"lvl": 1
+},
+{
+"t": "{It} is based on Bélisaire",
+"lvl": 2
+},
+{
+"t": "{It} is set in Byzantium",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1836, at Teatro La Fenice",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"weber|t|oberon": [
+{
+"t": "Its characters include Titania and Sir Huon of Bordeaux",
+"lvl": 1
+},
+{
+"t": "{It} has words by James Planché",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1826, at Royal Opera House",
+"lvl": 2
+}
+],
+"verdi|t|macbeth": [
+{
+"t": "Its characters include Duncano and Banco",
+"lvl": 1
+},
+{
+"t": "{It} has words by Francesco Maria Piave",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1847, at Teatro della Pergola",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
+"suppe|t|dame pique": [
+{
+"t": "Its characters include Judith and Emil",
+"lvl": 1
+},
+{
+"t": "{It} is based on The Queen of Spades",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1864",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"massenet|t|lahore roi": [
+{
+"t": "Its characters include A chief and Indra",
+"lvl": 1
+},
+{
+"t": "{It} has words by Louis Gallet",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1877, at Palais Garnier",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"halevy|t|eclair": [
+{
+"t": "{It} has words by Jules-Henri Vernoy de Saint-Georges and Eugène de Planard",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1835, at Opéra-Comique",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"rachmaninoff|t|aleko": [
+{
+"t": "{It} has words by Vladimir Nemirovich-Danchenko",
+"lvl": 1
+},
+{
+"t": "{It} is based on The Gypsies",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1893, at Bolshoi Theatre",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1892",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
+"lvl": 3
+}
+],
+"arne|t|britannia rule": [
+{
+"t": "{It} has words by James Thomson",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1740, at Amphitheatre, Cliveden Estate",
+"lvl": 2
+}
+],
+"strauss|t|dance salome": [
+{
+"t": "Its characters include Herodes and Herodias",
+"lvl": 1
+},
+{
+"t": "{It} has words by Hedwig Lachmann",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1905, at Semperoper",
+"lvl": 2
+},
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"wagner|t|dir er geschieden seit von": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"rimsky-korsakov|t|sadko": [
+{
+"t": "Its characters include Foma Nazarich and Luka Zinovich",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1898, at Private Opera",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
+"lvl": 3
+}
+],
+"delibes|t|dome epai sous": [
+{
+"t": "{It} has words by Edmond Gondinet",
+"lvl": 1
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"moszkowski|t|etincelle spark": [
+{
+"t": "{It} was written in 1886",
+"lvl": 2
+}
+],
+"strauss|t|tale vienna wood": [
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"chopin|op43|": [
+{
+"t": "{It} is based on La Danza",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1841",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"strauss|t|dammerung die durch traum": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"chopin|op25|4": [
+{
+"t": "{It} was written in 1830",
+"lvl": 2
+},
+{
+"t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"messager|t|basoche": [
+{
+"t": "{It} has words by Albert Carré",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1890, at Opéra-Comique",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"wolf|t|lieder morike": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"auber|t|diavolo fra": [
+{
+"t": "{It} has words by Eugène Scribe",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1830, at Opéra-Comique",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"handel|t|semele": [
+{
+"t": "{It} has words by William Congreve",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1744, at Theatre Royal, Covent Garden",
+"lvl": 2
+}
+],
+"strauss|t|zueignung": [
+{
+"t": "{It} is in German",
+"lvl": 3
+}
+],
+"chopin|t|zyczenie": [
+{
+"t": "{It} has words by Stefan Witwicki",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1829",
+"lvl": 2
+},
+{
+"t": "{It} is in Polish",
+"lvl": 3
 }
 ]
 },
