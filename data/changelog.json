@@ -1,5 +1,18 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Fewer duplicate answers, cleaner titles",
+  "items": [
+   "La traviata is now listed as \"La traviata\" (it showed in Russian), and its arias on older records now count as La traviata instead of separate answers.",
+   "About 50 arias that were listed both under their own name and under their opera are now one answer: the opera (for example, \"Caro nome\" is now Rigoletto and \"Vissi d'arte\" is Tosca). The aria's name is still accepted if you type it.",
+   "Ignaz Friedman's and Rachmaninoff's recordings of Chopin's Mazurka in C-sharp minor, Op. 63 No. 3, were wrongly named or generic; both are now that piece, under the set Mazurkas, Op. 63.",
+   "Two records of Saint-Saëns's song \"Au cimetière\" were listed under two different names; now they're one.",
+   "Five records credited to the wrong composer were fixed (for example, \"O soave fanciulla\" is Puccini's, not Bizet's). Four whose composer couldn't be confirmed, and one folk song, were taken out of future days.",
+   "About 115 run-together titles from the Internet Archive were split into words correctly (\"Barcarolle\", not \"Bac ce rolle\"), and about 40 misspelled performer names were fixed (Titta Ruffo, Hermann Jadlowker, Margarete Matzenauer and others).",
+   "Past days are unchanged."
+  ]
+ },
+ {
   "date": "2026-12-21",
   "title": "A much better piano",
   "items": [

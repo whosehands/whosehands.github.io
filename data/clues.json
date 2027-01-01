@@ -8832,16 +8832,6 @@
 "lvl": 3
 }
 ],
-"verdi|t|caro nome": [
-{
-"t": "{It} has words by Francesco Maria Piave",
-"lvl": 1
-},
-{
-"t": "{It} is in Italian",
-"lvl": 3
-}
-],
 "tchaikovsky|t|eugene onegin": [
 {
 "t": "Its characters include Larina and Tatyana",
@@ -9130,46 +9120,10 @@
 "lvl": 2
 }
 ],
-"verdi|t|": [
-{
-"t": "Its characters include Violetta Valéry and Alfredo Germont",
-"lvl": 1
-},
-{
-"t": "{It} has words by Francesco Maria Piave",
-"lvl": 1
-},
-{
-"t": "{It} is based on The Lady of the Camellias",
-"lvl": 2
-},
-{
-"t": "{It} is set in Paris",
-"lvl": 2
-},
-{
-"t": "{It} was first performed in 1853, at Teatro La Fenice",
-"lvl": 2
-},
-{
-"t": "{It} was written in 1852",
-"lvl": 2
-},
-{
-"t": "{It} is in Italian",
-"lvl": 3
-}
-],
 "wagner|t|bridal march": [
 {
 "t": "{It} is in German",
 "lvl": 3
-}
-],
-"saint-saens|t|mon ouvre ta ur voix": [
-{
-"t": "{It} was first performed in 1877",
-"lvl": 2
 }
 ],
 "mozart|t|figaro marriage": [
@@ -9562,6 +9516,42 @@
 "lvl": 3
 }
 ],
+"rimsky-korsakov|t|cockerel golden": [
+{
+"t": "Its characters include Amelfa and Astrologer",
+"lvl": 1
+},
+{
+"t": "{It} has words by Vladimir Belski",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1909, at Private Opera",
+"lvl": 2
+},
+{
+"t": "{It} was written in 1908",
+"lvl": 2
+},
+{
+"t": "{It} is in Russian",
+"lvl": 3
+}
+],
+"puccini|t|il trittico": [
+{
+"t": "{It} has words by Giuseppe Adami",
+"lvl": 1
+},
+{
+"t": "{It} was first performed in 1918, at Metropolitan Opera House",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
 "leoncavallo|t|zaza": [
 {
 "t": "{It} was first performed in 1900, at Teatro Lirico",
@@ -9576,6 +9566,38 @@
 {
 "t": "{It} was first performed in 1882",
 "lvl": 2
+}
+],
+"lalo|t|roi ys": [
+{
+"t": "{It} was first performed in 1888",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
+"bellini|t|puritani": [
+{
+"t": "Its characters include Elvira and Lord Arturo Talbo",
+"lvl": 1
+},
+{
+"t": "{It} has words by Carlo Pepoli",
+"lvl": 1
+},
+{
+"t": "{It} is based on Têtes rondes et Cavaliers",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1835, at Comédie-Italienne",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
 }
 ],
 "handel|t|rinaldo": [
@@ -9812,6 +9834,20 @@
 "lvl": 3
 }
 ],
+"boito|t|mefistofele": [
+{
+"t": "{It} is based on Faust",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1868, at Milan",
+"lvl": 2
+},
+{
+"t": "{It} is in Italian",
+"lvl": 3
+}
+],
 "fall|t|die dollarprinzessin": [
 {
 "t": "{It} has words by Alfred Maria Willner",
@@ -9988,6 +10024,28 @@
 "lvl": 3
 }
 ],
+"donizetti|t|favorite": [
+{
+"t": "Its characters include Alphonse XI and Léonor de Guzman (Leonora di Gusmann)",
+"lvl": 1
+},
+{
+"t": "{It} has words by Eugène Scribe and Gustave Vaëz",
+"lvl": 1
+},
+{
+"t": "{It} is based on L'ange de Nisida",
+"lvl": 2
+},
+{
+"t": "{It} was first performed in 1840, at Salle Le Peletier",
+"lvl": 2
+},
+{
+"t": "{It} is in French",
+"lvl": 3
+}
+],
 "friml|t|giannina mia": [
 {
 "t": "{It} has words by Jiří Roll and Ivo T. Havlů",
@@ -10082,28 +10140,6 @@
 {
 "t": "{It} has words by Manfredo Maggioni",
 "lvl": 1
-},
-{
-"t": "{It} is in Italian",
-"lvl": 3
-}
-],
-"bellini|t|puritani": [
-{
-"t": "Its characters include Elvira and Lord Arturo Talbo",
-"lvl": 1
-},
-{
-"t": "{It} has words by Carlo Pepoli",
-"lvl": 1
-},
-{
-"t": "{It} is based on Têtes rondes et Cavaliers",
-"lvl": 2
-},
-{
-"t": "{It} was first performed in 1835, at Comédie-Italienne",
-"lvl": 2
 },
 {
 "t": "{It} is in Italian",
@@ -10356,20 +10392,6 @@
 "lvl": 2
 }
 ],
-"boito|t|mefistofele": [
-{
-"t": "{It} is based on Faust",
-"lvl": 2
-},
-{
-"t": "{It} was first performed in 1868, at Milan",
-"lvl": 2
-},
-{
-"t": "{It} is in Italian",
-"lvl": 3
-}
-],
 "strauss|t|4 lieder": [
 {
 "t": "{It} has words by John Henry Mackay and Heinrich Hart",
@@ -10510,6 +10532,12 @@
 "lvl": 2
 }
 ],
+"chopin|op63|3": [
+{
+"t": "{It} was written in 1846",
+"lvl": 2
+}
+],
 "schubert|d257|": [
 {
 "t": "{It} has words by Johann Wolfgang von Goethe",
@@ -10518,12 +10546,6 @@
 {
 "t": "{It} is in German",
 "lvl": 3
-}
-],
-"wagner|t|die ride valkyrie walkure": [
-{
-"t": "{It} was written in 1851",
-"lvl": 2
 }
 ],
 "donizetti|t|borgia lucrezia": [
@@ -10693,28 +10715,6 @@
 },
 {
 "t": "{It} was first performed in 1866",
-"lvl": 2
-},
-{
-"t": "{It} is in French",
-"lvl": 3
-}
-],
-"donizetti|t|favorite": [
-{
-"t": "Its characters include Alphonse XI and Léonor de Guzman (Leonora di Gusmann)",
-"lvl": 1
-},
-{
-"t": "{It} has words by Eugène Scribe and Gustave Vaëz",
-"lvl": 1
-},
-{
-"t": "{It} is based on L'ange de Nisida",
-"lvl": 2
-},
-{
-"t": "{It} was first performed in 1840, at Salle Le Peletier",
 "lvl": 2
 },
 {
@@ -11590,20 +11590,6 @@
 "lvl": 3
 }
 ],
-"puccini|t|il trittico": [
-{
-"t": "{It} has words by Giuseppe Adami",
-"lvl": 1
-},
-{
-"t": "{It} was first performed in 1918, at Metropolitan Opera House",
-"lvl": 2
-},
-{
-"t": "{It} is in Italian",
-"lvl": 3
-}
-],
 "lehar|t|gold silber und": [
 {
 "t": "{It} is in no linguistic content",
@@ -11798,28 +11784,6 @@
 "lvl": 2
 }
 ],
-"rimsky-korsakov|t|cockerel golden": [
-{
-"t": "Its characters include Amelfa and Astrologer",
-"lvl": 1
-},
-{
-"t": "{It} has words by Vladimir Belski",
-"lvl": 1
-},
-{
-"t": "{It} was first performed in 1909, at Private Opera",
-"lvl": 2
-},
-{
-"t": "{It} was written in 1908",
-"lvl": 2
-},
-{
-"t": "{It} is in Russian",
-"lvl": 3
-}
-],
 "lecocq|t|duc petit": [
 {
 "t": "{It} has words by Ludovic Halévy and Henri Meilhac",
@@ -11827,16 +11791,6 @@
 },
 {
 "t": "{It} was first performed in 1878, at Théâtre de la Renaissance",
-"lvl": 2
-},
-{
-"t": "{It} is in French",
-"lvl": 3
-}
-],
-"lalo|t|roi ys": [
-{
-"t": "{It} was first performed in 1888",
 "lvl": 2
 },
 {
@@ -11995,12 +11949,6 @@
 "chopin|op7|": [
 {
 "t": "{It} was written in 1830",
-"lvl": 2
-}
-],
-"chopin|t|keycsharpmin mazurka": [
-{
-"t": "{It} was written in 1846",
 "lvl": 2
 }
 ],
@@ -12300,16 +12248,6 @@
 "lvl": 3
 }
 ],
-"delibes|t|dome epai sous": [
-{
-"t": "{It} has words by Edmond Gondinet",
-"lvl": 1
-},
-{
-"t": "{It} is in French",
-"lvl": 3
-}
-],
 "moszkowski|t|etincelle spark": [
 {
 "t": "{It} was written in 1886",
@@ -12333,6 +12271,20 @@
 },
 {
 "t": "{It} is in no linguistic content",
+"lvl": 3
+}
+],
+"chopin|t|zyczenie": [
+{
+"t": "{It} has words by Stefan Witwicki",
+"lvl": 1
+},
+{
+"t": "{It} was written in 1829",
+"lvl": 2
+},
+{
+"t": "{It} is in Polish",
 "lvl": 3
 }
 ],
@@ -12399,20 +12351,6 @@
 "strauss|t|zueignung": [
 {
 "t": "{It} is in German",
-"lvl": 3
-}
-],
-"chopin|t|zyczenie": [
-{
-"t": "{It} has words by Stefan Witwicki",
-"lvl": 1
-},
-{
-"t": "{It} was written in 1829",
-"lvl": 2
-},
-{
-"t": "{It} is in Polish",
 "lvl": 3
 }
 ]

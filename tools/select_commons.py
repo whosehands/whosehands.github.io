@@ -32,9 +32,14 @@ for p in picks:
     part = p["title"].split(":", 1)[-1].strip()
     w2 = lambda x: {w for w in re.findall(r"[a-z]+", fold(x)) if len(w) > 1}
     title = part if ":" in p["title"] and p["genre"] == "Opera & stage" else p["title"]
+    # keys and numbers must agree: "Mazurka in C-sharp minor, Op. 63 No. 3" is not "Mazurka in F sharp minor"
+    keys = lambda x: set(re.findall(r"\b([a-g])(?:[\s-]*(flat|sharp))?[\s-]+(major|minor|dur|moll)\b", fold(x)))
+    nums = lambda x: set(re.findall(r"\d+", x))
     for r in loc:
         if r["composers"][:1] == [p["composer"]]:
             a_, b_ = w2(part), w2(r["title"])
+            if keys(part) != keys(r["title"]) and keys(part) and keys(r["title"]): continue
+            if nums(part) and nums(r["title"]) and nums(part) != nums(r["title"]): continue
             if len(a_) >= 2 and len(b_) >= 2 and (a_ <= b_ or b_ <= a_): title = r["title"]; break
     a = audio.get(p["file"], {})
     name = p["file"].split(":", 1)[1]

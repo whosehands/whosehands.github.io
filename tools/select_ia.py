@@ -70,6 +70,9 @@ TITLES = {"kammersanger", "kammersangerin", "hofopernsanger", "hofopernsangerin"
 def fix_name(n):
     out = fix_name_(n)
     if re.sub(r"[^a-z]", "", fold(out)) in TITLES: return ""
+    # a hand-fixed spelling, or a name the game already spells this way, is kept as it is (not renamed to Wikidata's label)
+    if n.strip() in NAME_FIX or out in NAME_FIX.values(): return out
+    if out and re.sub(r"[^a-z]", "", fold(out)) in KNOWN: return KNOWN[re.sub(r"[^a-z]", "", fold(out))]
     # "Caruso" / "E. Caruso": the one performer the game knows by that surname
     w = out.split()
     if out and (len(w) == 1 or len(w) == 2 and re.match(r"^[A-Z][a-z]{0,3}\.$", w[0])):

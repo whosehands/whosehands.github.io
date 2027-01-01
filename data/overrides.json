@@ -15,5 +15,80 @@
  },
  "wmc-85384d0375": {
   "movement": "The Death of Åse"
+ },
+ "ia-2d2967ad7e": {
+  "composer": "Giuseppe Verdi",
+  "composerDates": "1813-1901",
+  "composerAbout": "Italian opera composer",
+  "composerFame": "famous",
+  "piece": "Verdi – La traviata",
+  "work": "Verdi – La traviata",
+  "pieceKey": "verdi|t|traviata",
+  "movement": "De' miei bollenti spiriti",
+  "otherComposers": [],
+  "workQid": "Q186162"
+ },
+ "ia-5a8299b724": {
+  "composer": "Giacomo Puccini",
+  "composerDates": "1858-1924",
+  "composerAbout": "Italian opera composer",
+  "composerFame": "famous",
+  "piece": "Puccini – La bohème",
+  "work": "Puccini – La bohème",
+  "pieceKey": "puccini|t|boheme",
+  "movement": "O soave fanciulla",
+  "otherComposers": [],
+  "workQid": "Q188621"
+ },
+ "ia-e5b4156534": {
+  "composer": "Giuseppe Verdi",
+  "composerDates": "1813-1901",
+  "composerAbout": "Italian opera composer",
+  "composerFame": "famous",
+  "piece": "Verdi – Aida",
+  "work": "Verdi – Aida",
+  "pieceKey": "verdi|t|aida",
+  "movement": "Nume, custode e vindice",
+  "otherComposers": [],
+  "workQid": "Q171277"
+ },
+ "ia-b29ef0d927": {
+  "composer": "Giacomo Meyerbeer",
+  "composerDates": "1791-1864",
+  "composerAbout": "German-French composer",
+  "composerFame": "famous",
+  "piece": "Meyerbeer – Les Huguenots",
+  "work": "Meyerbeer – Les Huguenots",
+  "pieceKey": "meyerbeer|t|huguenot",
+  "movement": "Plus blanche que la blanche hermine",
+  "otherComposers": [],
+  "workQid": "Q466848"
+ },
+ "ia-95cf523b17": {
+  "composer": "Jacques Offenbach",
+  "composerDates": "1819-1880",
+  "composerAbout": "German-born French composer",
+  "composerFame": "famous",
+  "piece": "Offenbach – The Tales of Hoffmann",
+  "work": "Offenbach – The Tales of Hoffmann",
+  "pieceKey": "offenbach|t|hoffmann tale",
+  "movement": "Les oiseaux dans la charmille",
+  "otherComposers": [],
+  "workQid": "Q335012"
+ },
+ "ia-14e4fc3d11": {
+  "exclude": true
+ },
+ "ia-281b1f744c": {
+  "exclude": true
+ },
+ "ia-358f53cc19": {
+  "exclude": true
+ },
+ "ia-46100a19f8": {
+  "exclude": true
+ },
+ "ia-c4c39d6435": {
+  "exclude": true
  }
 }

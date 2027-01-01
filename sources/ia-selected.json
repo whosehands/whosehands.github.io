@@ -1287,7 +1287,7 @@
   "composers": [
    "Giacomo Meyerbeer"
   ],
-  "title": "Adam astor",
+  "title": "Adamastor, roi des vagues",
   "year": 1919,
   "yearMax": 1919,
   "date": "1919-01-01",
@@ -2059,7 +2059,7 @@
   "composers": [
    "Giacomo Meyerbeer"
   ],
-  "title": "Adieu mon beaurivage",
+  "title": "Adieu, mon beau rivage",
   "year": 1920,
   "yearMax": 1920,
   "date": "1920-01-01",
@@ -3705,7 +3705,7 @@
   "composers": [
    "Vincenzo Bellini"
   ],
-  "title": "Ah! Per sempre io ti per dei",
+  "title": "Ah! per sempre io ti perdei",
   "year": 1911,
   "yearMax": 1911,
   "date": "1911-06-03",
@@ -4222,37 +4222,6 @@
   "seconds": 216
  },
  {
-  "id": "ia-3a103a0288",
-  "audio": "https://archive.org/download/78_airdelabourer_048_15/Airdelabourer%20-%20Pol%20Plancon%20-%20Haydn.mp3",
-  "performers": [
-   [
-    "Pol Plançon",
-    "bass"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Joseph Haydn"
-  ],
-  "title": "Air de labourer",
-  "year": 1905,
-  "yearMax": 1905,
-  "date": "1905-01-01",
-  "place": "",
-  "label": "Gramophone",
-  "catalog": "32039",
-  "format": "Gramophone record",
-  "source": "https://archive.org/details/78_airdelabourer_048_15",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Classical music"
-  ],
-  "genreHint": "Songs",
-  "artSong": true,
-  "seconds": 225
- },
- {
   "id": "ia-acdb98243f",
   "audio": "https://archive.org/download/78_airdesbijoux_005_02/Airdesbijoux%20-%20Pauline%20Donalda%20-%20Charles%20Gounod.mp3",
   "performers": [
@@ -4548,7 +4517,7 @@
   "composers": [
    "Camille Saint-Saëns"
   ],
-  "title": "Air du cimetière",
+  "title": "Au cimetière",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-01-01",
@@ -5240,6 +5209,37 @@
   "seconds": 255
  },
  {
+  "id": "ia-2f7f275aae",
+  "audio": "https://archive.org/download/78_allmachtgejungfrau_320_05/Allm%C3%A4cht%27ge%20Jungfrau%20-%20Bertha%20Morena%20-%20Richard%20Wagner.mp3",
+  "performers": [
+   [
+    "Berta Morena",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Richard Wagner"
+  ],
+  "title": "Allmächt'ge Jungfrau",
+  "year": 1908,
+  "yearMax": 1908,
+  "date": "1908-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "43995",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_allmachtgejungfrau_320_05",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 196
+ },
+ {
   "id": "ia-0becbde140",
   "audio": "https://archive.org/download/78_allmachtgervaterblickhera_033_19/Allmacht%27gervater%2Cblick%27hera%20-%20Lauritz%20Melchior%20-%20Richard%20Wagner.mp3",
   "performers": [
@@ -5252,7 +5252,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Allmacht'ger vater, blick'hera",
+  "title": "Allmächt'ger Vater, blick' herab",
   "year": 1920,
   "yearMax": 1920,
   "date": "1920-01-01",
@@ -5283,7 +5283,7 @@
   "composers": [
    "Carl Maria von Weber"
   ],
-  "title": "All'me in e Pulse sch la gen",
+  "title": "All' meine Pulse schlagen",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-01-01",
@@ -5535,7 +5535,7 @@
   "audio": "https://archive.org/download/78_amesregardsemus_334_01/Amesregardsemus%20-%20Albert%20Piccalugaa.%20-%20Edmond%20Audran.mp3",
   "performers": [
    [
-    "Albert Piccalugaa",
+    "Albert Piccaluga",
     "baritone"
    ]
   ],
@@ -6440,7 +6440,7 @@
   "audio": "https://archive.org/download/78_angels-ever-bright-and-fair_miss-lenora-sparkes-handel_gbia0318668b/ANGELS%20EVER%20BRIGHT%20AND%20FAIR%20-%20Miss%20LENORA%20SPARKES.mp3",
   "performers": [
    [
-    "LENORA SPARKES",
+    "Lenora Sparkes",
     "soprano"
    ]
   ],
@@ -7247,7 +7247,7 @@
   "audio": "https://archive.org/download/78_aria-de-sonno-in-grembo-a-me-lullied-in-my-arms_margarete-matzenauer-meyerbeer_gbia0105062a/Aria%20de%20Sonno%2C%20%22In%20grembo%20a%20me%22%20%28Lu%20-%20Margarete%20Matzenauer.mp3",
   "performers": [
    [
-    "Margaret Matzenauer",
+    "Margarete Matzenauer",
     "contralto"
    ],
    [
@@ -7356,7 +7356,7 @@
   "composers": [
    "Ruggiero Leoncavallo"
   ],
-  "title": "Aria from Act3",
+  "title": "Aria from Act 3",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-07-01",
@@ -8303,7 +8303,7 @@
   "composers": [
    "Camille Saint-Saëns"
   ],
-  "title": "Au Cimetiere",
+  "title": "Au cimetière",
   "year": 1903,
   "yearMax": 1903,
   "date": "1903-01-01",
@@ -8908,42 +8908,6 @@
   "genreHint": "Songs",
   "artSong": true,
   "seconds": 276
- },
- {
-  "id": "ia-0dd1ecd95e",
-  "audio": "https://archive.org/download/78_ave-maria_marie-rappoli-albert-spalding-bach-gounod_gbia0164747a/Ave%20Maria%20-%20Marie%20Rappoli%20-%20Albert%20Spalding.mp3",
-  "performers": [
-   [
-    "Marie Rappoli",
-    "soprano"
-   ],
-   [
-    "Albert Spalding",
-    "violin"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Johann Sebastian Bach",
-   "Charles Gounod"
-  ],
-  "title": "Ave Maria",
-  "year": 1915,
-  "yearMax": 1915,
-  "date": "1915-01-01",
-  "place": "",
-  "label": "Edison",
-  "catalog": "82536",
-  "format": "Edison record",
-  "source": "https://archive.org/details/78_ave-maria_marie-rappoli-albert-spalding-bach-gounod_gbia0164747a",
-  "sourceName": "Internet Archive (Great 78 Project)",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Classical music"
-  ],
-  "genreHint": "Songs",
-  "artSong": true,
-  "seconds": 286
  },
  {
   "id": "ia-57856954eb",
@@ -9698,7 +9662,7 @@
   "composers": [
    "Jacques Offenbach"
   ],
-  "title": "Bac ce rolle",
+  "title": "Barcarolle",
   "year": 1912,
   "yearMax": 1912,
   "date": "1912-01-01",
@@ -10523,7 +10487,7 @@
     "vocalist"
    ],
    [
-    "Merle Tillotson Alcock",
+    "Merle Alcock",
     "vocalist"
    ],
    [
@@ -12615,7 +12579,7 @@
   "audio": "https://archive.org/download/78_card-nome_alick-verlet-verdi_gbia0176978a/Card%20Nome%20-%20ALICK%20VERLET%20-%20Verdi.mp3",
   "performers": [
    [
-    "Alick Verlet",
+    "Alice Verlet",
     "soprano"
    ]
   ],
@@ -16045,7 +16009,7 @@
   "composers": [
    "Umberto Giordano"
   ],
-  "title": "Compiacente...sonsessant'anni",
+  "title": "Compiacente... son sessant'anni",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-01-01",
@@ -16208,7 +16172,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Confutati s Male dictus",
+  "title": "Confutatis maledictis",
   "year": 1920,
   "yearMax": 1920,
   "date": "1920-01-01",
@@ -16801,7 +16765,7 @@
   "audio": "https://archive.org/download/78_coupletsdelaparesse_334_04/Coupletsdelaparesse%20-%20Albert%20Piccalugaa.%20-%20Robert%20Planquette.mp3",
   "performers": [
    [
-    "Albert Piccalugaa",
+    "Albert Piccaluga",
     "baritone"
    ]
   ],
@@ -17201,7 +17165,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "D1tale amore",
+  "title": "Di tale amor",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-10-01",
@@ -17612,7 +17576,7 @@
   "audio": "https://archive.org/download/78_dallasuapace_290_05/Dallasuapace%20-%20Hermann%20Jadlowker%20-%20Wolfganga.%20Mozart.mp3",
   "performers": [
    [
-    "Herman Jadlowker",
+    "Hermann Jadlowker",
     "tenor"
    ]
   ],
@@ -18075,7 +18039,7 @@
     "tenor"
    ],
    [
-    "Antoninavasil Neshdanova",
+    "Antonina Nezhdanova",
     "vocalist"
    ],
    [
@@ -18219,7 +18183,7 @@
   "composers": [
    "Peter Ilich Tchaikovsky"
   ],
-  "title": "Dear friends, for whom Ising",
+  "title": "Dear friends, for whom I sing",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -18875,8 +18839,8 @@
     "tenor"
    ],
    [
-    "Sidler-Winkler",
-    "vocalist"
+    "Bruno Seidler-Winkler",
+    "conductor"
    ]
   ],
   "credits": [],
@@ -19147,7 +19111,7 @@
   "composers": [
    "D. F. E. Auber"
   ],
-  "title": "De o gracias",
+  "title": "Deo gratias",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-01-01",
@@ -19586,7 +19550,7 @@
    ],
    [
     "Eduard Künneke",
-    "vocalist"
+    "conductor"
    ]
   ],
   "credits": [],
@@ -19641,6 +19605,37 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 193
+ },
+ {
+  "id": "ia-9bbf02ccd5",
+  "audio": "https://archive.org/download/78_derhollerache_323_05/Der%20H%C3%B6lle%20Rache%20-%20Antonina%20Neshdanova%20-%20Wolfganga.%20Mozart.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Wolfgang Amadeus Mozart"
+  ],
+  "title": "Der Hölle Rache",
+  "year": 1912,
+  "yearMax": 1912,
+  "date": "1912-01-01",
+  "place": "",
+  "label": "HMV",
+  "catalog": "VB-37 VB37",
+  "format": "HMV record",
+  "source": "https://archive.org/details/78_derhollerache_323_05",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 186
  },
  {
   "id": "ia-1f2d28a23c",
@@ -19814,7 +19809,7 @@
   "composers": [
    "Johannes Brahms"
   ],
-  "title": "Der Sch meid",
+  "title": "Der Schmied",
   "year": 1908,
   "yearMax": 1908,
   "date": "1908-01-01",
@@ -20713,6 +20708,37 @@
   "seconds": 178
  },
  {
+  "id": "ia-6e4c31c894",
+  "audio": "https://archive.org/download/78_dichteurehalle_320_06/Dich%2Cteure%20Halle%20-%20Bertha%20Morena%20-%20Richard%20Wagner.mp3",
+  "performers": [
+   [
+    "Berta Morena",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Richard Wagner"
+  ],
+  "title": "Dich, teure Halle",
+  "year": 1908,
+  "yearMax": 1908,
+  "date": "1908-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "43996",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_dichteurehalle_320_06",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 198
+ },
+ {
   "id": "ia-c37d7a8c31",
   "audio": "https://archive.org/download/78_die-jdin-ach-lass-dein-vaterherz-act-4_leo-slezak-1873-1946-and-wilhelm-hesc_gbia0267933b/DIE%20-%20LEO%20SLEZAK%20%281873-1946%29%20and%20WILHELM%20HESCH%20%281860-1908%29.mp3",
   "performers": [
@@ -20721,7 +20747,7 @@
     "vocalist"
    ],
    [
-    "Wilhelm Hesch (1860-1908",
+    "Wilhelm Hesch",
     "performer"
    ]
   ],
@@ -20752,7 +20778,7 @@
   "audio": "https://archive.org/download/78_die-lustige-weiber-von-windsor-trinklied-act-2_wilhelm-hesch-1860-1908-nicola_gbia0267933a/Die%20Lustige%20Weiber%20von%20Windsor%20-%20WILHELM%20HESCH%20%281860-1908%29.mp3",
   "performers": [
    [
-    "Wilhelm Hesch (1860-1908",
+    "Wilhelm Hesch",
     "vocalist"
    ]
   ],
@@ -22589,7 +22615,7 @@
   "audio": "https://archive.org/download/78_dove-lindiana-bruna-lakme_consuelo-escobar-de-castro-delibes_gbia0179279b/Dov%27e%20L%27Indiana%20bruna-Lakme%20-%20CONSUELO%20ESCOBAR%20de%20CASTRO.mp3",
   "performers": [
    [
-    "CONSUELO ESCOBAR de CASTRO",
+    "Consuelo Escobar de Castro",
     "soprano"
    ]
   ],
@@ -22663,7 +22689,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Du a erms te, kennst wohl nie",
+  "title": "Du Ärmste, kannst wohl nie",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -23168,7 +23194,7 @@
   "composers": [
    "Ernest Reyer"
   ],
-  "title": "Duo delafontaine",
+  "title": "Duo de la fontaine",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-01-01",
@@ -23195,7 +23221,7 @@
     "tenor"
    ],
    [
-    "Aline Vallendri",
+    "Aline Vallandri",
     "vocalist"
    ]
   ],
@@ -23226,7 +23252,7 @@
   "audio": "https://archive.org/download/78_duoduportrait_334_02/Duoduportrait%20-%20Albert%20Piccalugaa.%20-%20Mary%20Boyer%20-%20Edmond%20Audran.mp3",
   "performers": [
    [
-    "Albert Piccalugaa",
+    "Albert Piccaluga",
     "baritone"
    ],
    [
@@ -23261,7 +23287,7 @@
   "audio": "https://archive.org/download/78_durchdiewalder-pt1_290_01/Durchdie%20W%C3%A4lder-Pt1%20-%20Hermann%20Jadlowker%20-%20Weber%20-%20Kark.mp3",
   "performers": [
    [
-    "Herman Jadlowker",
+    "Hermann Jadlowker",
     "tenor"
    ],
    [
@@ -23548,7 +23574,7 @@
   "audio": "https://archive.org/download/78_ebbenneandrolontana_020_15/Ebben%3FNeandrolontana%20-%20Salomea%20Kruszelnicka%20-%20Alfredo%20Catalani.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -24022,7 +24048,7 @@
     "soprano"
    ],
    [
-    "Isadore Luckstone",
+    "Isidore Luckstone",
     "piano"
    ]
   ],
@@ -24251,7 +24277,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Einsam, wach end",
+  "title": "Einsam wachend",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-01-01",
@@ -24282,7 +24308,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Einsam, wach end",
+  "title": "Einsam wachend",
   "year": 1922,
   "yearMax": 1922,
   "date": "1922-01-01",
@@ -24464,7 +24490,7 @@
   "audio": "https://archive.org/download/78_elgie_guido-giccolini-j-massenet_gbia0549606b/El%C3%A9gie%20-%20GUIDO%20GICCOLINI%20-%20J.%20Massenet.mp3",
   "performers": [
    [
-    "Guido Giccolini",
+    "Guido Ciccolini",
     "tenor"
    ]
   ],
@@ -25833,7 +25859,7 @@
   "composers": [
    "Hugo Wolf"
   ],
-  "title": "Eris t's",
+  "title": "Er ist's",
   "year": 1914,
   "yearMax": 1914,
   "date": "1914-01-16",
@@ -26489,7 +26515,7 @@
   "audio": "https://archive.org/download/78_etude-in-g-sharp-minor_ignace-jan-paderewski-chopin_gbia0178089b/Etude%20in%20G%20Sharp%20Minor%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -28492,7 +28518,7 @@
     "soprano"
    ],
    [
-    "Fratz Lindermann",
+    "Fritz Lindermann",
     "piano"
    ]
   ],
@@ -28690,7 +28716,7 @@
   "audio": "https://archive.org/download/78_funiculi-funicula_087_24/Funiculi-Funicula%20-%20Ferruccio%20Gianninif.%20-%20Luigi%20Denza.mp3",
   "performers": [
    [
-    "Ferruccio Gianninif",
+    "Ferruccio Giannini",
     "tenor"
    ]
   ],
@@ -28715,37 +28741,6 @@
   "genreHint": "Songs",
   "artSong": true,
   "seconds": 83
- },
- {
-  "id": "ia-d050865d7b",
-  "audio": "https://archive.org/download/78_funiculi-funicula_242_02/Funiculi-Funicula%20-%20Ferruccio%20Giannini%20-%20Luigi%20Denza.mp3",
-  "performers": [
-   [
-    "Ferruccio Giannini",
-    "tenor"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Luigi Denza"
-  ],
-  "title": "Funiculì, Funiculà",
-  "year": 1896,
-  "yearMax": 1896,
-  "date": "1896-04-15",
-  "place": "",
-  "label": "Berliner",
-  "catalog": "985",
-  "format": "Berliner record",
-  "source": "https://archive.org/details/78_funiculi-funicula_242_02",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Classical music"
-  ],
-  "genreHint": "Songs",
-  "artSong": true,
-  "seconds": 86
  },
  {
   "id": "ia-779376b801",
@@ -29047,7 +29042,7 @@
     "contralto"
    ],
    [
-    "Carlos Barrera",
+    "Carlo Barrera",
     "vocalist"
    ],
    [
@@ -29337,7 +29332,7 @@
   "audio": "https://archive.org/download/78_gioconda-voce-di-donna-angelic-voice_margarete-matzenauer-ponchielli_gbia0517936a/Gioconda-Voce%20di%20donna%20%28Angelic%20Voi%20-%20Margarete%20Matzenauer.mp3",
   "performers": [
    [
-    "Margaret Matzenauer",
+    "Margarete Matzenauer",
     "contralto"
    ]
   ],
@@ -29381,7 +29376,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Giorni poveri vive a",
+  "title": "Giorni poveri vivea",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-11-01",
@@ -29412,7 +29407,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Giorni poveri vive a",
+  "title": "Giorni poveri vivea",
   "year": 1919,
   "yearMax": 1919,
   "date": "1919-01-01",
@@ -30813,6 +30808,37 @@
   "seconds": 186
  },
  {
+  "id": "ia-1205c1f919",
+  "audio": "https://archive.org/download/78_hailtotheesun_175_13/Hailtothee%2Csun%21%20-%20Antonina%20Neshdanova%20-%20Nicolai%20Rimsky-Korsakov.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Nikolay Rimsky-Korsakov"
+  ],
+  "title": "Hail to thee, sun!",
+  "year": 1909,
+  "yearMax": 1909,
+  "date": "1909-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "2-23483 223483",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_hailtotheesun_175_13",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 185
+ },
+ {
   "id": "ia-21af321f65",
   "audio": "https://archive.org/download/78_hallelujah-chorus_oratorio-chorus-handel_gbia0300716a/HALLELUJAH%20CHORUS%20-%20ORATORIO%20CHORUS%20-%20Handel.mp3",
   "performers": [
@@ -31657,7 +31683,7 @@
   "composers": [
    "Giacomo Meyerbeer"
   ],
-  "title": "Holl ah! Matelots!",
+  "title": "Holà! Matelots!",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-01-01",
@@ -31903,7 +31929,7 @@
   "audio": "https://archive.org/download/78_huguenots-nobil-signori-salute-noble-sirs-i-salute-you_margarete-matzenauer-m_gbia0517936b/Huguenots-Nobil%20signori%2C%20salute%21%20%28N%20-%20Margarete%20Matzenauer.mp3",
   "performers": [
    [
-    "Margaret Matzenauer",
+    "Margarete Matzenauer",
     "contralto"
    ]
   ],
@@ -32516,7 +32542,7 @@
   "audio": "https://archive.org/download/78_hungarian-rhapsody-no-10_ignace-jan-paderewski-liszt_gbia0516674a/Hungarian%20Rhapsody%2C%20No.%2010%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -32874,7 +32900,7 @@
   "composers": [
    "Franz Lehár"
   ],
-  "title": "Ichbineineanstand'ge Frau",
+  "title": "Ich bin eine anständ'ge Frau",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -33037,7 +33063,7 @@
   "composers": [
    "Robert Schumann"
   ],
-  "title": "Ichkann's nicht fassen",
+  "title": "Ich kann's nicht fassen",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -33378,7 +33404,7 @@
     "soprano"
    ],
    [
-    "Herman Jadlowker",
+    "Hermann Jadlowker",
     "vocalist"
    ],
    [
@@ -33709,37 +33735,6 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 191
- },
- {
-  "id": "ia-0cd9669332",
-  "audio": "https://archive.org/download/78_ilestdouxilestbon_201_02/Ilestdoux%2Cilestbon%20-%20Ada%20Adiny%20-%20Massenet.mp3",
-  "performers": [
-   [
-    "Ada Adiny",
-    "soprano"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Jules Massenet"
-  ],
-  "title": "Il est doux, il est bon",
-  "year": 1905,
-  "yearMax": 1905,
-  "date": "1905-01-01",
-  "place": "",
-  "label": "Odeon",
-  "catalog": "X-39216 X39216",
-  "format": "Odeon record",
-  "source": "https://archive.org/details/78_ilestdouxilestbon_201_02",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 200
  },
  {
   "id": "ia-62e02c8dbc",
@@ -34103,7 +34098,7 @@
   "composers": [
    "Claude Debussy"
   ],
-  "title": "Il pleure dans ma couer",
+  "title": "Il pleure dans mon cœur",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-01-01",
@@ -34444,7 +34439,7 @@
   "audio": "https://archive.org/download/78_immohrenlandgefangen_290_06/Im%20Mohrenlandgefangen%20-%20Hermann%20Jadlowker%20-%20Wolfganga.%20Mozart.mp3",
   "performers": [
    [
-    "Herman Jadlowker",
+    "Hermann Jadlowker",
     "tenor"
    ]
   ],
@@ -34469,37 +34464,6 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 128
- },
- {
-  "id": "ia-58f210b05e",
-  "audio": "https://archive.org/download/78_impassioned-dream-waltz_peerless-orchstra-j-rosas_gbia0195713a/IMPASSIONED%20DREAM%20WALTZ%20-%20PEERLESS%20ORCHSTRA.mp3",
-  "performers": [
-   [
-    "Peerless Orchstra",
-    "vocalist"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Juventino Rosas"
-  ],
-  "title": "Impassioned dream waltz",
-  "year": 1921,
-  "yearMax": 1921,
-  "date": "1921-01-01",
-  "place": "",
-  "label": "Edison Re-Creation",
-  "catalog": "80707-L 80707L",
-  "format": "Edison Re-Creation record",
-  "source": "https://archive.org/details/78_impassioned-dream-waltz_peerless-orchstra-j-rosas_gbia0195713a",
-  "sourceName": "Internet Archive (Great 78 Project)",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Classical music"
-  ],
-  "genreHint": "Songs",
-  "artSong": true,
-  "seconds": 238
  },
  {
   "id": "ia-948f8f1003",
@@ -34770,7 +34734,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Indeisenheil'gin Hallen",
+  "title": "In diesen heil'gen Hallen",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-01-01",
@@ -34801,7 +34765,7 @@
   "composers": [
    "Hugo Wolf"
   ],
-  "title": "Indem Schatten meine Locken",
+  "title": "In dem Schatten meine Locken",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -35070,7 +35034,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "In gem isco tamquam reus",
+  "title": "Ingemisco tamquam reus",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-01-01",
@@ -35132,7 +35096,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "In quali eccessi...mi tra di",
+  "title": "In quali eccessi... mi tradì",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-09-29",
@@ -36216,7 +36180,7 @@
   "composers": [
    "Stanislaw Moniuszko"
   ],
-  "title": "It ymuwierzysz",
+  "title": "I ty mu wierzysz",
   "year": 1920,
   "yearMax": 1920,
   "date": "1920-01-01",
@@ -36429,41 +36393,6 @@
   "seconds": 248
  },
  {
-  "id": "ia-0841cd5fc5",
-  "audio": "https://archive.org/download/78_jawasnun_308_03/Ja%2Cwasnun%20-%20Margarethe%20Matzenauer%20-%20Paul%20Bender%20-%20Friedrichvon%20Flotow.mp3",
-  "performers": [
-   [
-    "Margaret Matzenauer",
-    "contralto"
-   ],
-   [
-    "Paul Bender",
-    "vocalist"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Friedrich von Flotow"
-  ],
-  "title": "Ja, was nun",
-  "year": 1908,
-  "yearMax": 1908,
-  "date": "1908-01-01",
-  "place": "",
-  "label": "Gramophone",
-  "catalog": "44091",
-  "format": "Gramophone record",
-  "source": "https://archive.org/details/78_jawasnun_308_03",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 236
- },
- {
   "id": "ia-5d6e874c59",
   "audio": "https://archive.org/download/78_jeconnaisunpauvreenfant_021_07/Jeconnaisunpauvreenfant%20-%20Selma%20Kurz%20-%20Ambroise%20Thomas.mp3",
   "performers": [
@@ -36670,7 +36599,7 @@
   "composers": [
    "Georges Bizet"
   ],
-  "title": "Je disque rien",
+  "title": "Je dis que rien",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -37457,7 +37386,7 @@
   "audio": "https://archive.org/download/78_jewel-song_miss-barbara-knowles-gounod_gbia3033913b/JEWEL%20SONG%20-%20Miss%20BARBARA%20KNOWLES%20-%20Gounod.mp3",
   "performers": [
    [
-    "BARBARA KNOWLES",
+    "Barbara Knowles",
     "soprano"
    ]
   ],
@@ -37819,7 +37748,7 @@
   "composers": [
    "Richard Strauss"
   ],
-  "title": "Kahn mich auch an ein Mädel erinnern",
+  "title": "Kann mich auch an ein Mädel erinnern",
   "year": 1913,
   "yearMax": 1913,
   "date": "1913-01-01",
@@ -38028,7 +37957,7 @@
   "audio": "https://archive.org/download/78_killarney_john-mccormick-balfe_gbia3038883a/KILLARNEY%20-%20JOHN%20McCORMICK%20-%20Balfe.mp3",
   "performers": [
    [
-    "JOHN McCORMICK",
+    "John McCormack",
     "tenor"
    ]
   ],
@@ -38807,7 +38736,7 @@
   "audio": "https://archive.org/download/78_la-tosca-e-lucevan-le-stelle-the-stars-were-shining_titto-schipa-puccini_gbia0313881a/LA%20TOSCA%20%22E%20lucevan%20le%20stelle%22%20%28The%20Stars%20W%20-%20TITTO%20SCHIPA.mp3",
   "performers": [
    [
-    "Titto Schipa",
+    "Tito Schipa",
     "tenor"
    ]
   ],
@@ -38838,7 +38767,7 @@
   "audio": "https://archive.org/download/78_la-walkyrie_mr-bedetti-wagner_gbia0318666a/LA%20WALKYRIE%20-%20Mr.%20BEDETTI%20-%20WAGNER.mp3",
   "performers": [
    [
-    "BEDETTI",
+    "Bedetti",
     "vocalist"
    ]
   ],
@@ -39075,7 +39004,7 @@
   "composers": [
    "Bedřich Smetana"
   ],
-  "title": "La di sla v's aria",
+  "title": "Ladislav's aria",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-01-01",
@@ -39895,7 +39824,7 @@
   "audio": "https://archive.org/download/78_laltranotte_020_01/L%27altranotte%20-%20Salomea%20Kruszelnicka%20-%20Arrigo%20Boito.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -39926,7 +39855,7 @@
   "audio": "https://archive.org/download/78_laltranotte_020_17/L%27altranotte%20-%20Salomea%20Kruszelnicka%20-%20Arrigo%20Boito.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -40678,7 +40607,7 @@
   "audio": "https://archive.org/download/78_largo_merle-alcock-handel_gbia0192269a/LARGO%20-%20MERLE%20ALCOCK%20-%20Handel.mp3",
   "performers": [
    [
-    "Merle Tillotson Alcock",
+    "Merle Alcock",
     "contralto"
    ]
   ],
@@ -41148,7 +41077,7 @@
   "composers": [
    "Ambroise Thomas"
   ],
-  "title": "La tua bell'al ma (sic)",
+  "title": "La tua bell'alma (sic)",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -42013,7 +41942,7 @@
   "audio": "https://archive.org/download/78_les-matres-chanteurs_mr-bedetti-wagner_gbia0318666b/LES%20MA%C3%8ETRES%20CHANTEURS%20-%20Mr.%20BEDETTI%20-%20WAGNER.mp3",
   "performers": [
    [
-    "BEDETTI",
+    "Bedetti",
     "performer"
    ]
   ],
@@ -42847,7 +42776,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Libia n nei lieti calici",
+  "title": "Libiamo ne' lieti calici",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-04-01",
@@ -43134,7 +43063,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Lied des Hirten knaben",
+  "title": "Lied des Hirtenknaben",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-01-01",
@@ -43911,7 +43840,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Lungi del e i...de'me i bollenti",
+  "title": "Lungi da lei... De' miei bollenti",
   "year": 1917,
   "yearMax": 1917,
   "date": "1917-06-17",
@@ -45432,7 +45361,7 @@
   "audio": "https://archive.org/download/78_mazurka-in-a-flat_ignace-jan-paderewksi-chopin_gbia0015773b/Mazurka%20in%20A%20Flat%20-%20Ignace%20Jan%20Paderewksi.mp3",
   "performers": [
    [
-    "Ignace Jan Paderewksi",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -45507,7 +45436,7 @@
   "composers": [
    "Frédéric Chopin"
   ],
-  "title": "Mazurka (in C Sharp Minor)",
+  "title": "Mazurka in C-sharp minor, Op. 63 No. 3",
   "year": 1923,
   "yearMax": 1923,
   "date": "1923-12-27",
@@ -46579,7 +46508,7 @@
   "composers": [
    "Ruggiero Leoncavallo"
   ],
-  "title": "Meriggi ata",
+  "title": "Meriggiata",
   "year": 1908,
   "yearMax": 1908,
   "date": "1908-01-01",
@@ -47352,7 +47281,7 @@
   "audio": "https://archive.org/download/78_minuet-in-g_ignace-jan-paderewski-paderewski_gbia0298400a/Minuet%20in%20G%20-%20Ignace%20Jan%20Paderewski%20-%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -47383,7 +47312,7 @@
   "audio": "https://archive.org/download/78_minuet-in-g_ignace-jan-paderewski-paderewski_gbia0543657a/Minuet%20in%20G%20-%20Ignace%20Jan%20Paderewski%20-%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -48821,37 +48750,6 @@
   "seconds": 128
  },
  {
-  "id": "ia-325bbd1faa",
-  "audio": "https://archive.org/download/78_morgenlichleuchtendpreislied_113_11/Morgenlichleuchtend%28Preislied%29%20-%20Hermann%20Winkelmann%20-%20Wagner.mp3",
-  "performers": [
-   [
-    "Hermann Winkelmann",
-    "tenor"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Richard Wagner"
-  ],
-  "title": "Morgenlich leuchtend",
-  "year": 1905,
-  "yearMax": 1905,
-  "date": "1905-01-01",
-  "place": "",
-  "label": "Favorite",
-  "catalog": "1-25078 125078",
-  "format": "Favorite record",
-  "source": "https://archive.org/details/78_morgenlichleuchtendpreislied_113_11",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 139
- },
- {
   "id": "ia-f1a6dd6530",
   "audio": "https://archive.org/download/78_morgenlichleuchtendpreislied_331_12/Morgenlichleuchtend%28Preislied%29%20-%20Alois%20Pennarini%20-%20Richard%20Wagner%20-%20Kapellm.Kark.mp3",
   "performers": [
@@ -49275,7 +49173,7 @@
   "composers": [
    "Gioacchino Rossini"
   ],
-  "title": "Nacqui all'affan a",
+  "title": "Nacqui all'affanno",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -49346,7 +49244,7 @@
   "composers": [
    "Friedrich von Flotow"
   ],
-  "title": "Nancy, Julia ver welle",
+  "title": "Nancy, Julia verweile",
   "year": 1908,
   "yearMax": 1908,
   "date": "1908-09-01",
@@ -49571,7 +49469,7 @@
   "composers": [
    "Charles Gounod"
   ],
-  "title": "Ne permette rez-vous pas",
+  "title": "Ne permettrez-vous pas",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -49683,37 +49581,6 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 102
- },
- {
-  "id": "ia-3326356da2",
-  "audio": "https://archive.org/download/78_nichtweisebinich_308_02/Nichtweisebinich%20-%20Margarethe%20Matzenauer%20-%20Richard%20Wagner.mp3",
-  "performers": [
-   [
-    "Margaret Matzenauer",
-    "contralto"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Richard Wagner"
-  ],
-  "title": "Nicht weise bin ich",
-  "year": 1907,
-  "yearMax": 1907,
-  "date": "1907-01-01",
-  "place": "",
-  "label": "IRCC",
-  "catalog": "120-B 120B",
-  "format": "IRCC record",
-  "source": "https://archive.org/details/78_nichtweisebinich_308_02",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 241
  },
  {
   "id": "ia-0119a67935",
@@ -50197,7 +50064,7 @@
   "audio": "https://archive.org/download/78_nocturne-in-b-flat_ignace-jan-paderewski-paderewski_gbia0516683a/Nocturne%20in%20B%20Flat%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -50228,7 +50095,7 @@
   "audio": "https://archive.org/download/78_nocturne-in-b-flat_ignace-jan-paderewski-paderewski_gbia0543657b/Nocturne%20in%20B%20Flat%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -50783,7 +50650,7 @@
   "composers": [
    "Umberto Giordano"
   ],
-  "title": "Non o di la il martir",
+  "title": "Non odi là il martir",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-01-01",
@@ -50814,7 +50681,7 @@
   "composers": [
    "Umberto Giordano"
   ],
-  "title": "Non o di la il martir",
+  "title": "Non odi là il martir",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-04-01",
@@ -50950,7 +50817,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Nonsaituchesel'anima",
+  "title": "Non sai tu che se l'anima",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -51082,7 +50949,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Nu in me tema",
+  "title": "Niun mi tema!",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-01-01",
@@ -51144,7 +51011,7 @@
     "bass"
    ],
    [
-    "Eduardo Garbin",
+    "Edoardo Garbin",
     "piano"
    ]
   ],
@@ -51687,8 +51554,8 @@
     "soprano"
    ],
    [
-    "Giovanni Zenattello",
-    "vocalist"
+    "Giovanni Zenatello",
+    "tenor"
    ]
   ],
   "credits": [],
@@ -52227,7 +52094,7 @@
   "composers": [
    "Ruggiero Leoncavallo"
   ],
-  "title": "O Columb in a",
+  "title": "O Colombina",
   "year": 1901,
   "yearMax": 1901,
   "date": "1901-07-01",
@@ -53073,7 +52940,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1902,
   "yearMax": 1902,
   "date": "1902-01-01",
@@ -53104,7 +52971,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-06-01",
@@ -53135,7 +53002,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1903,
   "yearMax": 1903,
   "date": "1903-01-01",
@@ -53170,7 +53037,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1903,
   "yearMax": 1903,
   "date": "1903-01-01",
@@ -53205,7 +53072,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1917,
   "yearMax": 1917,
   "date": "1917-06-17",
@@ -53236,7 +53103,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1904,
   "yearMax": 1904,
   "date": "1904-02-01",
@@ -53267,7 +53134,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-04-25",
@@ -53298,7 +53165,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1908,
   "yearMax": 1908,
   "date": "1908-01-01",
@@ -53329,7 +53196,7 @@
   "composers": [
    "Pietro Mascagni"
   ],
-  "title": "O Lo la!",
+  "title": "O Lola!",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-12-28",
@@ -53837,7 +53704,7 @@
     "bass"
    ],
    [
-    "Herman Jadlowker",
+    "Hermann Jadlowker",
     "vocalist"
    ]
   ],
@@ -54171,7 +54038,7 @@
   "composers": [
    "Anton Rubinstein"
   ],
-  "title": "Ondesire's soft fleeting wing",
+  "title": "On desire's soft fleeting wing",
   "year": 1911,
   "yearMax": 1911,
   "date": "1911-01-01",
@@ -54260,7 +54127,7 @@
   "audio": "https://archive.org/download/78_onward-christian-soldiers_royal-dadmun-sullivan_gbia0088091a/Onward%20Christian%20Soldiers%20-%20Royal%20Dadmun.mp3",
   "performers": [
    [
-    "Royal Francis Dadmun",
+    "Royal Dadmun",
     "baritone"
    ]
   ],
@@ -54947,7 +54814,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Orsa i chi l'onore",
+  "title": "Or sai chi l'onore",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-06-18",
@@ -55110,7 +54977,7 @@
   "composers": [
    "Richard Wagner"
   ],
-  "title": "Osink'hernieder",
+  "title": "O sink hernieder",
   "year": 1910,
   "yearMax": 1910,
   "date": "1910-01-01",
@@ -55141,7 +55008,7 @@
   "composers": [
    "Gaetano Donizetti"
   ],
-  "title": "O si tremendo a nunzio",
+  "title": "A si tremendo annunzio",
   "year": 1920,
   "yearMax": 1920,
   "date": "1920-01-01",
@@ -55898,7 +55765,7 @@
   "audio": "https://archive.org/download/78_pacepacemiodio_020_09/Pace%2Cpacemio%20Dio%21%20-%20Salomea%20Kruszelnicka%20-%20Giuseppe%20Verdi.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -57161,7 +57028,7 @@
   "audio": "https://archive.org/download/78_piesnpokutna_244_16/Piesnpokutna%20-%20Wictor%20Grabczewski%20-%20Stanislav%20Moniuszko.mp3",
   "performers": [
    [
-    "Wictor Grabczewski",
+    "Wiktor Grąbczewski",
     "baritone"
    ]
   ],
@@ -57169,7 +57036,7 @@
   "composers": [
    "Stanislaw Moniuszko"
   ],
-  "title": "Pie snp oku tna",
+  "title": "Pieśń pokutna",
   "year": 1909,
   "yearMax": 1909,
   "date": "1909-07-01",
@@ -57217,37 +57084,6 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 262
- },
- {
-  "id": "ia-a681afdc92",
-  "audio": "https://archive.org/download/78_pietarispetteeamore_126_02/Pieta%2Crispetteeamore%20-%20Mattia%20Battistini%20-%20Giuseppe%20Verdi.mp3",
-  "performers": [
-   [
-    "Mattia Battistini",
-    "baritone"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Giuseppe Verdi"
-  ],
-  "title": "Pieta, rispett e e amore",
-  "year": 1912,
-  "yearMax": 1912,
-  "date": "1912-05-29",
-  "place": "",
-  "label": "HMV",
-  "catalog": "ABHB-4 ABHB4",
-  "format": "HMV record",
-  "source": "https://archive.org/details/78_pietarispetteeamore_126_02",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 254
  },
  {
   "id": "ia-2f931c3820",
@@ -57351,8 +57187,8 @@
     "bass"
    ],
    [
-    "Edouard Kunneke",
-    "vocalist"
+    "Eduard Künneke",
+    "conductor"
    ]
   ],
   "credits": [],
@@ -58617,7 +58453,7 @@
   "composers": [
    "Alfredo Catalani"
   ],
-  "title": "Prendi, fan ciu le serba la",
+  "title": "Prendi, fanciul, e serbala",
   "year": 1915,
   "yearMax": 1915,
   "date": "1915-01-01",
@@ -59354,7 +59190,7 @@
   "composers": [
    "Giacomo Meyerbeer"
   ],
-  "title": "Qua i celeste con centi",
+  "title": "Quai celesti concenti",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-01-01",
@@ -59517,7 +59353,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Qual voce! ..mira d'acerbe la gri",
+  "title": "Qual voce!... Mira d'acerbe lagrime",
   "year": 1913,
   "yearMax": 1913,
   "date": "1913-06-03",
@@ -59720,6 +59556,37 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 170
+ },
+ {
+  "id": "ia-70b1ed55c7",
+  "audio": "https://archive.org/download/78_quandmenvo_175_12/Quandm%27envo%20-%20Antonina%20Neshdanova%20-%20Giacomo%20Puccini.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Giacomo Puccini"
+  ],
+  "title": "Quando me'n vo'",
+  "year": 1909,
+  "yearMax": 1909,
+  "date": "1909-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "2-23674 223674",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_quandmenvo_175_12",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 145
  },
  {
   "id": "ia-9df03ddfbe",
@@ -59998,7 +59865,7 @@
   "composers": [
    "Giacomo Puccini"
   ],
-  "title": "Quando m'envo's oletta",
+  "title": "Quando m'en vo soletta",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -60589,7 +60456,7 @@
   "audio": "https://archive.org/download/78_quenepui-jelerecontrer_334_07/Quenepui-jelerecontrer%20-%20Albert%20Piccalugaa.%20-%20Planquette.mp3",
   "performers": [
    [
-    "Albert Piccalugaa",
+    "Albert Piccaluga",
     "baritone"
    ]
   ],
@@ -61144,7 +61011,7 @@
     "vocalist"
    ],
    [
-    "Margaret Matzenauer",
+    "Margarete Matzenauer",
     "performer"
    ]
   ],
@@ -61864,7 +61731,7 @@
   "audio": "https://archive.org/download/78_ritornavincitor_021_01/Ritornavincitor%20-%20Salomea%20Kruszelnicka%20-%20Giuseppe%20Verdi.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -62531,7 +62398,7 @@
   "audio": "https://archive.org/download/78_romancedesenfants_091_19/Romancedesenfants%20-%20Albert%20Piccalugaa.%20-%20Robert%20Planquette.mp3",
   "performers": [
    [
-    "Albert Piccalugaa",
+    "Albert Piccaluga",
     "baritone"
    ]
   ],
@@ -62983,7 +62850,7 @@
   "composers": [
    "Franz Schubert"
   ],
-  "title": "Ruh'nin Frei den alle Seelen",
+  "title": "Ruh'n in Frieden alle Seelen",
   "year": 1901,
   "yearMax": 1901,
   "date": "1901-01-01",
@@ -64327,7 +64194,7 @@
     "baritone"
    ],
    [
-    "Emile Herzog",
+    "Emilie Herzog",
     "vocalist"
    ],
    [
@@ -64533,7 +64400,7 @@
     "tenor"
    ],
    [
-    "Carolini Pietracewska",
+    "Carolina Pietracewska",
     "vocalist"
    ]
   ],
@@ -64541,7 +64408,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Se m'a mi...ai nostri monti",
+  "title": "Se m'ami... Ai nostri monti",
   "year": 1908,
   "yearMax": 1908,
   "date": "1908-01-01",
@@ -64620,6 +64487,37 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 161
+ },
+ {
+  "id": "ia-0534a39d95",
+  "audio": "https://archive.org/download/78_semprelibera_175_11/Sempre%20Libera%20-%20Antonina%20Neshdanova%20-%20Giuseppe%20Verdi.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "title": "Sempre Libera",
+  "year": 1909,
+  "yearMax": 1909,
+  "date": "1909-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "2-23668 223668",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_semprelibera_175_11",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 176
  },
  {
   "id": "ia-82656e69b1",
@@ -65545,7 +65443,7 @@
     "soprano"
    ],
    [
-    "Isadore Luckstone",
+    "Isidore Luckstone",
     "piano"
    ]
   ],
@@ -65708,7 +65606,7 @@
   "audio": "https://archive.org/download/78_sevillana_175_14/Sevillana%20-%20Antonina%20Neshdanova%20-%20Jules%20Massenet.mp3",
   "performers": [
    [
-    "Antonina Neshdanova",
+    "Antonina Nezhdanova",
     "soprano"
    ]
   ],
@@ -66154,7 +66052,7 @@
   "audio": "https://archive.org/download/78_simesversavaientdesailes_020_12/Simesversavaientdesailes%20-%20Salomea%20Kruszelnicka%20-%20Reynaldo%20Hahn.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -66623,7 +66521,7 @@
   "audio": "https://archive.org/download/78_sirmesgenoux_308_01/Sirmesgenoux%20-%20Margarethe%20Matzenauer%20-%20Giacomo%20Meyerbeer.mp3",
   "performers": [
    [
-    "Margaret Matzenauer",
+    "Margarete Matzenauer",
     "contralto"
    ]
   ],
@@ -66724,7 +66622,7 @@
   "composers": [
    "Jules Massenet"
   ],
-  "title": "Si tu vieux Mignonne",
+  "title": "Si tu veux, Mignonne",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-01-01",
@@ -67079,7 +66977,7 @@
     "vocalist"
    ],
    [
-    "Crimi Giulio",
+    "Giulio Crimi",
     "vocalist"
    ],
    [
@@ -67122,7 +67020,7 @@
   "composers": [
    "Johann Strauss"
   ],
-  "title": "So elend und treu (Zigeuner lied)",
+  "title": "So elend und treu (Zigeunerlied)",
   "year": 1916,
   "yearMax": 1916,
   "date": "1916-01-01",
@@ -67623,7 +67521,7 @@
   "audio": "https://archive.org/download/78_solveigssong_020_11/Solveig%27ssong%20-%20Salomea%20Kruszelnicka%20-%20Edvard%20Grieg.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -67871,7 +67769,7 @@
   "audio": "https://archive.org/download/78_song-of-the-traveler-chant-du-voyageur_ignace-jan-paderewski-paderewski_gbia0178089a/Song%20of%20the%20Traveler%20%28Chant%20du%20Voy%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -68272,7 +68170,7 @@
   "audio": "https://archive.org/download/78_sono-un-demonio-buono-i-am-a-kindly-demon_g-mario-sammarco-zangarini-goliscian_gbia0077674a/Sono%20Un%20Demonio%20Buono%20%28I%20Am%20a%20Kindly%20D%20-%20G.%20Mario%20Sammarco.mp3",
   "performers": [
    [
-    "G. Mario Sammarco",
+    "Mario Sammarco",
     "baritone"
    ]
   ],
@@ -68332,37 +68230,6 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 316
- },
- {
-  "id": "ia-bbf8f68d27",
-  "audio": "https://archive.org/download/78_sonsessantanni_138_01/Sonsessant%27anni%20-%20Tita%20Ruffo%20-%20Umberto%20Giordano.mp3",
-  "performers": [
-   [
-    "Tita Ruffo",
-    "baritone"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Umberto Giordano"
-  ],
-  "title": "Son sesant'anni",
-  "year": 1920,
-  "yearMax": 1920,
-  "date": "1920-10-11",
-  "place": "",
-  "label": "Victrola",
-  "catalog": "87325",
-  "format": "Victrola record",
-  "source": "https://archive.org/details/78_sonsessantanni_138_01",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 172
  },
  {
   "id": "ia-eb1386ce00",
@@ -68464,6 +68331,41 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 220
+ },
+ {
+  "id": "ia-89a23d9931",
+  "audio": "https://archive.org/download/78_sousledomeepais_323_03/Sousledomeepais%20-%20Antonina%20Neshdanova%20-%20Eugeniaalexan%20Popello-Davidova%20-%20Leo%20Delibes.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ],
+   [
+    "Evgeniya Popello-Davydova",
+    "vocalist"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Léo Delibes"
+  ],
+  "title": "Sous le dôme épais",
+  "year": 1909,
+  "yearMax": 1909,
+  "date": "1909-01-01",
+  "place": "",
+  "label": "HMV",
+  "catalog": "24067",
+  "format": "HMV record",
+  "source": "https://archive.org/details/78_sousledomeepais_323_03",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 255
  },
  {
   "id": "ia-95a21e76b8",
@@ -71215,7 +71117,7 @@
   "audio": "https://archive.org/download/78_the-maidens-wish_ignace-jan-paderewski-chopin-liszt_gbia0237381a/The%20Maiden%27s%20Wish%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -71224,7 +71126,7 @@
    "Frédéric Chopin",
    "Franz Liszt"
   ],
-  "title": "The mai de n's wish",
+  "title": "The maiden's wish",
   "year": 1922,
   "yearMax": 1922,
   "date": "1922-01-01",
@@ -71534,7 +71436,7 @@
   "audio": "https://archive.org/download/78_the-wedding-bell_mdme-eleanor-jones-hudson-leo-fall_gbia3036759b/The%20Wedding%20Bell%20-%20Mdme.%20Eleanor%20Jones-Hudson.mp3",
   "performers": [
    [
-    "Mdme. Eleanor Jones-Hudson",
+    "Eleanor Jones-Hudson",
     "soprano"
    ]
   ],
@@ -71604,7 +71506,7 @@
   "composers": [
    "Frédéric Chopin"
   ],
-  "title": "The mai de n's wish",
+  "title": "The maiden's wish",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-10-09",
@@ -71635,7 +71537,7 @@
   "composers": [
    "Frédéric Chopin"
   ],
-  "title": "The mai de n's wish",
+  "title": "The maiden's wish",
   "year": 1912,
   "yearMax": 1912,
   "date": "1912-04-23",
@@ -71976,7 +71878,7 @@
   "audio": "https://archive.org/download/78_they-call-me-mimi_miss-barbara-knowles-puccini_gbia3033913a/THEY%20CALL%20ME%20MIMI%20-%20Miss%20BARBARA%20KNOWLES.mp3",
   "performers": [
    [
-    "BARBARA KNOWLES",
+    "Barbara Knowles",
     "soprano"
    ]
   ],
@@ -72073,7 +71975,7 @@
   "audio": "https://archive.org/download/78_times-garden_merle-alcock-a-goring-thomas_gbia0191889b/Time%27s%20Garden%20-%20MERLE%20ALCOCK%20-%20A.%20Goring%20Thomas.mp3",
   "performers": [
    [
-    "Merle Tillotson Alcock",
+    "Merle Alcock",
     "contralto"
    ]
   ],
@@ -72197,7 +72099,7 @@
   "audio": "https://archive.org/download/78_tirividiro_020_02/Ti%20Rividiro%20-%20Salomea%20Kruszelnicka%20-%20Francescopaoli%20Tosti.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -72228,7 +72130,7 @@
   "audio": "https://archive.org/download/78_tirividiro_020_10/Ti%20Rividiro%20-%20Salomea%20Kruszelnicka%20-%20Tosti.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -72485,8 +72387,8 @@
     "tenor"
    ],
    [
-    "Bertha Morena",
-    "vocalist"
+    "Berta Morena",
+    "soprano"
    ]
   ],
   "credits": [],
@@ -72559,7 +72461,7 @@
   "composers": [
    "Gaetano Donizetti"
   ],
-  "title": "Torna mia dir",
+  "title": "Tornami a dir",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-11-01",
@@ -72598,7 +72500,7 @@
   "composers": [
    "Gaetano Donizetti"
   ],
-  "title": "Torna mia dir",
+  "title": "Tornami a dir",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -72633,7 +72535,7 @@
   "composers": [
    "Gaetano Donizetti"
   ],
-  "title": "Tornamiadirchem'ami",
+  "title": "Tornami a dir che m'ami",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-11-01",
@@ -72787,7 +72689,7 @@
     "soprano"
    ],
    [
-    "Vocalian Orchestra",
+    "Vocalion Orchestra",
     "orchestra"
    ]
   ],
@@ -73326,7 +73228,7 @@
   "audio": "https://archive.org/download/78_traviata-addio-del-passato-farewell-to-the-bright-visions_marie-michailowa-verdi_gbia0355262a/Traviata-Addio%20del%20passato%20%28Farewell%20to%20-%20Marie%20Michailowa.mp3",
   "performers": [
    [
-    "Marie Michailowa",
+    "Maria Michailowa",
     "soprano"
    ]
   ],
@@ -73733,37 +73635,6 @@
   "seconds": 153
  },
  {
-  "id": "ia-e9f6e553a6",
-  "audio": "https://archive.org/download/78_tu-me-dirais-if-thou-dost-say_geraldine-ferrar-rosemonde-gerard-cecile-chaminade_gbia0051460a/Tu%20me%20dirais%20%28If%20Thou%20Dost%20Say%29%20-%20Geraldine%20Ferrar.mp3",
-  "performers": [
-   [
-    "Geraldine Ferrar",
-    "soprano"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Cécile Chaminade"
-  ],
-  "title": "Tu me dirais (If Thou Dost Say)",
-  "year": 1916,
-  "yearMax": 1916,
-  "date": "1916-01-01",
-  "place": "",
-  "label": "Victrola",
-  "catalog": "87256",
-  "format": "Victrola record",
-  "source": "https://archive.org/details/78_tu-me-dirais-if-thou-dost-say_geraldine-ferrar-rosemonde-gerard-cecile-chaminade_gbia0051460a",
-  "sourceName": "Internet Archive (Great 78 Project)",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Classical music"
-  ],
-  "genreHint": "Songs",
-  "artSong": true,
-  "seconds": 145
- },
- {
   "id": "ia-de48eb8194",
   "audio": "https://archive.org/download/78_tucheadio_030_10/Tuchea%20Dio%20-%20Francesco%20Marconi%20-%20Gaetano%20Donizetti.mp3",
   "performers": [
@@ -73892,7 +73763,7 @@
   "audio": "https://archive.org/download/78_tude-in-g-flat-major_ignace-jan-paderewski-chopin_gbia0208451b/%C3%89tude%20in%20G%20Flat%20Major%20-%20Ignace%20Jan%20Paderewski.mp3",
   "performers": [
    [
-    "Ignacy Jan Paderewski",
+    "Ignace Jan Paderewski",
     "piano"
    ]
   ],
@@ -73952,6 +73823,37 @@
   "genreHint": "Opera & stage",
   "artSong": false,
   "seconds": 245
+ },
+ {
+  "id": "ia-cf4d588e95",
+  "audio": "https://archive.org/download/78_tumasdonneleplusdouxreve_323_04/Tum%27asdonneleplusdouxr%C3%AAve%20-%20Antonina%20Neshdanova%20-%20Leo%20Delibes.mp3",
+  "performers": [
+   [
+    "Antonina Nezhdanova",
+    "soprano"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Léo Delibes"
+  ],
+  "title": "tu m'as donné le plus doux rêve",
+  "year": 1909,
+  "yearMax": 1909,
+  "date": "1909-01-01",
+  "place": "",
+  "label": "MusTrest",
+  "catalog": "12007",
+  "format": "MusTrest record",
+  "source": "https://archive.org/details/78_tumasdonneleplusdouxreve_323_04",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 227
  },
  {
   "id": "ia-8956c3b2d0",
@@ -74090,6 +73992,41 @@
   "seconds": 126
  },
  {
+  "id": "ia-6c53b775e5",
+  "audio": "https://archive.org/download/78_tusolaamerimani_137_12/Tusolaame%20Rimani%20-%20Tita%20Ruffo%20-%20Ruggiero%20Leoncavallo%20-%20Carlo%20Sabajno.mp3",
+  "performers": [
+   [
+    "Titta Ruffo",
+    "baritone"
+   ],
+   [
+    "Carlo Sabajno",
+    "conductor"
+   ]
+  ],
+  "credits": [],
+  "composers": [
+   "Ruggiero Leoncavallo"
+  ],
+  "title": "Tu sola a me Rimani",
+  "year": 1908,
+  "yearMax": 1908,
+  "date": "1908-01-01",
+  "place": "",
+  "label": "Gramophone",
+  "catalog": "2-52686 252686",
+  "format": "Gramophone record",
+  "source": "https://archive.org/details/78_tusolaamerimani_137_12",
+  "sourceName": "Internet Archive",
+  "license": "Public domain in the US (recorded before 1926)",
+  "genres": [
+   "Opera"
+  ],
+  "genreHint": "Opera & stage",
+  "artSong": false,
+  "seconds": 167
+ },
+ {
   "id": "ia-1905409dff",
   "audio": "https://archive.org/download/78_tuttelefeste-pt1_184_11/Tuttelefeste-Pt1%20-%20Hermine%20Bosetti%20-%20Hermann%20Weil%20-%20Giuseppe%20Verdi%20-%20Eduard%20Kunnecke.mp3",
   "performers": [
@@ -74102,8 +74039,8 @@
     "vocalist"
    ],
    [
-    "Eduard Kunnecke",
-    "vocalist"
+    "Eduard Künneke",
+    "conductor"
    ]
   ],
   "credits": [],
@@ -76003,7 +75940,7 @@
   "composers": [
    "Adolphe Adam"
   ],
-  "title": "Vallons de l'hel vite e",
+  "title": "vallons de l'Helvétie",
   "year": 1905,
   "yearMax": 1905,
   "date": "1905-01-01",
@@ -76352,8 +76289,8 @@
     "bass"
    ],
    [
-    "Edouard Kunneke",
-    "vocalist"
+    "Eduard Künneke",
+    "conductor"
    ]
   ],
   "credits": [],
@@ -76391,7 +76328,7 @@
   "composers": [
    "Giacomo Puccini"
   ],
-  "title": "Vecchia Zim mara",
+  "title": "Vecchia zimarra",
   "year": 1912,
   "yearMax": 1912,
   "date": "1912-04-17",
@@ -76422,7 +76359,7 @@
   "composers": [
    "Giacomo Puccini"
   ],
-  "title": "Vecchia Zim mara",
+  "title": "Vecchia zimarra",
   "year": 1916,
   "yearMax": 1916,
   "date": "1916-02-23",
@@ -76624,7 +76561,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Vedromentr'io sospiro",
+  "title": "Vedrò mentr'io sospiro",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -77097,7 +77034,7 @@
   "audio": "https://archive.org/download/78_vien-diletto-i-puritani_consuelo-escobar-de-castro-bellini_gbia0179279a/Vien%2C%20diletto-I%20Puritani%20-%20CONSUELO%20ESCOBAR%20de%20CASTRO.mp3",
   "performers": [
    [
-    "CONSUELO ESCOBAR de CASTRO",
+    "Consuelo Escobar de Castro",
     "soprano"
    ]
   ],
@@ -77698,37 +77635,6 @@
   "seconds": 204
  },
  {
-  "id": "ia-6748552148",
-  "audio": "https://archive.org/download/78_vissedarte_146_10/Vissed%27arte%20-%20Emma%20Eames%20-%20Puccini.mp3",
-  "performers": [
-   [
-    "Emma Eames",
-    "soprano"
-   ]
-  ],
-  "credits": [],
-  "composers": [
-   "Giacomo Puccini"
-  ],
-  "title": "Vissi d'arte",
-  "year": 1905,
-  "yearMax": 1905,
-  "date": "1905-05-01",
-  "place": "",
-  "label": "IRCC",
-  "catalog": "32-A 32A",
-  "format": "IRCC record",
-  "source": "https://archive.org/details/78_vissedarte_146_10",
-  "sourceName": "Internet Archive",
-  "license": "Public domain in the US (recorded before 1926)",
-  "genres": [
-   "Opera"
-  ],
-  "genreHint": "Opera & stage",
-  "artSong": false,
-  "seconds": 187
- },
- {
   "id": "ia-f957f17668",
   "audio": "https://archive.org/download/78_vissi-darte-tosca_marie-rappold-puccini_gbia0186707a/Vissi%20d%27arte%20Tosca%20-%20MARIE%20RAPPOLD%20-%20Puccini.mp3",
   "performers": [
@@ -77795,7 +77701,7 @@
   "audio": "https://archive.org/download/78_vissidarte_020_06/Vissid%27arte%20-%20Salomea%20Kruszelnicka%20-%20Giacomo%20Puccini.mp3",
   "performers": [
    [
-    "Solomea Krushelnytska",
+    "Salomea Krushelnytska",
     "soprano"
    ]
   ],
@@ -78168,7 +78074,7 @@
   "composers": [
    "Giuseppe Verdi"
   ],
-  "title": "Vivra! con tende il giubilo",
+  "title": "Vivrà! Contende il giubilo",
   "year": 1913,
   "yearMax": 1913,
   "date": "1913-06-03",
@@ -79533,8 +79439,8 @@
     "soprano"
    ],
    [
-    "Karl Burrian",
-    "vocalist"
+    "Carl Burrian",
+    "tenor"
    ]
   ],
   "credits": [],
@@ -80411,7 +80317,7 @@
     "contralto"
    ],
    [
-    "Coenraad Valentijn Bos",
+    "Coenraad Valentyn Bos",
     "piano"
    ]
   ],
@@ -80648,8 +80554,8 @@
     "tenor"
    ],
    [
-    "BSeidler-Winkler",
-    "vocalist"
+    "Bruno Seidler-Winkler",
+    "conductor"
    ]
   ],
   "credits": [],
@@ -81355,7 +81261,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Zum Leiden bin ich aus e koren",
+  "title": "Zum Leiden bin ich auserkoren",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -81386,7 +81292,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Zum Leiden bin ich aus e koren",
+  "title": "Zum Leiden bin ich auserkoren",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
@@ -81417,7 +81323,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Zum Leiden bin ich aus e koren",
+  "title": "Zum Leiden bin ich auserkoren",
   "year": 1907,
   "yearMax": 1907,
   "date": "1907-01-01",
@@ -81448,7 +81354,7 @@
   "composers": [
    "Wolfgang Amadeus Mozart"
   ],
-  "title": "Zum Leiden bin ich aus e koren",
+  "title": "Zum Leiden bin ich auserkoren",
   "year": 1906,
   "yearMax": 1906,
   "date": "1906-01-01",
